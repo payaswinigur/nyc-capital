@@ -64,4 +64,4 @@ python -m pytest      # 16 tests
 - Project types are my own grouping of the city's roughly 100 budget categories.
 
 Data: NYC Open Data, [schedule](https://data.cityofnewyork.us/d/95tx-snak), [budget](https://data.cityofnewyork.us/d/qj5n-h5qp),
-[project details](https://data.cityofnewyork.us/d/fb86-vt7u). The code was built with AI assistance from Claude.
+[project details](https://data.cityofnewyork.us/d/fb86-vt7u). 
