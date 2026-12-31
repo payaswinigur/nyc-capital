@@ -1,0 +1,115 @@
+{
+ "late": {
+  "tested": 4680,
+  "usual_rate": 0.4905982905982906,
+  "auc_model": 0.7513074423274794,
+  "auc_guess": 0.6650076621436756,
+  "brier_model": 0.20410395824030692,
+  "brier_guess": 0.23293445140122795,
+  "auc_by_report": {
+   "5": 0.7713240632595725,
+   "6": 0.7581233787289234,
+   "7": 0.7254249525897315
+  },
+  "top_tenth_model": 0.7914893617021277,
+  "top_tenth_guess": 0.7276595744680852,
+  "calibration": [
+   {
+    "said": 0.11,
+    "happened": 0.136,
+    "projects": 824
+   },
+   {
+    "said": 0.301,
+    "happened": 0.363,
+    "projects": 1004
+   },
+   {
+    "said": 0.5,
+    "happened": 0.511,
+    "projects": 1069
+   },
+   {
+    "said": 0.7,
+    "happened": 0.673,
+    "projects": 1087
+   },
+   {
+    "said": 0.868,
+    "happened": 0.779,
+    "projects": 696
+   }
+  ],
+  "what_matters": {
+   "phase": 0.1124,
+   "days_to_finish": 0.104,
+   "agency": 0.0555,
+   "days_in_phase": 0.0222,
+   "budget": 0.0206,
+   "spent_share": 0.015,
+   "last_move": 0.0085,
+   "total_move": 0.0081,
+   "borough": 0.0014,
+   "times_late": 0.0006,
+   "overdue": 0.0,
+   "last_cause": -0.0006,
+   "type": -0.0017,
+   "reports_seen": -0.0025
+  }
+ },
+ "budget": {
+  "tested": 13580,
+  "usual_rate": 0.1178939617083947,
+  "auc_model": 0.7001526562802831,
+  "auc_guess": 0.6395874489705309,
+  "brier_model": 0.10030627833346084,
+  "brier_guess": 0.1058999139076354,
+  "auc_by_report": {
+   "5": 0.6938097235030368,
+   "6": 0.7004271161343529,
+   "7": 0.7110780083830542
+  },
+  "top_tenth_model": 0.25901398086828553,
+  "top_tenth_guess": 0.20309050772626933,
+  "calibration": [
+   {
+    "said": 0.086,
+    "happened": 0.093,
+    "projects": 11022
+   },
+   {
+    "said": 0.266,
+    "happened": 0.216,
+    "projects": 2264
+   },
+   {
+    "said": 0.466,
+    "happened": 0.324,
+    "projects": 247
+   },
+   {
+    "said": 0.669,
+    "happened": 0.238,
+    "projects": 42
+   },
+   {
+    "said": 0.827,
+    "happened": 0.2,
+    "projects": 5
+   }
+  ],
+  "what_matters": {
+   "spent_share": 0.0781,
+   "agency": 0.045,
+   "budget": 0.0265,
+   "days_in_phase": 0.0146,
+   "phase": 0.0142,
+   "times_grown": 0.0132,
+   "last_growth": 0.0099,
+   "total_growth": 0.0067,
+   "borough": 0.0053,
+   "type": 0.0034,
+   "reports_seen": 0.0002
+  }
+ }
+}

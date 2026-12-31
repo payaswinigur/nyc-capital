@@ -1,0 +1,1724 @@
+check,period,agency,project,file_1,file_2,difference
+Finish dates differ,202505,CUNY,HTSCC-HVAC Work,2024-06-06,2024-08-31,86.0
+Finish dates differ,202409,CUNY,Central Office - Data Center,2024-10-10,2024-11-30,51.0
+Finish dates differ,202509,CUNY,HTSCC 450 GC FA Upgrade,2025-01-31,2026-04-01,425.0
+Finish dates differ,202509,CUNY,BRXCC - Campus Wide Fire Alarm,2026-07-24,2025-12-30,-206.0
+Finish dates differ,202509,CUNY,LGCC - Schenker M Bldg,2026-10-20,2026-01-01,-292.0
+Finish dates differ,202509,CUNY,BRXCC - Boiler Plant Upgrade,2026-10-01,2026-12-26,86.0
+Finish dates differ,202509,CUNY,York-Upgrade Cafeteria Equipment,2025-09-01,2025-08-30,-2.0
+Finish dates differ,202605,CUNY,Guttman CC - AV/IT Equipment,2026-01-01,2027-03-08,431.0
+Finish dates differ,202609,DCAS,210 JORALEMON ST. OCA RELOCATION,2027-08-30,2027-05-31,-91.0
+Finish dates differ,202505,DCAS,345 ADAMS RESTACKING PLAN,2022-09-30,2025-12-01,1158.0
+Finish dates differ,202609,DCAS,209 JORALEMON ST.- ELEVATOR UPGRADE,2026-12-31,2026-09-01,-121.0
+Finish dates differ,202409,DCAS,"DPR - 09-47: CENTRAL PARK ZOO, 830 5th AVENUE",2024-05-29,2024-07-31,63.0
+Finish dates differ,202509,DCAS,DCLA - 09-013; WCS - Bronx Zoo; 2300 Southern Boulevard,2026-09-01,2026-02-03,-210.0
+Finish dates differ,202501,DCAS,QUEENS WEST 5/5A ENERGY EFFICIENCY UPGRADES PROJECT,2028-06-01,2027-01-07,-511.0
+Finish dates differ,202501,DCAS,BROOKLYN SOUTH 7 AND 10 DISTRICT GARAGE ENERGY EFFICIENCY,2028-06-01,2027-01-07,-511.0
+Finish dates differ,202409,DCAS,NYPD - 71st Precinct,2024-08-15,2024-06-28,-48.0
+Finish dates differ,202505,DCAS,DSNY - Cioffe Borough Repair Shop,2025-05-22,2025-04-30,-22.0
+Finish dates differ,202409,DCAS,DSNY-Queens West 9 District Garage (Leased In),2024-07-18,2024-06-24,-24.0
+Finish dates differ,202409,DCAS,DOHMH - Fort Greene Health Center,2024-05-22,2024-06-29,38.0
+Finish dates differ,202509,DCAS,CUNY - BMCC Campus: Chambers St. Building (Main Campus),2026-07-20,2026-06-30,-20.0
+Finish dates differ,202409,DCAS,DCAS - Midtown Community Court,2024-10-24,2025-06-20,239.0
+Finish dates differ,202409,DCAS,NYPD - 18th Precinct (Midtown North),2024-10-17,2025-06-20,246.0
+Finish dates differ,202505,DCAS,NYPD - 9 NYPD SITES COMBINED,2025-05-22,2025-01-16,-126.0
+Finish dates differ,202409,DCAS,NYPD - 63rd Precinct,2024-06-26,2024-05-29,-28.0
+Finish dates differ,202409,DCAS,NYPD - 66th Precinct,2024-06-26,2024-06-24,-2.0
+Finish dates differ,202409,DCAS,NYPD - 88th Precinct,2024-10-22,2024-08-22,-61.0
+Finish dates differ,202505,DCAS,NYPD - 52nd Precinct,2025-01-16,2024-06-27,-203.0
+Finish dates differ,202505,DCAS,"NYPD -Engine Co. 39, Ladder Co. 16 and 19th Precinct Campus",2025-02-24,2024-04-19,-311.0
+Finish dates differ,202509,DCAS,NYPD - HARBOR UNIT CHARLIE,2025-06-23,2025-06-30,7.0
+Finish dates differ,202505,DCAS,NYPD - 44TH PRECINCT,2025-02-13,2024-05-14,-275.0
+Finish dates differ,202505,DCAS,DHS - MANHATTAN BOWERY SHELTER,2025-04-24,2025-04-17,-7.0
+Finish dates differ,202505,DCAS,HHC/DHS - AUBURN FAMILY RESIDENCE (CUMBERLAND DIAGNOSTIC),2025-04-07,2024-11-13,-145.0
+Finish dates differ,202505,DCAS,DHS - FRANKLIN WOMEN'S SHELTER,2025-05-15,2024-09-19,-238.0
+Finish dates differ,202509,DCAS,DHS - FORT WASHINGTON ARMORY - SHELTER (PROJECT RENEWAL),2025-06-25,2025-02-28,-117.0
+Finish dates differ,202505,DCAS,DHS - FANNIE BARNES (URBAN TRANSITIONAL HOUSING),2024-12-02,2024-07-10,-145.0
+Finish dates differ,202505,DCAS,DHS - PARK SLOPE ARMORY SHELTER,2025-01-13,2024-09-09,-126.0
+Finish dates differ,202505,DCAS,DHS - ROSE McCARTHY FAMILY RESIDENCE CAMPUS (2),2025-03-03,2026-07-10,494.0
+Finish dates differ,202505,DCAS,DPR - McCARREN PARK RECREATION CENTER,2025-03-05,2024-10-09,-147.0
+Finish dates differ,202505,DCAS,DPR - BRONX PARKS HEADQUARTERS AND SHOPS,2025-02-26,2025-06-30,124.0
+Finish dates differ,202509,DCAS,QPL - McGOLDRICK COMMUNITY LIBRARY,2025-06-23,2025-03-12,-103.0
+Finish dates differ,202509,DCAS,QPL - OZONE PARK COMMUNITY LIBRARY,2025-10-03,2025-04-10,-176.0
+Finish dates differ,202509,DCAS,DCAS PQL Round 1 (EME) DCAS PQL Round 1 (EME),2025-12-31,2025-06-30,-184.0
+Finish dates differ,202509,DCAS,DCAS PQL Round 2 (EdEn),2025-12-31,2025-06-30,-184.0
+Finish dates differ,202601,DCAS,nypd- relocate bomb squad to 241 w 26th street,2026-01-21,2026-07-01,161.0
+Finish dates differ,202609,DCAS,"BKLYN DA - 350 JAY ST, FLs 14-15 RENEWAL OPTION & ADDL SPACE",2026-07-27,2026-09-30,65.0
+Finish dates differ,202509,DCAS,bronx special victimsdivision relocation,2025-09-23,2025-07-30,-55.0
+Finish dates differ,202509,DCAS,DFTA - 460 Atlantic Ave,2025-03-24,2024-12-01,-113.0
+Finish dates differ,202509,DCAS,NYPD - 79th Precinct,2025-10-02,2025-08-21,-42.0
+Finish dates differ,202509,DCAS,NYPD - 69th Precinct,2025-08-21,2025-02-24,-178.0
+Finish dates differ,202509,DCAS,DSNY - Manhattan Borough Repair Shop,2025-06-18,2025-06-09,-9.0
+Finish dates differ,202505,DCAS,DHS - ROSE McCARTHY FAMILY RESIDENCE CAMPUS (1),2024-12-02,2024-07-10,-145.0
+Finish dates differ,202505,DCAS,DOE Direct Install Lighting - Phase 2,2025-06-30,2024-12-31,-181.0
+Finish dates differ,202509,DCAS,FDNY - DESIGN & INSTALLATION OF 37 KW SOLAR SYSTEM AT EC332,2026-06-30,2025-06-30,-365.0
+Finish dates differ,202509,DCAS,FDNY - DESIGN & INSTALLATION OF 97 KW SOLAR SYSTEMS AT EMS45,2026-06-30,2025-06-30,-365.0
+Finish dates differ,202605,DCAS,FDNY - Solar photo-voltaic system at EC 066,2026-06-30,2027-06-15,350.0
+Finish dates differ,202509,DCAS,FDNY- Solar PV at FDNY Academy Building 12,2026-06-30,2025-06-30,-365.0
+Finish dates differ,202501,DCAS,Building Maintenance Services (BMS) Facility Comprehensive Energy Upgrade,2026-07-30,2026-09-14,46.0
+Finish dates differ,202505,DCAS,"345 Adams, 8th and 9th Fl",2025-05-02,2025-06-30,59.0
+Finish dates differ,202501,DCAS,"Bronx BP Initial Outfit., Demo, Cons - 851 Grand Concourse",2024-08-30,2024-12-13,105.0
+Finish dates differ,202505,DCAS,25-10 COURT SQUARE - ADA LIFT REPLACEMENT,2024-09-10,2025-06-30,293.0
+Finish dates differ,202609,DCAS,850 THIRD AVENUE MAINTENANCE SHOP RELOCATION,2026-09-23,2026-06-30,-85.0
+Finish dates differ,202509,DCAS,Queens Detective Bureau Relocation (5587),2025-07-10,2025-06-30,-10.0
+Finish dates differ,202609,DCAS,1 Centre St 21ST Floor NYCAPS Relocation,2026-07-10,2026-07-30,20.0
+Finish dates differ,202509,DCAS,CUNY Kingsborough Community College (DI),2026-11-30,2026-08-05,-117.0
+Finish dates differ,202509,DCAS,CUNY Hostos Community College (DI),2026-09-30,2026-02-23,-219.0
+Finish dates differ,202509,DCAS,DCAS Multi-Site Lighting Upgrade,2026-12-26,2026-09-30,-87.0
+Finish dates differ,202509,DCAS,NYPD Multi-Site Lighting Upgrade,2026-07-30,2026-06-30,-30.0
+Finish dates differ,202509,DCAS,FY25 DOE Direct Install Lighting Phase 2,2025-08-30,2026-07-17,321.0
+Finish dates differ,202509,DCAS,FY25 DOE Direct Install Lighting Phase 3,2026-10-30,2026-08-15,-76.0
+Finish dates differ,202509,DCAS,CIG - METROPOLITAN MUSEUM OF ART - GALLERIES,2028-07-31,2028-04-28,-94.0
+Finish dates differ,202509,DCAS,DHS Multi-Site Lighting Upgrade,2026-08-28,2026-07-31,-28.0
+Finish dates differ,202509,DCAS,DOT Multi-Site Lighting Upgrade,2026-08-01,2026-06-30,-32.0
+Finish dates differ,202509,DCAS,DPR Multisite Recreation Centers (DI),2026-08-31,2026-07-31,-31.0
+Finish dates differ,202509,DCAS,DOE Direct Install Lighting - Phase 3,2025-09-30,2025-05-05,-148.0
+Finish dates differ,202601,DCAS,"Comptroller's Data Center Replacement at 1 Centre St, 12 Fl",2025-06-15,2026-07-30,410.0
+Finish dates differ,202609,DCAS,DOE Building Management System Upgrade,2025-06-01,2028-06-30,1125.0
+Finish dates differ,202609,DCAS,DCAS Childcare Center,2026-09-04,2026-08-15,-20.0
+Finish dates differ,202609,DDC,Complex Upgrades Ped Ramps-Queens & Staten Island,2026-09-14,2026-08-30,-15.0
+Finish dates differ,202609,DDC,Complex Upgrades Ped Ramp - Queens,2026-10-16,2027-06-11,238.0
+Finish dates differ,202409,DDC,Simple Upgrades Ped Ramps- Queens,2024-07-31,2024-08-06,6.0
+Finish dates differ,202509,DDC,Simple Upgrades Ped Ramps- Brooklyn and Staten Island,2025-07-07,2025-07-08,1.0
+Finish dates differ,202501,DDC,FY21 Prior Notice Sidewalk contract -Staten Island,2024-11-29,2024-12-21,22.0
+Finish dates differ,202405,DDC,"Distribution Water Main work in Ellwell Crescent from Alderton Street to Carlton Street, as well as other locations listed in Page 3 of attached CPI. Borough of Queens.",2024-02-16,2024-09-10,207.0
+Finish dates differ,202509,DDC,Install Distribution water mains throughout Brooklyn and Staten Island as directed by Distribution Engineer.,2025-03-12,2025-11-25,258.0
+Finish dates differ,202509,DDC,Reconstruction of segments of Huguenot and Swaim Avenues,2025-04-30,2025-10-20,173.0
+Finish dates differ,202405,DDC,Dismantal of Brooklyn Detention Facility,2024-04-19,2024-02-29,-50.0
+Finish dates differ,202405,DDC,Dismantal of Queens Detention Facility,2024-04-22,2024-02-18,-64.0
+Finish dates differ,202405,DDC,Renovation of Various Complexes at Rikers Island,2023-12-28,2024-07-17,202.0
+Finish dates differ,202601,DDC,Van Dyke Boxing Gym Community Center Interior Renovation,2026-01-02,2026-01-16,14.0
+Finish dates differ,202405,DDC,"Investigatory Probes of Cellar columns, beams & slabs",2024-01-23,2024-01-31,8.0
+Finish dates differ,202405,DDC,SARATOGA LIBRARY BUILDING ENVELOPE REHABILITATION,2023-10-17,2023-09-29,-18.0
+Finish dates differ,202609,DDC,Flushing - Day Tank Replacement for Emergency Generator,2026-06-26,2026-07-08,12.0
+Finish dates differ,202605,DDC,"26TH PRECINCT ROOF, WINDOWS & FACADE",2026-06-22,2026-06-23,1.0
+Finish dates differ,202509,DDC,China Institute Renovation of 40 Rector St,2025-06-02,2025-06-05,3.0
+Finish dates differ,202409,DDC,DDC Data Center Upgrade,2024-08-08,2024-07-31,-8.0
+Finish dates differ,202405,DDC,115th Street Basement Slab and Boiler Replacement,2024-02-16,2024-02-15,-1.0
+Finish dates differ,202405,DDC,St. Ann's Warehouse:Tobacco Warehouse renovation-E,2023-11-10,2023-11-30,20.0
+Finish dates differ,202605,DDC,Brooklyn Historic Society HVAC Replacement,2026-05-08,2026-07-20,73.0
+Finish dates differ,202409,DDC,BELLEVUE MENS RESIDENCE: 400-430 30TH,2024-07-29,2024-07-31,2.0
+Finish dates differ,202501,DDC,Bushwick Health Ctr Exter Restor Consul dsgn,2024-12-31,2025-01-31,31.0
+Finish dates differ,202401,DDC,Citywide Emergency Reconstruction of Sewers,2025-01-20,2025-11-26,310.0
+Finish dates differ,202405,DDC,Citywide Emergency Reconstruction of Water Mains,2025-01-01,2026-01-01,365.0
+Finish dates differ,202405,DDC,"COMBINED SEWER IN 70TH STREET, QUEENS",2024-04-18,2024-04-30,12.0
+Finish dates differ,202405,DDC,COMBINED SEWER & GUNITING IN WEST BROADWAY,2024-04-23,2024-05-01,8.0
+Finish dates differ,202405,DDC,"COMPLEX PED. RAMPS - TRANSIT AUTHORITY, BX & MN",2023-10-26,2023-11-15,20.0
+Finish dates differ,202509,DDC,"CITYWIDE COMPLEX PEDESTRIAN RAMPS-TA, BK & QNS",2025-07-15,2025-09-08,55.0
+Finish dates differ,202501,DDC,CITYWIDE COMPLEX PEDESTRIAN RAMPS - BK,2024-10-23,2025-09-10,322.0
+Finish dates differ,202309,DDC,CITYWIDE COMPLEX PEDESTRIAN RAMPS - BK,2025-11-11,2025-10-14,-28.0
+Finish dates differ,202405,DDC,Far Rockaway New Facility,2023-12-04,2023-10-02,-63.0
+Finish dates differ,202501,DDC,NEW 116TH PCT,2024-10-17,2024-11-15,29.0
+Finish dates differ,202509,DDC,"CONSTRUCTION OF BMP’s NC 6 AND 15, SI",2025-07-25,2025-07-31,6.0
+Finish dates differ,202509,DDC,OSBORN STREET PLAZA,2025-10-01,2025-12-29,89.0
+Finish dates differ,202509,DDC,Construction of ROW Green Infrastructure in CI005 Phase 3,2025-03-13,2025-09-16,187.0
+Finish dates differ,202501,DDC,Construction of ROW Green Infrastructure in CI005 Phase 2,2024-11-22,2025-06-17,207.0
+Finish dates differ,202509,DDC,"CONSTRUCTION OF SANITARY SEWERS, STORM SEWERS (BM",2025-07-01,2025-06-30,-1.0
+Finish dates differ,202501,DDC,Countee Cullen Exterior Rehabiliation,2024-12-16,2024-12-27,11.0
+Finish dates differ,202605,DDC,CLEANING AND TELEVISING OF SEWERS BY DDC,2026-05-28,2026-05-29,1.0
+Finish dates differ,202501,DDC,NEW 40th Precinct,2024-08-12,2024-12-31,141.0
+Finish dates differ,202409,DDC,Install Distribution water mains throughout Queens and/or Bronx as directed by Distribution Engineer.,2025-10-14,2027-09-14,700.0
+Finish dates differ,202509,DDC,Install Distribution water mains throughout Queens and/or Bronx as directed by Distribution Engineer.,2025-06-02,2025-10-14,134.0
+Finish dates differ,202501,DDC,Muhlenberg Branch Library - Vault & Sidewalk,2024-11-25,2024-12-23,28.0
+Finish dates differ,202609,DDC,EXTENSION OF STORM SEWER & WM WORK IN 3RD STREET,2026-09-30,2026-10-01,1.0
+Finish dates differ,202409,DDC,Flushing Town Hall Elevator Replacement,2024-10-14,2025-02-22,131.0
+Finish dates differ,202501,DDC,FY21 Prior Notice Sidewalk contract - Bronx & Manhattan,2024-12-02,2025-01-11,40.0
+Finish dates differ,202601,DDC,FY23 Prior Notice Sidewalk - Manhattan,2025-12-17,2026-03-28,101.0
+Finish dates differ,202405,DDC,GREEN INFRASTRUCTURE IN TI-003 & TI-023 EAST RIVER,2024-06-28,2024-03-09,-111.0
+Finish dates differ,202609,DDC,GI - GRAVESEND BAY CSO - PHASE II,2026-08-14,2026-08-15,1.0
+Finish dates differ,202405,DDC,Hillcrest HVAC Upgrade,2024-05-14,2024-02-26,-78.0
+Finish dates differ,202405,DDC,Hillcrest Roof Replacement,2024-05-14,2024-02-26,-78.0
+Finish dates differ,202509,DDC,Clarendon HVAC & BMS Upgrade,2025-03-18,2025-05-15,58.0
+Finish dates differ,202409,DDC,Leonard Library HVAC Replacement,2024-10-17,2024-09-03,-44.0
+Finish dates differ,202509,DDC,Bedford HVAC Upgrade,2025-03-18,2025-02-28,-18.0
+Finish dates differ,202405,DDC,"STM & SAN SWR, N.B. WHITESTONE EXPWY SERV RD, PH 3",2023-12-21,2024-08-21,244.0
+Finish dates differ,202501,DDC,Coastal Resiliency – Project Area 2,2024-08-17,2024-10-13,57.0
+Finish dates differ,202405,DDC,1150 Commonwealth Ave: Fire Alarm Upgrade,2023-09-14,2023-12-29,106.0
+Finish dates differ,202405,DDC,"INSTALL. OF NEW TRUNK MAIN, VALVES & APPURT. @16A",2024-03-01,2024-07-30,151.0
+Finish dates differ,202501,DDC,SEQ - Install of storm SE & replacement of sanitar,2024-10-09,2025-08-31,326.0
+Finish dates differ,202601,DDC,120-55 QUEENS BLVD.- QUEENS DA TRAINING ROOM,2025-10-17,2025-11-28,42.0
+Finish dates differ,202409,DDC,Central Courts Building:120 Schermerhorn St.,2024-10-25,2024-10-03,-22.0
+Finish dates differ,202409,DDC,Laurelton Roof Replacement,2024-07-22,2024-08-12,21.0
+Finish dates differ,202409,DDC,Leonard Roof Replacement,2024-10-17,2024-09-03,-44.0
+Finish dates differ,202509,DDC,100 CENTRE STREET - WATER TANK,2025-10-15,2025-12-31,77.0
+Finish dates differ,202501,DDC,Mariners Harbor Community Center,2024-10-17,2024-11-30,44.0
+Finish dates differ,202409,DDC,"130 STUYVESANT PLACE EXTERIOR REHAB, DESIGN PHASE",2024-09-12,2024-09-30,18.0
+Finish dates differ,202405,DDC,Muhlenberg HVAC & Related Work,2024-05-01,2024-03-06,-56.0
+Finish dates differ,202509,DDC,Jackson Family Residence:Fire Alarm Upgrade,2025-08-29,2025-10-26,58.0
+Finish dates differ,202409,DDC,SEWER WHEN & WHERE SEQ,2024-10-08,2024-10-09,1.0
+Finish dates differ,202609,DDC,Hamilton Fish Park Branch  Renovation,2026-09-18,2026-09-30,12.0
+Finish dates differ,202405,DDC,Pedestrian Ramp Rehabilitation - Brooklyn,2023-10-26,2023-11-09,14.0
+Finish dates differ,202405,DDC,Pedestrian Ramps Rehabilitation - Brooklyn,2025-04-15,2023-04-17,-729.0
+Finish dates differ,202405,DDC,Simple Upgrades Ped Ramps- Brooklyn and Staten Island,2024-06-28,2024-07-27,29.0
+Finish dates differ,202405,DDC,PELHAM PKWY - Phase 2,2023-09-29,2023-12-22,84.0
+Finish dates differ,202501,DDC,FY21 Prior Notice Sidewalks -Brooklyn,2025-01-31,2025-02-01,1.0
+Finish dates differ,202405,DDC,Prior Notice Sidewalks- Brooklyn,2023-12-29,2024-02-03,36.0
+Finish dates differ,202405,DDC,West 59th St. MTS - Project 2,2023-12-06,2023-09-30,-67.0
+Finish dates differ,202501,DDC,Reconstruction of Regulator HP06,2024-12-02,2025-06-12,192.0
+Finish dates differ,202601,DDC,DUMBO / VINEGAR HILL AREA-Phase II / BED-794,2025-12-19,2025-12-31,12.0
+Finish dates differ,202509,DDC,"RECONSTRUCTION OF FRONT STREET, MANHATTAN",2025-03-10,2025-04-18,39.0
+Finish dates differ,202409,DDC,REGULAR CHAMBER ROOF REPLACEMENT,2024-08-23,2024-08-26,3.0
+Finish dates differ,202509,DDC,Standard Ped Ramp Upgrades and Installs - Citywide,2025-08-07,2025-11-30,115.0
+Finish dates differ,202601,DDC,Simple Upgrades Ped Ramps- Manhattan and Queens,2025-08-01,2025-10-31,91.0
+Finish dates differ,202405,DDC,253 Broadway Landmark's Space Renovations,2024-02-23,2024-02-29,6.0
+Finish dates differ,202509,DDC,Gowanus Community Center Renovation,2025-07-08,2025-07-31,23.0
+Finish dates differ,202405,DDC,Muhlenberg Elevator Upgrade,2024-05-01,2024-03-06,-56.0
+Finish dates differ,202605,DDC,"1400 Williamsbridge Rd, BX.HVAC Replacement",2026-06-22,2026-06-29,7.0
+Finish dates differ,202409,DDC,Replacement of Dist. Water Main in Mundy Lane,2024-09-16,2025-08-19,337.0
+Finish dates differ,202409,DDC,Staten Island 3 Garage - HVAC Replacement,2024-09-03,2024-07-31,-34.0
+Finish dates differ,202609,DDC,Van Nest HVAC Upgrade,2026-07-16,2026-07-15,-1.0
+Finish dates differ,202509,DDC,REPLACEMENT SAN SWRS & DIST WMS IN FOREST HILL RD,2025-09-29,2026-06-08,252.0
+Finish dates differ,202405,DDC,Prior Notice Sidewalks- Brooklyn,2023-09-15,2023-09-16,1.0
+Finish dates differ,202501,DDC,FY21 Prior Notice Sidewalk contract -Bronx,2024-12-02,2025-01-11,40.0
+Finish dates differ,202409,DDC,"NSTALLATION OF TRUNK MAIN IN BAINBRIDGE AVE., ETC.",2024-10-30,2024-11-15,16.0
+Finish dates differ,202405,DDC,GI-DDC Projects-Green Infrastructure,2024-04-30,2024-06-04,35.0
+Finish dates differ,202509,DDC,Gerritsen Beach Building Envelope Rehabilitation,2025-04-25,2025-10-02,160.0
+Finish dates differ,202609,DDC,FY23 Prior Notice Sidewalk - Queens,2026-05-28,2026-07-31,64.0
+Finish dates differ,202405,DDC,"SHC Center Music Hall, Dressing and ADA compliance",2023-09-26,2023-09-29,3.0
+Finish dates differ,202609,DDC,SOUTHEAST QUEENS PRIORITY GRIDS - GROUP 1 (SECONDARY ID: DOTSEQ01),2026-09-01,2026-11-11,71.0
+Finish dates differ,202405,DDC,"STORM & SANITARY SEWERS IN ALVERSON AVENUE, SI",2024-03-29,2024-03-31,2.0
+Finish dates differ,202405,DDC,METS REPLACEMENT OF 7 AIR HANDLING UNITS,2023-12-15,2024-08-31,260.0
+Finish dates differ,202605,DDC,CROTON ABOVE GROUND STRUCTURE AND LANDSCAPING,2026-06-15,2026-06-30,15.0
+Finish dates differ,202605,DDC,CROTON FILTRATION PLANT,2026-06-15,2026-06-30,15.0
+Finish dates differ,202405,DDC,Downtown Art-70 East 4th ST.Renovation,2024-01-11,2024-04-03,83.0
+Finish dates differ,202509,DDC,Studio Museum in Harlem New Building,2024-07-17,2025-07-21,369.0
+Finish dates differ,202405,DDC,"COMBINED SEWER OUTFALL N. 81ST & 19TH AVE, LAG",2024-01-12,2024-02-17,36.0
+Finish dates differ,202601,DDC,Weeksville Heritage Center: Restoration of Hunterfl,2025-12-18,2026-02-27,71.0
+Finish dates differ,202509,DDC,Simple Upgrades Ped Ramps- Queens and the Bronx,2025-07-07,2025-07-08,1.0
+Finish dates differ,202409,DDC,Simple Upgrades Ped Ramps- Queens and the Bronx,2024-07-08,2024-08-13,36.0
+Finish dates differ,202405,DDC,Pedestrian Ramp Rehabilitation - Queens,2023-07-27,2023-10-10,75.0
+Finish dates differ,202601,DDC,FUEL TANK REPLACEMENT,2025-11-22,2026-01-31,70.0
+Finish dates differ,202405,DDC,"Distribution Water Main work in Jay Avenue between Borden Avenue and 66th Street, as well as other locations listed in Page 3 of the attached CPI. Borough of Queens.",2024-06-28,2024-09-14,78.0
+Finish dates differ,202405,DDC,64 E. Fourth Street Buillding Renovation,2023-12-22,2024-02-29,69.0
+Finish dates differ,202601,DDC,NYPD: REPLACEMENT OF FRONT DESKS/ BRONX PRECINCTS,2025-02-18,2025-10-30,254.0
+Finish dates differ,202509,DDC,Poppenhusen Institute Window/Façade Restoration,2025-09-10,2025-10-17,37.0
+Finish dates differ,202405,DDC,Manhattan Pet Adoption Center,2024-02-28,2024-02-07,-21.0
+Finish dates differ,202509,DDC,"Water Main Lining Contract, Citywide",2025-03-11,2026-03-15,369.0
+Finish dates differ,202509,DDC,"WATERMAIN REPLACEMENT IN ORIENTAL BLVD, BROOKLYN",2025-08-22,2025-09-29,38.0
+Finish dates differ,202501,DDC,BROAD CHANNEL BULKHEADS - PH II,2024-10-18,2024-10-19,1.0
+Finish dates differ,202501,DDC,West Farms Entrance & Interior Door ADA Upgrade,2024-11-08,2024-11-30,22.0
+Finish dates differ,202409,DDC,Perform Wetland Mitigation work in Four Sparrow Marsh in the Mill Basin area of Brooklyn.,2024-10-15,2024-12-02,48.0
+Finish dates differ,202405,DDC,Citywide Emergency Reconstruction of Water Mains,2026-01-01,2025-01-01,-365.0
+Finish dates differ,202401,DDC,Install Distribution water mains throughout Queens and/or Bronx as directed by Distribution Engineer.,2027-02-16,2025-10-14,-490.0
+Finish dates differ,202405,DDC,Install Distribution water mains throughout Queens and/or Bronx as directed by Distribution Engineer.,2027-09-14,2025-10-14,-700.0
+Finish dates differ,202409,DDC,Install Distribution water mains throughout Queens and/or Bronx as directed by Distribution Engineer.,2027-09-14,2025-10-14,-700.0
+Finish dates differ,202501,DDC,Install Distribution water mains throughout Queens and/or Bronx as directed by Distribution Engineer.,2027-09-14,2025-10-14,-700.0
+Finish dates differ,202401,DDC,Citywide Emergency Reconstruction of Sewers,2025-11-26,2025-01-20,-310.0
+Finish dates differ,202609,DDC,"Asphalt Plant - Curb & Fence, 131-21 Northern Boulevard, Queens",2026-06-24,2026-06-30,6.0
+Finish dates differ,202601,DDC,Prior Notice Sidewalk - MWB (construction only contract),2025-11-14,2026-04-04,141.0
+Finish dates differ,202509,DDC,Hunters Point Library Emergency ADA Modifications,2025-06-26,2025-08-06,41.0
+Finish dates differ,202509,DDC,One Police Plaza Paving and Landscaping,2025-02-04,2025-06-30,146.0
+Finish dates differ,202305,DEP,CAT-213F - Chemical Addition Facility at Pleasantville Alum Plant,2023-06-01,2022-03-29,-429.0
+Finish dates differ,202509,DEP,CAT-212C - Schoharie Reservoir Low Level Outlet,2025-10-04,2026-10-05,366.0
+Finish dates differ,202501,DEP,BB-215-L - Power Distribution at Bowery Bay WWTP,2025-02-22,2024-02-22,-366.0
+Finish dates differ,202405,DEP,NR-44 - Riverbank State Park Feeder Separation,2024-05-16,2025-05-17,366.0
+Finish dates differ,202509,DEP,PS-313 - Reconstruction of 235TH Street Pumping Station,2025-07-30,2026-07-30,365.0
+Finish dates differ,202509,DEP,Reconstruction of Motor Control Centers in the Thickener Building at Hunts Point WWTP,2025-05-20,2026-05-20,365.0
+Finish dates differ,202601,DEP,Upgrade of three (3) 4160 Volt Motor Control Centers at Red Hook Plant,2023-05-12,2025-12-31,964.0
+Finish dates differ,202501,DEP,installation of Access Control and Digital Video Surveillance System at Red Hook WWTP,2024-11-15,2025-03-01,106.0
+Finish dates differ,202605,DEP,GI-CONS-3,2026-05-21,2026-08-21,92.0
+Finish dates differ,202609,DHS,Stockholm Boiler Upgrade- 99 STOCKHOLM STREET,2028-05-15,2029-05-15,365.0
+Finish dates differ,202609,DHS,Seneca Roof and Façade- 1215 SENECA AVENUE,2028-12-15,2029-11-15,335.0
+Finish dates differ,202609,DHS,Fannie Barnes Exterior Reconstruction- 829 SARATOGA AVE,2030-07-15,2029-12-15,-212.0
+Finish dates differ,202609,DHS,McDonough Boiler- 771 McDONOUGH ST,2028-08-30,2029-08-30,365.0
+Finish dates differ,202609,DHS,Jamaica Family Exterior Façade Reconstruction- 175-10 88th AVE,2028-12-30,2030-06-30,547.0
+Finish dates differ,202609,DHS,Catherine Electrical - 78 CATHERINE ST,2028-07-31,2029-07-31,365.0
+Finish dates differ,202609,DHS,Third St Façade and Interior Staircase Reconstruction- 8 EAST 3 STREET,2030-07-15,2029-12-15,-212.0
+Finish dates differ,202609,DHS,282 EAST 3 STREET -Exterior Upgrade: Façade and Roof Reconstruction,2029-03-15,2030-03-15,365.0
+Finish dates differ,202609,DHS,Fannie Barnes Boiler Room Upgrade- 829 SARATOGA AVE,2030-07-15,2028-07-15,-730.0
+Finish dates differ,202609,DHS,Pamoja Interior Flooring Upgrade- 357 MARCUS GARVEY BOULEVARD,2028-04-15,2029-04-15,365.0
+Finish dates differ,202609,DHS,Kenton Hall Chimney Reconstruction- 333 Bowery,2026-09-30,2026-12-15,76.0
+Finish dates differ,202609,DHS,George Daly Façade and Window-269 East 4th St,2029-03-30,2028-03-30,-365.0
+Finish dates differ,202609,DHS,Fort Washington Floors- 651 WEST 168 STREET,2027-02-28,2027-06-15,107.0
+Finish dates differ,202609,DHS,Franklin Armory Roof- 1122 FRANKLIN AVE,2028-08-15,2028-05-15,-92.0
+Finish dates differ,202609,DHS,Regent Boiler and Control System  Reconstruction - 2720 BROADWAY,2028-03-15,2029-03-15,365.0
+Finish dates differ,202609,DHS,Flatlands Fire Alarm Upgrade - 10875 Ave D,2029-07-15,2028-09-15,-303.0
+Finish dates differ,202609,DHS,Catherine St Bathrooms - 78 CATHERINE ST,2025-12-30,2027-03-15,440.0
+Finish dates differ,202609,DHS,8 EAST 3 STREET- Kitchen Upgrade,2023-08-18,2028-09-30,1870.0
+Finish dates differ,202609,DHS,Fort Washington Boiler- 651 WEST 168 STREET,2026-12-30,2027-09-30,274.0
+Finish dates differ,202609,DHS,Auburn Bathrooms- 39 Auburn Place,2028-03-15,2028-12-31,291.0
+Finish dates differ,202609,DHS,Borden Ave Flood Mitigation- 21-10 Borden Avenue,2027-12-15,2028-12-15,366.0
+Finish dates differ,202609,DHS,LINDEN BOILER RECONSTRUCTION,2028-12-12,2029-03-30,108.0
+Finish dates differ,202609,DHS,8 EAST THIRD STREET ELEVATOR REHABILITATION,2028-12-12,2029-03-15,93.0
+Finish dates differ,202609,DHS,SPRINGFIELD BLD BOILER RECONSTRUCTION,2028-04-15,2029-03-30,349.0
+Finish dates differ,202405,DOHMH,East Harlem Health Center Elevator Modernzation,2024-05-30,2024-04-30,-30.0
+Finish dates differ,202601,DOHMH,East Harlem boilers replacement,2025-12-01,2025-08-01,-122.0
+Finish dates differ,202609,DOT,BRC253D Williamsburg Bridge Contract 9,2026-06-12,2026-06-28,16.0
+Finish dates differ,202505,DOT,SIF Diesel Exhaust Fluid (DEF) Storage & Distribution,2025-01-31,2024-12-12,-50.0
+Finish dates differ,202409,DPR,Washington Park Dog Run Reconstruction,2024-09-25,2024-11-11,47.0
+Finish dates differ,202601,DPR,Queens Medians Planting and Reconstruction,2025-06-26,2026-07-16,385.0
+Finish dates differ,202509,DPR,"Joyce Kilmer Park, Hoyt Playground, and Thomas Jefferson Park Compact Prefabricated Public Restroom Buildings Construction",2025-06-05,2025-06-03,-2.0
+Finish dates differ,202305,DSNY,Brooklyn 1 and 4 Hot Water Heaters Replacement,2023-09-30,2024-09-30,366.0
+Finish dates differ,202309,DSNY,Brooklyn 1 and 4 Hot Water Heaters Replacement,2024-03-31,2024-09-30,183.0
+Finish dates differ,202609,DSNY,Manhattan Henry St Roof Replacement,2022-11-30,2026-10-31,1431.0
+Finish dates differ,202601,DSNY,Brooklyn 3 Garage New Construction,2026-04-03,2025-12-01,-123.0
+Finish dates differ,202409,DSNY,Brooklyn 1 and 4 Hot Water Heaters Replacement,2024-09-30,2024-03-31,-183.0
+Finish dates differ,202609,DSNY,Manhattan 3 Garage Rehabilitation,2025-04-30,2026-06-30,426.0
+Finish dates differ,202505,EDC,BAT Pier 4 Ferry Landing Upgrades,2022-04-14,2025-12-31,1357.0
+Finish dates differ,202505,EDC,Home Street Building Demolition,2025-02-26,2025-04-01,34.0
+Finish dates differ,202501,EDC,Stuyvesant Cove Bulkhead Rehabilitation,2024-11-12,2024-12-31,49.0
+Finish dates differ,202505,EDC,College Point - 132nd Street - Linden Place Extension,2025-06-01,2025-06-15,14.0
+Finish dates differ,202509,EDC,Coney West,2025-04-30,2025-06-30,61.0
+Finish dates differ,202509,EDC,Solar 2 Facility Construction,2025-06-01,2025-12-31,213.0
+Finish dates differ,202509,EDC,Sunset Park Infrastructure,2025-06-30,2025-12-31,184.0
+Finish dates differ,202505,EDC,CitiStorage,2025-04-30,2025-01-13,-107.0
+Finish dates differ,202605,EDC,Piers 88 & 90 Cluster Encapsulation Project Phase 3,2026-01-31,2026-05-31,120.0
+Finish dates differ,202609,EDC,SIUH Ballpark Capital Improvements,2025-06-01,2026-11-01,518.0
+Finish dates differ,202401,FDNY,FDNY - Lighting Upgrades at 11 FDNY Facilities,2024-12-01,2024-09-30,-62.0
+Finish dates differ,202401,FDNY,FDNY - PV Installation at 4 Facilities,2024-09-01,2024-05-31,-93.0
+Finish dates differ,202401,FDNY,APPARATUS FLOOR - EC294,2026-10-01,2024-09-01,-760.0
+Finish dates differ,202401,FDNY,Multi-Component Renovations - EC159,2024-07-31,2025-11-01,458.0
+Finish dates differ,202401,FDNY,Multi-Component Renovations - EC218,2024-02-28,2024-02-21,-7.0
+Finish dates differ,202405,FDNY,Multi-Component Renovations - EC74,2024-04-24,2024-03-30,-25.0
+Finish dates differ,202405,FDNY,ROOF AND WATERPROOFING - EC54,2024-06-30,2024-02-28,-123.0
+Finish dates differ,202505,FDNY,New Sewer Main and Pumping Station - Outside Plant Garage,2024-09-15,2024-05-31,-107.0
+Finish dates differ,202401,FDNY,WINDOW REPLACEMENT - EC329,2024-05-01,2024-05-31,30.0
+Finish dates differ,202601,FDNY,Roofing and Waterproofing - EC325,2026-01-30,2025-11-30,-61.0
+Finish dates differ,202601,FDNY,Cellar Reconstruction - EC299,2025-11-07,2025-11-30,23.0
+Finish dates differ,202505,FDNY,Generator  - EC165,2025-06-01,2025-05-01,-31.0
+Finish dates differ,202601,FDNY,Generator  - EC246,2026-02-01,2026-01-15,-17.0
+Finish dates differ,202405,FDNY,Generator  - EC74,2024-04-24,2024-03-30,-25.0
+Finish dates differ,202401,FDNY,Window Replacement - EC316,2024-02-15,2023-08-01,-198.0
+Finish dates differ,202401,FDNY,Window Replacement - EC330,2024-09-23,2024-03-30,-177.0
+Finish dates differ,202505,FDNY,Windown Replacement - EC22,2025-05-30,2025-03-31,-60.0
+Finish dates differ,202405,FDNY,Window Replacement - EC74,2024-04-24,2024-03-30,-25.0
+Finish dates differ,202501,FDNY,FDNY - Lighting upgrades at 14 buildings at  FDNY center,2024-04-29,2025-06-30,427.0
+Finish dates differ,202505,FDNY,Fort Totten Building # 317 Demolition,2025-04-15,2025-04-30,15.0
+Finish dates differ,202601,FDNY,Ida Storm Water Damage Restoration - EC299,2025-11-07,2025-11-30,23.0
+Finish dates differ,202601,FDNY,OVERHEAD DOOR - EC 311,2026-11-15,2026-01-31,-288.0
+Finish dates differ,202601,FDNY,OVERHEAD DOOR - EC 314,2025-11-15,2025-12-31,46.0
+Finish dates differ,202601,FDNY,OVERHEAD DOOR - EC 325/LADDER 163,2025-11-15,2025-11-30,15.0
+Finish dates differ,202505,FDNY,Generator - EC157,2025-06-15,2025-06-01,-14.0
+Finish dates differ,202501,NYPD,11 FRONT STR RENOVATION,2024-12-15,2025-06-10,177.0
+Finish dates differ,202501,NYPD,"BOILER REPLACEMENT AT 68TH, 76TH AND 102ND PCTS",2024-11-30,2025-05-30,181.0
+Finish dates differ,202501,NYPD,68 PCT,2024-11-30,2025-05-30,181.0
+Finish dates differ,202501,NYPD,76 PCT,2024-11-30,2025-05-30,181.0
+Finish dates differ,202501,NYPD,49th PCT,2024-12-30,2025-04-20,111.0
+Finish dates differ,202501,NYPD,115 PCT,2024-12-30,2025-04-20,111.0
+Finish dates differ,202501,NYPD,MTN,2024-12-30,2025-04-20,111.0
+Finish dates differ,202501,NYPD,REPLACEMENT OF GASOLINE PIPES AT HARBOR GEORGE,2024-09-30,2025-05-30,242.0
+Finish dates differ,202501,NYPD,REHABILITATION OF 67TH PCT ELEVATOR,2025-02-28,2025-04-15,46.0
+Finish dates differ,202501,NYPD,REHABILITATION OF 48TH PCT ELEVATOR,2025-02-28,2025-04-15,46.0
+Missing from details,202501,CUNY,DOHMH - Relocation Warehouse from 540 Kingsland Ave Brooklyn,in schedule file,missing from details file,
+Missing from details,202505,CUNY,DOHMH - Relocation Warehouse from 540 Kingsland Ave Brooklyn,in schedule file,missing from details file,
+Missing from details,202509,CUNY,DOHMH - Relocation Warehouse from 540 Kingsland Ave Brooklyn,in schedule file,missing from details file,
+Missing from details,202601,CUNY,DOHMH - Relocation Warehouse from 540 Kingsland Ave Brooklyn,in schedule file,missing from details file,
+Missing from details,202605,CUNY,DOHMH - Relocation Warehouse from 540 Kingsland Ave Brooklyn,in schedule file,missing from details file,
+Missing from details,202609,CUNY,DOHMH - Relocation Warehouse from 540 Kingsland Ave Brooklyn,in schedule file,missing from details file,
+Missing from details,202309,DCAS,CUNY - Bronx Community College Campus: Colston Hall,in schedule file,missing from details file,
+Missing from details,202401,DCAS,CUNY - Bronx Community College Campus: Colston Hall,in schedule file,missing from details file,
+Missing from details,202405,DCAS,CUNY - Bronx Community College Campus: Colston Hall,in schedule file,missing from details file,
+Missing from details,202409,DCAS,CUNY - Bronx Community College Campus: Colston Hall,in schedule file,missing from details file,
+Missing from details,202501,DCAS,CUNY - Bronx Community College Campus: Colston Hall,in schedule file,missing from details file,
+Missing from details,202505,DCAS,CUNY - Bronx Community College Campus: Colston Hall,in schedule file,missing from details file,
+Missing from details,202509,DCAS,CUNY - Bronx Community College Campus: Colston Hall,in schedule file,missing from details file,
+Missing from details,202309,DCAS,CUNY - Bronx Community College Campus: Loew Hall,in schedule file,missing from details file,
+Missing from details,202401,DCAS,CUNY - Bronx Community College Campus: Loew Hall,in schedule file,missing from details file,
+Missing from details,202405,DCAS,CUNY - Bronx Community College Campus: Loew Hall,in schedule file,missing from details file,
+Missing from details,202409,DCAS,CUNY - Bronx Community College Campus: Loew Hall,in schedule file,missing from details file,
+Missing from details,202501,DCAS,CUNY - Bronx Community College Campus: Loew Hall,in schedule file,missing from details file,
+Missing from details,202505,DCAS,CUNY - Bronx Community College Campus: Loew Hall,in schedule file,missing from details file,
+Missing from details,202509,DCAS,CUNY - Bronx Community College Campus: Loew Hall,in schedule file,missing from details file,
+Missing from details,202309,DCAS,CUNY - Bronx Community College Campus: Nichols Hall,in schedule file,missing from details file,
+Missing from details,202401,DCAS,CUNY - Bronx Community College Campus: Nichols Hall,in schedule file,missing from details file,
+Missing from details,202405,DCAS,CUNY - Bronx Community College Campus: Nichols Hall,in schedule file,missing from details file,
+Missing from details,202409,DCAS,CUNY - Bronx Community College Campus: Nichols Hall,in schedule file,missing from details file,
+Missing from details,202501,DCAS,CUNY - Bronx Community College Campus: Nichols Hall,in schedule file,missing from details file,
+Missing from details,202505,DCAS,CUNY - Bronx Community College Campus: Nichols Hall,in schedule file,missing from details file,
+Missing from details,202509,DCAS,CUNY - Bronx Community College Campus: Nichols Hall,in schedule file,missing from details file,
+Missing from details,202401,DCAS,NYPD - COLLEGE POINT TOW POUND,in schedule file,missing from details file,
+Missing from details,202309,DCAS,ACS - 110 William Street Relocation,in schedule file,missing from details file,
+Missing from details,202401,DCAS,ACS - 110 William Street Relocation,in schedule file,missing from details file,
+Missing from details,202409,DCAS,OCA - 1 Willoughby Sq,in schedule file,missing from details file,
+Missing from details,202501,DCAS,OCA - 1 Willoughby Sq,in schedule file,missing from details file,
+Missing from details,202505,DCAS,OCA - 1 Willoughby Sq,in schedule file,missing from details file,
+Missing from details,202509,DCAS,OCA - 1 Willoughby Sq,in schedule file,missing from details file,
+Missing from details,202601,DCAS,OCA - 1 Willoughby Sq,in schedule file,missing from details file,
+Missing from details,202605,DCAS,OCA - 1 Willoughby Sq,in schedule file,missing from details file,
+Missing from details,202609,DCAS,OCA - 1 Willoughby Sq,in schedule file,missing from details file,
+Missing from details,202609,DCAS,FDNY - Multisite - ECMs at 8 Fire Houses,in schedule file,missing from details file,
+Missing from details,202305,DDC,Reconstruction of Existing Sewers,in schedule file,missing from details file,
+Missing from details,202405,DDC,Reconstruction of Existing Sewers,in schedule file,missing from details file,
+Missing from details,202501,DDC,Reconstruction of Existing Sewers,in schedule file,missing from details file,
+Missing from details,202505,DDC,Reconstruction of Existing Sewers,in schedule file,missing from details file,
+Missing from details,202509,DDC,Reconstruction of Existing Sewers,in schedule file,missing from details file,
+Missing from details,202305,DDC,Simple Upgrades Ped Ramps- Brooklyn and Staten Island,in schedule file,missing from details file,
+Missing from details,202309,DDC,Simple Upgrades Ped Ramps- Brooklyn and Staten Island,in schedule file,missing from details file,
+Missing from details,202405,DDC,Simple Upgrades Ped Ramps- Brooklyn and Staten Island,in schedule file,missing from details file,
+Missing from details,202305,DDC,Install Distribution water mains throughout Brooklyn and Staten Island as directed by Distribution Engineer.,in schedule file,missing from details file,
+Missing from details,202309,DDC,Install Distribution water mains throughout Brooklyn and Staten Island as directed by Distribution Engineer.,in schedule file,missing from details file,
+Missing from details,202401,DDC,Install Distribution water mains throughout Brooklyn and Staten Island as directed by Distribution Engineer.,in schedule file,missing from details file,
+Missing from details,202405,DDC,Install Distribution water mains throughout Brooklyn and Staten Island as directed by Distribution Engineer.,in schedule file,missing from details file,
+Missing from details,202409,DDC,Install Distribution water mains throughout Brooklyn and Staten Island as directed by Distribution Engineer.,in schedule file,missing from details file,
+Missing from details,202501,DDC,Install Distribution water mains throughout Brooklyn and Staten Island as directed by Distribution Engineer.,in schedule file,missing from details file,
+Missing from details,202305,DDC,"INSTALL NEW CATCH BASINS & RECON, BROOKLYN & SI",in schedule file,missing from details file,
+Missing from details,202309,DDC,"INSTALL NEW CATCH BASINS & RECON, BROOKLYN & SI",in schedule file,missing from details file,
+Missing from details,202401,DDC,"INSTALL NEW CATCH BASINS & RECON, BROOKLYN & SI",in schedule file,missing from details file,
+Missing from details,202405,DDC,"INSTALL NEW CATCH BASINS & RECON, BROOKLYN & SI",in schedule file,missing from details file,
+Missing from details,202309,DDC,"RECONSTRUCTION OF EXISTING SEWERS, STATEN ISLAND",in schedule file,missing from details file,
+Missing from details,202401,DDC,"RECONSTRUCTION OF EXISTING SEWERS, STATEN ISLAND",in schedule file,missing from details file,
+Missing from details,202405,DDC,"RECONSTRUCTION OF EXISTING SEWERS, STATEN ISLAND",in schedule file,missing from details file,
+Missing from details,202305,DDC,Astoria Bath House Sewer and Plumbing Restoration,in schedule file,missing from details file,
+Missing from details,202305,DDC,Exterior envelope renovation,in schedule file,missing from details file,
+Missing from details,202305,DDC,227 Duffield St. - Temporary Seal and Stabilization,in schedule file,missing from details file,
+Missing from details,202309,DDC,CITYWIDE COMPLEX PEDESTRIAN RAMPS - BK,in schedule file,missing from details file,
+Missing from details,202305,DDC,CITYWIDE COMPLEX PEDESTRIAN RAMPS - BK,in schedule file,missing from details file,
+Missing from details,202401,DDC,CITYWIDE COMPLEX PEDESTRIAN RAMPS - BK,in schedule file,missing from details file,
+Missing from details,202405,DDC,CITYWIDE COMPLEX PEDESTRIAN RAMPS - BK,in schedule file,missing from details file,
+Missing from details,202409,DDC,CITYWIDE COMPLEX PEDESTRIAN RAMPS - BK,in schedule file,missing from details file,
+Missing from details,202305,DDC,Install Distribution water mains throughout Queens and/or Bronx as directed by Distribution Engineer.,in schedule file,missing from details file,
+Missing from details,202401,DDC,Install Distribution water mains throughout Queens and/or Bronx as directed by Distribution Engineer.,in schedule file,missing from details file,
+Missing from details,202405,DDC,Install Distribution water mains throughout Queens and/or Bronx as directed by Distribution Engineer.,in schedule file,missing from details file,
+Missing from details,202501,DDC,Install Distribution water mains throughout Queens and/or Bronx as directed by Distribution Engineer.,in schedule file,missing from details file,
+Missing from details,202305,DDC,Distribution water main replacement work in Mace Avenue between Olinville Avenue and Cruger Avenue.,in schedule file,missing from details file,
+Missing from details,202309,DDC,"Emergency Sewer Lining Contract, Citywide",in schedule file,missing from details file,
+Missing from details,202401,DDC,"Emergency Sewer Lining Contract, Citywide",in schedule file,missing from details file,
+Missing from details,202405,DDC,"Emergency Sewer Lining Contract, Citywide",in schedule file,missing from details file,
+Missing from details,202305,DDC,FY24 Standard Pedestrian Ramp Installations at Priority Unramped Locations Citywide,in schedule file,missing from details file,
+Missing from details,202409,DDC,Heckscher Building West Facade Renovation,in schedule file,missing from details file,
+Missing from details,202305,DDC,Installation of 48” Steel Trunk Water Main,in schedule file,missing from details file,
+Missing from details,202309,DDC,Installation of 48” Steel Trunk Water Main,in schedule file,missing from details file,
+Missing from details,202401,DDC,Installation of 48” Steel Trunk Water Main,in schedule file,missing from details file,
+Missing from details,202405,DDC,Installation of 48” Steel Trunk Water Main,in schedule file,missing from details file,
+Missing from details,202305,DDC,Lining Interceptor Assets in Rockaway,in schedule file,missing from details file,
+Missing from details,202305,DDC,Pedestrian Ramps Rehabilitation - Brooklyn,in schedule file,missing from details file,
+Missing from details,202309,DDC,Pedestrian Ramps Rehabilitation - Brooklyn,in schedule file,missing from details file,
+Missing from details,202401,DDC,Pedestrian Ramps Rehabilitation - Brooklyn,in schedule file,missing from details file,
+Missing from details,202409,DDC,Pedestrian Ramps Rehabilitation - Brooklyn,in schedule file,missing from details file,
+Missing from details,202501,DDC,Reconstruction of Existing Sewers,in schedule file,missing from details file,
+Missing from details,202505,DDC,Reconstruction of Existing Sewers,in schedule file,missing from details file,
+Missing from details,202509,DDC,Reconstruction of Existing Sewers,in schedule file,missing from details file,
+Missing from details,202409,DDC,Reconstruction of Existing Sewers,in schedule file,missing from details file,
+Missing from details,202409,DDC,Reconstruction of Existing Sewers,in schedule file,missing from details file,
+Missing from details,202305,DDC,Standard Ped Ramp Upgrades and Installs - Citywide,in schedule file,missing from details file,
+Missing from details,202409,DDC,Simple Upgrades Ped Ramps- Brooklyn,in schedule file,missing from details file,
+Missing from details,202305,DDC,Prior Notice Sidewalks- Queens,in schedule file,missing from details file,
+Missing from details,202305,DDC,"RECONSTRUCTION OF WATER MAIN IN AVENUE S, BK",in schedule file,missing from details file,
+Missing from details,202305,DDC,Aaron Davis Hall/Harlem Stage Gatehouse HVAC,in schedule file,missing from details file,
+Missing from details,202305,DDC,BCM-HVAC Upgrades,in schedule file,missing from details file,
+Missing from details,202305,DDC,VIT CLAY PIPE SEWERS - STATEN ISLAND,in schedule file,missing from details file,
+Missing from details,202409,DDC,VIT CLAY PIPE SEWERS - STATEN ISLAND,in schedule file,missing from details file,
+Missing from details,202409,DDC,"RECONSTRUCTION OF EXISTING SEWERS, STATEN ISLAND",in schedule file,missing from details file,
+Missing from details,202309,DDC,"Emergency Guniting of Sewers, Citywide",in schedule file,missing from details file,
+Missing from details,202309,DDC,"Emergency Sewer Lining Contract, Borough of Brooklyn and Staten Island",in schedule file,missing from details file,
+Missing from details,202309,DDC,"Emergency Sewer Lining Contract, Borough of Manhattan",in schedule file,missing from details file,
+Missing from details,202409,DDC,"Emergency Sewer Lining Contract, Borough of Manhattan",in schedule file,missing from details file,
+Missing from details,202309,DDC,"Reconstruction of Existing Sewers, North Brooklyn",in schedule file,missing from details file,
+Missing from details,202309,DDC,"Reconstruction of existing sewers, South Brooklyn",in schedule file,missing from details file,
+Missing from details,202309,DDC,"Reconstruction of Existing Sewers, the Staten Island",in schedule file,missing from details file,
+Missing from details,202309,DDC,Citywide Emergency Reconstruction of Water Mains,in schedule file,missing from details file,
+Missing from details,202409,DDC,Citywide Emergency Reconstruction of Water Mains,in schedule file,missing from details file,
+Missing from details,202501,DDC,Citywide Emergency Reconstruction of Water Mains,in schedule file,missing from details file,
+Missing from details,202309,DDC,Park Slope Armory Investigation and Stabilization,in schedule file,missing from details file,
+Missing from details,202401,DDC,Park Slope Armory Investigation and Stabilization,in schedule file,missing from details file,
+Missing from details,202405,DDC,Park Slope Armory Investigation and Stabilization,in schedule file,missing from details file,
+Missing from details,202409,DDC,Park Slope Armory Investigation and Stabilization,in schedule file,missing from details file,
+Missing from details,202309,DDC,HWPR24 Series Standard Ped Ramp Upgrades,in schedule file,missing from details file,
+Missing from details,202309,DDC,HWPR24 Series Standard Ped Ramp Upgrades,in schedule file,missing from details file,
+Missing from details,202409,DDC,22 READE ST - SIDEWALK VAULT RECONSTRUCTION,in schedule file,missing from details file,
+Missing from details,202309,DDC,VIT CLAY PIPE SEWERS - STATEN ISLAND,in schedule file,missing from details file,
+Missing from details,202401,DDC,VIT CLAY PIPE SEWERS - STATEN ISLAND,in schedule file,missing from details file,
+Missing from details,202405,DDC,VIT CLAY PIPE SEWERS - STATEN ISLAND,in schedule file,missing from details file,
+Missing from details,202409,DDC,VIT CLAY PIPE SEWERS - STATEN ISLAND,in schedule file,missing from details file,
+Missing from details,202409,DDC,"RECONSTRUCTION OF VIT CLAY PIPE SEWERS, SI",in schedule file,missing from details file,
+Missing from details,202309,DDC,Citywide Emergency Reconstruction of Sewers,in schedule file,missing from details file,
+Missing from details,202405,DDC,Citywide Emergency Reconstruction of Sewers,in schedule file,missing from details file,
+Missing from details,202409,DDC,Citywide Emergency Reconstruction of Sewers,in schedule file,missing from details file,
+Missing from details,202501,DDC,Citywide Emergency Reconstruction of Sewers,in schedule file,missing from details file,
+Missing from details,202505,DDC,Citywide Emergency Reconstruction of Sewers,in schedule file,missing from details file,
+Missing from details,202509,DDC,Citywide Emergency Reconstruction of Sewers,in schedule file,missing from details file,
+Missing from details,202601,DDC,Citywide Emergency Reconstruction of Sewers,in schedule file,missing from details file,
+Missing from details,202605,DDC,Citywide Emergency Reconstruction of Sewers,in schedule file,missing from details file,
+Missing from details,202609,DDC,Citywide Emergency Reconstruction of Sewers,in schedule file,missing from details file,
+Missing from details,202309,DDC,"Reconstruction of Existing Sewers, North Queens",in schedule file,missing from details file,
+Missing from details,202309,DDC,"Reconstruction of Existing Sewers, the Bronx",in schedule file,missing from details file,
+Missing from details,202309,DDC,State Touring Routes Resurfacing contract,in schedule file,missing from details file,
+Missing from details,202309,DDC,HWPR24 Series Standard Ped Ramp Upgrades,in schedule file,missing from details file,
+Missing from details,202309,DDC,HWPR24 Series Standard Pedestrian Ramp Upgrades,in schedule file,missing from details file,
+Missing from details,202405,DDC,Grand Concourse - Exterior Rehabilitation and HVAC,in schedule file,missing from details file,
+Missing from details,202409,DDC,Grand Concourse - Exterior Rehabilitation and HVAC,in schedule file,missing from details file,
+Missing from details,202501,DDC,Grand Concourse - Exterior Rehabilitation and HVAC,in schedule file,missing from details file,
+Missing from details,202505,DDC,Grand Concourse - Exterior Rehabilitation and HVAC,in schedule file,missing from details file,
+Missing from details,202509,DDC,Grand Concourse - Exterior Rehabilitation and HVAC,in schedule file,missing from details file,
+Missing from details,202601,DDC,Grand Concourse - Exterior Rehabilitation and HVAC,in schedule file,missing from details file,
+Missing from details,202605,DDC,Grand Concourse - Exterior Rehabilitation and HVAC,in schedule file,missing from details file,
+Missing from details,202609,DDC,Grand Concourse - Exterior Rehabilitation and HVAC,in schedule file,missing from details file,
+Missing from details,202309,DDC,This project will reconstruct the Concourse Village West retaining wall (WIN 2-2415-70) and the Concourse Village West roadway from 153rd to 156th Street.,in schedule file,missing from details file,
+Missing from details,202405,DDC,Touro College Temporary Showers,in schedule file,missing from details file,
+Missing from details,202409,DDC,Touro College Temporary Showers,in schedule file,missing from details file,
+Missing from details,202405,DDC,Curb Contracts - Brooklyn and Staten Island.,in schedule file,missing from details file,
+Missing from details,202405,DDC,"The curb contract will repair curbs and install curb in front of private homes and City-owned properties. Repairs may be adjacent to grass-strips, tree pits and sidewalks.",in schedule file,missing from details file,
+Missing from details,202405,DDC,FY24 Prior Notice Sidewalk - Brooklyn,in schedule file,missing from details file,
+Missing from details,202405,DDC,FY24 Prior Notice Sidewalk - Manhattan,in schedule file,missing from details file,
+Missing from details,202405,DDC,FY24 Prior Notice Sidewalk - Queens,in schedule file,missing from details file,
+Missing from details,202405,DDC,FY24 Prior Notice Sidewalk - Staten Island,in schedule file,missing from details file,
+Missing from details,202405,DDC,FY24 Prior Notice Sidewalk - Staten Island,in schedule file,missing from details file,
+Missing from details,202409,DDC,FY24 Prior Notice Sidewalk - Staten Island,in schedule file,missing from details file,
+Missing from details,202501,DDC,FY24 Prior Notice Sidewalk - Staten Island,in schedule file,missing from details file,
+Missing from details,202405,DDC,Hunters Point Library Emergency ADA Modifications,in schedule file,missing from details file,
+Missing from details,202405,DDC,Emergency Declaration Project for Chapel Stabilization at the request of NYC Parks Department,in schedule file,missing from details file,
+Missing from details,202409,DDC,Emergency Declaration Project for Chapel Stabilization at the request of NYC Parks Department,in schedule file,missing from details file,
+Missing from details,202501,DDC,Emergency Declaration Project for Chapel Stabilization at the request of NYC Parks Department,in schedule file,missing from details file,
+Missing from details,202505,DDC,Emergency Declaration Project for Chapel Stabilization at the request of NYC Parks Department,in schedule file,missing from details file,
+Missing from details,202509,DDC,Emergency Declaration Project for Chapel Stabilization at the request of NYC Parks Department,in schedule file,missing from details file,
+Missing from details,202601,DDC,Emergency Declaration Project for Chapel Stabilization at the request of NYC Parks Department,in schedule file,missing from details file,
+Missing from details,202405,DDC,This study aims to provide solutions to mitigate flooding and sewer backups in the Stapleton & Clifton neighborhoods of Staten Island.,in schedule file,missing from details file,
+Missing from details,202409,DDC,This study aims to provide solutions to mitigate flooding and sewer backups in the Stapleton & Clifton neighborhoods of Staten Island.,in schedule file,missing from details file,
+Missing from details,202501,DDC,This study aims to provide solutions to mitigate flooding and sewer backups in the Stapleton & Clifton neighborhoods of Staten Island.,in schedule file,missing from details file,
+Missing from details,202505,DDC,This study aims to provide solutions to mitigate flooding and sewer backups in the Stapleton & Clifton neighborhoods of Staten Island.,in schedule file,missing from details file,
+Missing from details,202509,DDC,This study aims to provide solutions to mitigate flooding and sewer backups in the Stapleton & Clifton neighborhoods of Staten Island.,in schedule file,missing from details file,
+Missing from details,202601,DDC,This study aims to provide solutions to mitigate flooding and sewer backups in the Stapleton & Clifton neighborhoods of Staten Island.,in schedule file,missing from details file,
+Missing from details,202605,DDC,This study aims to provide solutions to mitigate flooding and sewer backups in the Stapleton & Clifton neighborhoods of Staten Island.,in schedule file,missing from details file,
+Missing from details,202609,DDC,This study aims to provide solutions to mitigate flooding and sewer backups in the Stapleton & Clifton neighborhoods of Staten Island.,in schedule file,missing from details file,
+Missing from details,202409,DDC,"Emergency Sewer Lining Contract, Citywide",in schedule file,missing from details file,
+Missing from details,202501,DDC,FY26 Curb contract - Brooklyn &  Staten Island,in schedule file,missing from details file,
+Missing from details,202501,DDC,HWPR25 Series Standard Ped Ramp Upgrades - Brooklyn and Queens,in schedule file,missing from details file,
+Missing from details,202501,DDC,HWPR25 Series Standard Ped Ramp Upgrades,in schedule file,missing from details file,
+Missing from details,202501,DDC,HWPR25 Series Standard Ped Ramp Upgrades,in schedule file,missing from details file,
+Missing from details,202505,DDC,HWPR25 Series Standard Ped Ramp Upgrades,in schedule file,missing from details file,
+Missing from details,202509,DDC,HWPR25 Series Standard Ped Ramp Upgrades,in schedule file,missing from details file,
+Missing from details,202505,DDC,FY25 Prior Notice Sidewalk - Brooklyn,in schedule file,missing from details file,
+Missing from details,202505,DDC,FY25 Prior Notice Sidewalk - Manhattan,in schedule file,missing from details file,
+Missing from details,202505,DDC,FY25 Prior Notice Sidewalk - Queens,in schedule file,missing from details file,
+Missing from details,202505,DDC,FY25 Prior Notice Sidewalk - Staten Island,in schedule file,missing from details file,
+Missing from details,202601,DDC,Reconstruction of Rockland Avenue CSPD in Staten Island,in schedule file,missing from details file,
+Missing from details,202605,DDC,Reconstruction of Rockland Avenue CSPD in Staten Island,in schedule file,missing from details file,
+Missing from details,202609,DDC,Reconstruction of Rockland Avenue CSPD in Staten Island,in schedule file,missing from details file,
+Missing from details,202601,DDC,FY26 Prior Notice Sidewalk - Brooklyn,in schedule file,missing from details file,
+Missing from details,202601,DDC,FY26 Prior Notice Sidewalk Contract - Manhattan,in schedule file,missing from details file,
+Missing from details,202601,DDC,FY2026 Prior Notice Sidewalk contract - Staten Island,in schedule file,missing from details file,
+Missing from details,202605,DDC,HWPR26 Series Standard Ped Ramp Upgrades,in schedule file,missing from details file,
+Missing from details,202605,DDC,FY26 Prior Notice Sidewalk contract - Bronx,in schedule file,missing from details file,
+Missing from details,202605,DDC,Standard Pedestrian Ramp Upgrades in Queens,in schedule file,missing from details file,
+Missing from details,202305,DEP,NR-107-L - North River WRRF- Underdeck Structural and Marine Improvements,in schedule file,missing from details file,
+Missing from details,202309,DEP,NR-107-L - North River WRRF- Underdeck Structural and Marine Improvements,in schedule file,missing from details file,
+Missing from details,202401,DEP,NR-107-L - North River WRRF- Underdeck Structural and Marine Improvements,in schedule file,missing from details file,
+Missing from details,202405,DEP,NR-107-L - North River WRRF- Underdeck Structural and Marine Improvements,in schedule file,missing from details file,
+Missing from details,202409,DEP,NR-107-L - North River WRRF- Underdeck Structural and Marine Improvements,in schedule file,missing from details file,
+Missing from details,202501,DEP,NR-107-L - North River WRRF- Underdeck Structural and Marine Improvements,in schedule file,missing from details file,
+Missing from details,202505,DEP,NR-107-L - North River WRRF- Underdeck Structural and Marine Improvements,in schedule file,missing from details file,
+Missing from details,202509,DEP,NR-107-L - North River WRRF- Underdeck Structural and Marine Improvements,in schedule file,missing from details file,
+Missing from details,202601,DEP,NR-107-L - North River WRRF- Underdeck Structural and Marine Improvements,in schedule file,missing from details file,
+Missing from details,202605,DEP,NR-107-L - North River WRRF- Underdeck Structural and Marine Improvements,in schedule file,missing from details file,
+Missing from details,202305,DEP,Reconstruction of the Access Control System at North River Wastewater Treatment Plant,in schedule file,missing from details file,
+Missing from details,202309,DEP,Reconstruction of the Access Control System at North River Wastewater Treatment Plant,in schedule file,missing from details file,
+Missing from details,202305,DEP,Van Brunt PS Electrical Upgrade,in schedule file,missing from details file,
+Missing from details,202309,DEP,Van Brunt PS Electrical Upgrade,in schedule file,missing from details file,
+Missing from details,202401,DEP,Van Brunt PS Electrical Upgrade,in schedule file,missing from details file,
+Missing from details,202405,DEP,Van Brunt PS Electrical Upgrade,in schedule file,missing from details file,
+Missing from details,202409,DEP,Van Brunt PS Electrical Upgrade,in schedule file,missing from details file,
+Missing from details,202509,DEP,Van Brunt PS Electrical Upgrade,in schedule file,missing from details file,
+Missing from details,202601,DEP,Van Brunt PS Electrical Upgrade,in schedule file,missing from details file,
+Missing from details,202605,DEP,Van Brunt PS Electrical Upgrade,in schedule file,missing from details file,
+Missing from details,202609,DEP,Van Brunt PS Electrical Upgrade,in schedule file,missing from details file,
+Missing from details,202305,DEP,Low Pressure Steam Heating System Upgrade,in schedule file,missing from details file,
+Missing from details,202309,DEP,Low Pressure Steam Heating System Upgrade,in schedule file,missing from details file,
+Missing from details,202401,DEP,Low Pressure Steam Heating System Upgrade,in schedule file,missing from details file,
+Missing from details,202405,DEP,Low Pressure Steam Heating System Upgrade,in schedule file,missing from details file,
+Missing from details,202409,DEP,Low Pressure Steam Heating System Upgrade,in schedule file,missing from details file,
+Missing from details,202501,DEP,Low Pressure Steam Heating System Upgrade,in schedule file,missing from details file,
+Missing from details,202505,DEP,Low Pressure Steam Heating System Upgrade,in schedule file,missing from details file,
+Missing from details,202509,DEP,Low Pressure Steam Heating System Upgrade,in schedule file,missing from details file,
+Missing from details,202601,DEP,Low Pressure Steam Heating System Upgrade,in schedule file,missing from details file,
+Missing from details,202605,DEP,Low Pressure Steam Heating System Upgrade,in schedule file,missing from details file,
+Missing from details,202609,DEP,Low Pressure Steam Heating System Upgrade,in schedule file,missing from details file,
+Missing from details,202609,DEP,CAT.DEL UV Foundation Drains,in schedule file,missing from details file,
+Missing from details,202609,DEP,WATER EFICIENCY UPGRADES AT CENTRAL PARK RECIRCULATION,in schedule file,missing from details file,
+Missing from details,202409,DEP,BEACH 67TH STREET MEDIAN GREEN INFRASTRUCTURE,in schedule file,missing from details file,
+Missing from details,202501,DEP,BEACH 67TH STREET MEDIAN GREEN INFRASTRUCTURE,in schedule file,missing from details file,
+Missing from details,202609,DEP,GI - CONS OF GI IN GRAVESEND BAY CSO TRIB AREA OH-15 PHASE 1,in schedule file,missing from details file,
+Missing from details,202609,DEP,GI - CONS OF GI IN GRAVESEND BAY CSO TRIB AREA OH-15 PHASE 3,in schedule file,missing from details file,
+Missing from details,202401,DEP,INSTALLATION OF 2ND GAS HOLDER @NEWTOWN CREEK WRRF,in schedule file,missing from details file,
+Missing from details,202401,DEP,Replacement of Spread Foam Insulation over Digester & Thickeners at Owls Head & Port Richmond WRRFs,in schedule file,missing from details file,
+Missing from details,202401,DEP,"Replacement of MCC Buckets, Wires & Conduits for the FTs at Red Hook WRRF",in schedule file,missing from details file,
+Missing from details,202501,DEP,PS-297 – Reconstruction of Hollers Pumping Station,in schedule file,missing from details file,
+Missing from details,202505,DEP,PS-297 – Reconstruction of Hollers Pumping Station,in schedule file,missing from details file,
+Missing from details,202509,DEP,PS-297 – Reconstruction of Hollers Pumping Station,in schedule file,missing from details file,
+Missing from details,202601,DEP,PS-297 – Reconstruction of Hollers Pumping Station,in schedule file,missing from details file,
+Missing from details,202501,DEP,JA-GBT – Install 2nd Gravity Belt Thickener at Jamaica WRRF,in schedule file,missing from details file,
+Missing from details,202505,DEP,JA-GBT – Install 2nd Gravity Belt Thickener at Jamaica WRRF,in schedule file,missing from details file,
+Missing from details,202509,DEP,JA-GBT – Install 2nd Gravity Belt Thickener at Jamaica WRRF,in schedule file,missing from details file,
+Missing from details,202601,DEP,JA-GBT – Install 2nd Gravity Belt Thickener at Jamaica WRRF,in schedule file,missing from details file,
+Missing from details,202501,DEP,NC-167 – Replace MSP Controls at Manhattan Pump Station,in schedule file,missing from details file,
+Missing from details,202505,DEP,NC-167 – Replace MSP Controls at Manhattan Pump Station,in schedule file,missing from details file,
+Missing from details,202509,DEP,NC-167 – Replace MSP Controls at Manhattan Pump Station,in schedule file,missing from details file,
+Missing from details,202601,DEP,NC-167 – Replace MSP Controls at Manhattan Pump Station,in schedule file,missing from details file,
+Missing from details,202601,DEP,"Emergency Reconstruction and Repair of MV, Hunts Point",in schedule file,missing from details file,
+Missing from details,202605,DEP,"Emergency Reconstruction and Repair of MV, Hunts Point",in schedule file,missing from details file,
+Missing from details,202509,DHS,8 EAST 3 STREET- Kitchen Upgrade,in schedule file,missing from details file,
+Missing from details,202601,DHS,8 EAST 3 STREET- Kitchen Upgrade,in schedule file,missing from details file,
+Missing from details,202605,DHS,8 EAST 3 STREET- Kitchen Upgrade,in schedule file,missing from details file,
+Missing from details,202609,DHS,8 EAST 3 STREET- Kitchen Upgrade,in schedule file,missing from details file,
+Missing from details,202509,DHS,8 EAST 3 STREET- Kitchen Upgrade,in schedule file,missing from details file,
+Missing from details,202601,DHS,8 EAST 3 STREET- Kitchen Upgrade,in schedule file,missing from details file,
+Missing from details,202605,DHS,8 EAST 3 STREET- Kitchen Upgrade,in schedule file,missing from details file,
+Missing from details,202609,DHS,8 EAST 3 STREET- Kitchen Upgrade,in schedule file,missing from details file,
+Missing from details,202405,DOC,Replace Power Houese Panels,in schedule file,missing from details file,
+Missing from details,202305,DOT,HBMA4501B 33rd Street West of 11th Avenue (Hudson Yards),in schedule file,missing from details file,
+Missing from details,202309,DOT,HBMA4501B 33rd Street West of 11th Avenue (Hudson Yards),in schedule file,missing from details file,
+Missing from details,202401,DOT,HBMA4501B 33rd Street West of 11th Avenue (Hudson Yards),in schedule file,missing from details file,
+Missing from details,202601,DOT,Lower Grand Concourse Reconstruction,in schedule file,missing from details file,
+Missing from details,202605,DOT,Lower Grand Concourse Reconstruction,in schedule file,missing from details file,
+Missing from details,202609,DOT,Lower Grand Concourse Reconstruction,in schedule file,missing from details file,
+Missing from details,202501,DOT,Hunts Point Avenue,in schedule file,missing from details file,
+Missing from details,202505,DOT,Hunts Point Avenue,in schedule file,missing from details file,
+Missing from details,202509,DOT,Hunts Point Avenue,in schedule file,missing from details file,
+Missing from details,202509,DOT,Harding Park Area Reconstruction,in schedule file,missing from details file,
+Missing from details,202409,DOT,Willis Ave Bikeway Improvements,in schedule file,missing from details file,
+Missing from details,202501,DOT,Willis Ave Bikeway Improvements,in schedule file,missing from details file,
+Missing from details,202505,DOT,Willis Ave Bikeway Improvements,in schedule file,missing from details file,
+Missing from details,202509,DOT,Willis Ave Bikeway Improvements,in schedule file,missing from details file,
+Missing from details,202509,DOT,Bus Stops Under the EI - Southern Blvd,in schedule file,missing from details file,
+Missing from details,202405,DOT,Woodhaven SBS - Metropolitan Ave SE-877,in schedule file,missing from details file,
+Missing from details,202409,DOT,Woodhaven SBS - Metropolitan Ave SE-877,in schedule file,missing from details file,
+Missing from details,202501,DOT,Woodhaven SBS - Metropolitan Ave SE-877,in schedule file,missing from details file,
+Missing from details,202505,DOT,Woodhaven SBS - Metropolitan Ave SE-877,in schedule file,missing from details file,
+Missing from details,202509,DOT,Woodhaven SBS - Metropolitan Ave SE-877,in schedule file,missing from details file,
+Missing from details,202509,DOT,Bayswater Park Pedestrian Access,in schedule file,missing from details file,
+Missing from details,202409,DOT,Manhattan Waterfront Greenway - Inwood 10th Ave,in schedule file,missing from details file,
+Missing from details,202501,DOT,Manhattan Waterfront Greenway - Inwood 10th Ave,in schedule file,missing from details file,
+Missing from details,202505,DOT,Manhattan Waterfront Greenway - Inwood 10th Ave,in schedule file,missing from details file,
+Missing from details,202509,DOT,Manhattan Waterfront Greenway - Inwood 10th Ave,in schedule file,missing from details file,
+Missing from details,202409,DOT,Gowanus Points of Agreement,in schedule file,missing from details file,
+Missing from details,202501,DOT,Gowanus Points of Agreement,in schedule file,missing from details file,
+Missing from details,202505,DOT,Gowanus Points of Agreement,in schedule file,missing from details file,
+Missing from details,202509,DOT,Gowanus Points of Agreement,in schedule file,missing from details file,
+Missing from details,202505,DOT,Jamaica Bay Greenway - Marine Park Connector & Flatbush Ave,in schedule file,missing from details file,
+Missing from details,202509,DOT,Jamaica Bay Greenway - Marine Park Connector & Flatbush Ave,in schedule file,missing from details file,
+Missing from details,202601,DOT,East 98th Street School Safety Improvements,in schedule file,missing from details file,
+Missing from details,202605,DOT,East 98th Street School Safety Improvements,in schedule file,missing from details file,
+Missing from details,202609,DOT,East 98th Street School Safety Improvements,in schedule file,missing from details file,
+Missing from details,202309,DOT,Flatiron Plaza Reconstruction,in schedule file,missing from details file,
+Missing from details,202401,DOT,Flatiron Plaza Reconstruction,in schedule file,missing from details file,
+Missing from details,202405,DOT,Flatiron Plaza Reconstruction,in schedule file,missing from details file,
+Missing from details,202409,DOT,Flatiron Plaza Reconstruction,in schedule file,missing from details file,
+Missing from details,202501,DOT,Flatiron Plaza Reconstruction,in schedule file,missing from details file,
+Missing from details,202505,DOT,Flatiron Plaza Reconstruction,in schedule file,missing from details file,
+Missing from details,202509,DOT,Flatiron Plaza Reconstruction,in schedule file,missing from details file,
+Missing from details,202409,DOT,North Brooklyn Pedestrian Safety,in schedule file,missing from details file,
+Missing from details,202501,DOT,North Brooklyn Pedestrian Safety,in schedule file,missing from details file,
+Missing from details,202505,DOT,North Brooklyn Pedestrian Safety,in schedule file,missing from details file,
+Missing from details,202509,DOT,North Brooklyn Pedestrian Safety,in schedule file,missing from details file,
+Missing from details,202401,DOT,New Utrecht Ave Micro-Milling and Reconstruction,in schedule file,missing from details file,
+Missing from details,202405,DOT,New Utrecht Ave Micro-Milling and Reconstruction,in schedule file,missing from details file,
+Missing from details,202409,DOT,New Utrecht Ave Micro-Milling and Reconstruction,in schedule file,missing from details file,
+Missing from details,202501,DOT,New Utrecht Ave Micro-Milling and Reconstruction,in schedule file,missing from details file,
+Missing from details,202505,DOT,New Utrecht Ave Micro-Milling and Reconstruction,in schedule file,missing from details file,
+Missing from details,202509,DOT,New Utrecht Ave Micro-Milling and Reconstruction,in schedule file,missing from details file,
+Missing from details,202405,DOT,Westchester Square Plaza,in schedule file,missing from details file,
+Missing from details,202409,DOT,Westchester Square Plaza,in schedule file,missing from details file,
+Missing from details,202501,DOT,Westchester Square Plaza,in schedule file,missing from details file,
+Missing from details,202505,DOT,Westchester Square Plaza,in schedule file,missing from details file,
+Missing from details,202509,DOT,Westchester Square Plaza,in schedule file,missing from details file,
+Missing from details,202405,DOT,Hamilton Place Plaza,in schedule file,missing from details file,
+Missing from details,202409,DOT,Hamilton Place Plaza,in schedule file,missing from details file,
+Missing from details,202501,DOT,Hamilton Place Plaza,in schedule file,missing from details file,
+Missing from details,202505,DOT,Hamilton Place Plaza,in schedule file,missing from details file,
+Missing from details,202509,DOT,Hamilton Place Plaza,in schedule file,missing from details file,
+Missing from details,202401,DOT,Reconstruction of the E 169th Street Step Street,in schedule file,missing from details file,
+Missing from details,202405,DOT,Reconstruction of the E 169th Street Step Street,in schedule file,missing from details file,
+Missing from details,202409,DOT,Reconstruction of the E 169th Street Step Street,in schedule file,missing from details file,
+Missing from details,202501,DOT,Reconstruction of the E 169th Street Step Street,in schedule file,missing from details file,
+Missing from details,202505,DOT,Reconstruction of the E 169th Street Step Street,in schedule file,missing from details file,
+Missing from details,202509,DOT,Reconstruction of the E 169th Street Step Street,in schedule file,missing from details file,
+Missing from details,202401,DOT,Concourse Village West,in schedule file,missing from details file,
+Missing from details,202405,DOT,Concourse Village West,in schedule file,missing from details file,
+Missing from details,202409,DOT,Concourse Village West,in schedule file,missing from details file,
+Missing from details,202501,DOT,Concourse Village West,in schedule file,missing from details file,
+Missing from details,202505,DOT,Concourse Village West,in schedule file,missing from details file,
+Missing from details,202509,DOT,Concourse Village West,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202409,DOT,HWKAVEJ80,in schedule file,missing from details file,
+Missing from details,202501,DOT,HWKAVEJ80,in schedule file,missing from details file,
+Missing from details,202505,DOT,HWKAVEJ80 Reconstruction of Ave J,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202505,DOT,HWPLZ018M,in schedule file,missing from details file,
+Missing from details,202509,DOT,HWPLZ018M,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202409,DOT,CHATHAMSQ,in schedule file,missing from details file,
+Missing from details,202501,DOT,CHATHAMSQ,in schedule file,missing from details file,
+Missing from details,202505,DOT,CHATHAMSQ,in schedule file,missing from details file,
+Missing from details,202509,DOT,CHATHAMSQ,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202409,DOT,HWR005B2,in schedule file,missing from details file,
+Missing from details,202501,DOT,HWR005B2,in schedule file,missing from details file,
+Missing from details,202505,DOT,HWR005B2,in schedule file,missing from details file,
+Missing from details,202509,DOT,HWR005B2,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202401,DOT,,in schedule file,missing from details file,
+Missing from details,202405,DOT,,in schedule file,missing from details file,
+Missing from details,202409,DOT,HWKAVEJ81 Reconstruction of Ave J,in schedule file,missing from details file,
+Missing from details,202501,DOT,HWKAVEJ81 Reconstruction of Ave J,in schedule file,missing from details file,
+Missing from details,202505,DOT,Reconstruction of Avenue J and East 81st Street,in schedule file,missing from details file,
+Missing from details,202509,DOT,Reconstruction of Avenue J and East 81st Street,in schedule file,missing from details file,
+Missing from details,202609,DPR,Environmental Assessment and Soil Borings for Sailor’s Snug Harbor Natural Areas Green Infrastructure and Upland Reforestation,in schedule file,missing from details file,
+Missing from details,202405,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),in schedule file,missing from details file,
+Missing from details,202409,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),in schedule file,missing from details file,
+Missing from details,202501,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),in schedule file,missing from details file,
+Missing from details,202505,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),in schedule file,missing from details file,
+Missing from details,202509,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),in schedule file,missing from details file,
+Missing from details,202601,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),in schedule file,missing from details file,
+Missing from details,202605,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),in schedule file,missing from details file,
+Missing from details,202609,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),in schedule file,missing from details file,
+Missing from details,202501,DPR,Citywide FY15 Street Tree Supervision,in schedule file,missing from details file,
+Missing from details,202505,DPR,Citywide FY15 Street Tree Supervision,in schedule file,missing from details file,
+Missing from details,202509,DPR,Citywide FY15 Street Tree Supervision,in schedule file,missing from details file,
+Missing from details,202601,DPR,Citywide FY15 Street Tree Supervision,in schedule file,missing from details file,
+Missing from details,202605,DPR,Citywide FY15 Street Tree Supervision,in schedule file,missing from details file,
+Missing from details,202609,DPR,Citywide FY15 Street Tree Supervision,in schedule file,missing from details file,
+Missing from details,202501,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),in schedule file,missing from details file,
+Missing from details,202505,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),in schedule file,missing from details file,
+Missing from details,202509,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),in schedule file,missing from details file,
+Missing from details,202601,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),in schedule file,missing from details file,
+Missing from details,202605,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),in schedule file,missing from details file,
+Missing from details,202609,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),in schedule file,missing from details file,
+Missing from details,202409,DPR,Hudson River Park Gansevoort Peninsula Park Construction,in schedule file,missing from details file,
+Missing from details,202501,DPR,Hudson River Park Gansevoort Peninsula Park Construction,in schedule file,missing from details file,
+Missing from details,202505,DPR,Hudson River Park Gansevoort Peninsula Park Construction,in schedule file,missing from details file,
+Missing from details,202609,DPR,Hudson River Park Gansevoort Peninsula Park Construction,in schedule file,missing from details file,
+Missing from details,202501,DPR,Hudson River Park Pier 26 Science Playground Construction,in schedule file,missing from details file,
+Missing from details,202505,DPR,Hudson River Park Pier 26 Science Playground Construction,in schedule file,missing from details file,
+Missing from details,202509,DPR,Hudson River Park Pier 26 Science Playground Construction,in schedule file,missing from details file,
+Missing from details,202601,DPR,Hudson River Park Pier 26 Science Playground Construction,in schedule file,missing from details file,
+Missing from details,202605,DPR,Hudson River Park Pier 26 Science Playground Construction,in schedule file,missing from details file,
+Missing from details,202609,DPR,Hudson River Park Pier 26 Science Playground Construction,in schedule file,missing from details file,
+Missing from details,202501,DPR,Prospect Park Zoo Cooling Tower Reconstruction,in schedule file,missing from details file,
+Missing from details,202505,DPR,Prospect Park Zoo Cooling Tower Reconstruction,in schedule file,missing from details file,
+Missing from details,202509,DPR,Prospect Park Zoo Cooling Tower Reconstruction,in schedule file,missing from details file,
+Missing from details,202601,DPR,Prospect Park Zoo Cooling Tower Reconstruction,in schedule file,missing from details file,
+Missing from details,202605,DPR,Prospect Park Zoo Cooling Tower Reconstruction,in schedule file,missing from details file,
+Missing from details,202609,DPR,Prospect Park Zoo Cooling Tower Reconstruction,in schedule file,missing from details file,
+Missing from details,202601,DPR,Coney Island Boardwalk Reconstruction - Phase 1,in schedule file,missing from details file,
+Missing from details,202605,DPR,Coney Island Boardwalk Reconstruction - Phase 1,in schedule file,missing from details file,
+Missing from details,202609,DPR,Coney Island Boardwalk Reconstruction - Phase 1,in schedule file,missing from details file,
+Missing from details,202405,DPR,East River Park Fireboat House Wet Floodproofing Reconstruction,in schedule file,missing from details file,
+Missing from details,202409,DPR,East River Park Fireboat House Wet Floodproofing Reconstruction,in schedule file,missing from details file,
+Missing from details,202501,DPR,East River Park Fireboat House Wet Floodproofing Reconstruction,in schedule file,missing from details file,
+Missing from details,202505,DPR,East River Park Fireboat House Wet Floodproofing Reconstruction,in schedule file,missing from details file,
+Missing from details,202509,DPR,East River Park Fireboat House Wet Floodproofing Reconstruction,in schedule file,missing from details file,
+Missing from details,202601,DPR,East River Park Fireboat House Wet Floodproofing Reconstruction,in schedule file,missing from details file,
+Missing from details,202605,DPR,East River Park Fireboat House Wet Floodproofing Reconstruction,in schedule file,missing from details file,
+Missing from details,202609,DPR,East River Park Fireboat House Wet Floodproofing Reconstruction,in schedule file,missing from details file,
+Missing from details,202505,DPR,Riverside Park South Waterfront Structures Reconstruction,in schedule file,missing from details file,
+Missing from details,202509,DPR,Riverside Park South Waterfront Structures Reconstruction,in schedule file,missing from details file,
+Missing from details,202601,DPR,Riverside Park South Waterfront Structures Reconstruction,in schedule file,missing from details file,
+Missing from details,202605,DPR,Riverside Park South Waterfront Structures Reconstruction,in schedule file,missing from details file,
+Missing from details,202609,DPR,Riverside Park South Waterfront Structures Reconstruction,in schedule file,missing from details file,
+Missing from details,202505,DPR,Rainey Park Seawall and Esplanade Reconstruction,in schedule file,missing from details file,
+Missing from details,202509,DPR,Rainey Park Seawall and Esplanade Reconstruction,in schedule file,missing from details file,
+Missing from details,202601,DPR,Rainey Park Seawall and Esplanade Reconstruction,in schedule file,missing from details file,
+Missing from details,202605,DPR,Rainey Park Seawall and Esplanade Reconstruction,in schedule file,missing from details file,
+Missing from details,202609,DPR,Rainey Park Seawall and Esplanade Reconstruction,in schedule file,missing from details file,
+Missing from details,202405,DPR,Mount Prospect Park Skate Park Construction,in schedule file,missing from details file,
+Missing from details,202409,DPR,Mount Prospect Park Skate Park Construction,in schedule file,missing from details file,
+Missing from details,202501,DPR,Mount Prospect Park Skate Park Construction,in schedule file,missing from details file,
+Missing from details,202505,DPR,Mount Prospect Park Skate Park Construction,in schedule file,missing from details file,
+Missing from details,202509,DPR,Mount Prospect Park Skate Park Construction,in schedule file,missing from details file,
+Missing from details,202601,DPR,Mount Prospect Park Skate Park Construction,in schedule file,missing from details file,
+Missing from details,202605,DPR,Mount Prospect Park Skate Park Construction,in schedule file,missing from details file,
+Missing from details,202609,DPR,Mount Prospect Park Skate Park Construction,in schedule file,missing from details file,
+Missing from details,202509,DPR,Barretto Point Park Floating Pool Lady Reconstruction,in schedule file,missing from details file,
+Missing from details,202601,DPR,Barretto Point Park Floating Pool Lady Reconstruction,in schedule file,missing from details file,
+Missing from details,202605,DPR,Barretto Point Park Floating Pool Lady Reconstruction,in schedule file,missing from details file,
+Missing from details,202609,DPR,Barretto Point Park Floating Pool Lady Reconstruction,in schedule file,missing from details file,
+Missing from details,202601,DPR,Sheepshead Bay Shoreline Infrastructure Reconstruction,in schedule file,missing from details file,
+Missing from details,202605,DPR,Sheepshead Bay Shoreline Infrastructure Reconstruction,in schedule file,missing from details file,
+Missing from details,202609,DPR,Sheepshead Bay Shoreline Infrastructure Reconstruction,in schedule file,missing from details file,
+Missing from details,202609,DPR,Central Park Zoo Dancing Crane Cafe Cooling System Installation,in schedule file,missing from details file,
+Missing from details,202309,DSNY,Queens 7 Water Main and Slab Rehabilitation,in schedule file,missing from details file,
+Missing from details,202401,DSNY,Queens 7 Water Main and Slab Rehabilitation,in schedule file,missing from details file,
+Missing from details,202305,DSNY,Brooklyn 1 and 4 Hot Water Heaters Replacement,in schedule file,missing from details file,
+Missing from details,202309,DSNY,Brooklyn 1 and 4 Hot Water Heaters Replacement,in schedule file,missing from details file,
+Missing from details,202405,DSNY,Brooklyn 1 and 4 Hot Water Heaters Replacement,in schedule file,missing from details file,
+Missing from details,202401,DSNY,MANHATTAN 128 WEST 17 ST REHAB,in schedule file,missing from details file,
+Missing from details,202405,DSNY,MANHATTAN 128 WEST 17 ST REHAB,in schedule file,missing from details file,
+Missing from details,202505,DSNY,DSNY 1155-1157 Commerce Ave Bronx - Rehabilitation,in schedule file,missing from details file,
+Missing from details,202401,EDC,H+H Coler Hospital,in schedule file,missing from details file,
+Missing from details,202405,EDC,H+H Coler Hospital,in schedule file,missing from details file,
+Missing from details,202409,EDC,H+H Coler Hospital,in schedule file,missing from details file,
+Missing from details,202501,EDC,H+H Coler Hospital,in schedule file,missing from details file,
+Missing from details,202505,EDC,H+H Coler Hospital,in schedule file,missing from details file,
+Missing from details,202509,EDC,H+H Coler Hospital,in schedule file,missing from details file,
+Missing from details,202601,EDC,H+H Coler Hospital,in schedule file,missing from details file,
+Missing from details,202605,EDC,H+H Coler Hospital,in schedule file,missing from details file,
+Missing from details,202609,EDC,H+H Coler Hospital,in schedule file,missing from details file,
+Missing from details,202405,EDC,FEMA - NYPD Conduit Repairs (Pier 36 & Harbor Charlie),in schedule file,missing from details file,
+Missing from details,202409,EDC,FEMA - NYPD Conduit Repairs (Pier 36 & Harbor Charlie),in schedule file,missing from details file,
+Missing from details,202501,EDC,FEMA - NYPD Conduit Repairs (Pier 36 & Harbor Charlie),in schedule file,missing from details file,
+Missing from details,202505,EDC,FEMA - NYPD Conduit Repairs (Pier 36 & Harbor Charlie),in schedule file,missing from details file,
+Missing from details,202509,EDC,FEMA - NYPD Conduit Repairs (Pier 36 & Harbor Charlie),in schedule file,missing from details file,
+Missing from details,202601,EDC,FEMA - NYPD Conduit Repairs (Pier 36 & Harbor Charlie),in schedule file,missing from details file,
+Missing from details,202605,EDC,FEMA - NYPD Conduit Repairs (Pier 36 & Harbor Charlie),in schedule file,missing from details file,
+Missing from details,202609,EDC,FEMA - NYPD Conduit Repairs (Pier 36 & Harbor Charlie),in schedule file,missing from details file,
+Missing from details,202509,EDC,SI Pier 1 Rehabilitation SEED Funding,in schedule file,missing from details file,
+Missing from details,202601,EDC,SI Pier 1 Rehabilitation SEED Funding,in schedule file,missing from details file,
+Missing from details,202605,FDNY,Door Replacement  - EC95,in schedule file,missing from details file,
+Missing from details,202609,FDNY,Door Replacement  - EC95,in schedule file,missing from details file,
+Missing from details,202305,FDNY,Generator  - EC289,in schedule file,missing from details file,
+Missing from details,202509,FDNY,OVERHEAD DOOR (GENERATOR NOT OHD) -  EC 301 / LADDER 150,in schedule file,missing from details file,
+Missing from details,202601,FDNY,OVERHEAD DOOR (GENERATOR NOT OHD) -  EC 301 / LADDER 150,in schedule file,missing from details file,
+Missing from details,202605,FDNY,OVERHEAD DOOR (GENERATOR NOT OHD) -  EC 301 / LADDER 150,in schedule file,missing from details file,
+Missing from details,202609,FDNY,OVERHEAD DOOR (GENERATOR NOT OHD) -  EC 301 / LADDER 150,in schedule file,missing from details file,
+Missing from details,202401,NYPD,REHABILITATION OF PC ELEVATOR AT 1PP,in schedule file,missing from details file,
+Missing from details,202401,NYPD,UPGRADE OF SCIF AC UNIT AT ONE POLICE PLAZA,in schedule file,missing from details file,
+Missing from details,202401,NYPD,TRANSIT DISTRICT 32 ROOF RENOVATION,in schedule file,missing from details file,
+Missing from details,202401,NYPD,TIMES SQUARE STATION RENOVATION,in schedule file,missing from details file,
+Missing from details,202401,NYPD,49TH PCT - RENOVATION,in schedule file,missing from details file,
+Missing from details,202401,NYPD,73RD PRECINCT COMMUNITY ROOM,in schedule file,missing from details file,
+Missing from details,202305,NYPD,75 PCT,in schedule file,missing from details file,
+Missing from details,202309,NYPD,75 PCT,in schedule file,missing from details file,
+Missing from details,202401,NYPD,75 PCT,in schedule file,missing from details file,
+Missing from details,202405,NYPD,75 PCT,in schedule file,missing from details file,
+Missing from details,202409,NYPD,75 PCT,in schedule file,missing from details file,
+Missing from details,202501,NYPD,75 PCT,in schedule file,missing from details file,
+Missing from details,202505,NYPD,75 PCT,in schedule file,missing from details file,
+Missing from details,202509,NYPD,75 PCT,in schedule file,missing from details file,
+Missing from details,202601,NYPD,75 PCT,in schedule file,missing from details file,
+Missing from details,202605,NYPD,75 PCT,in schedule file,missing from details file,
+Missing from details,202609,NYPD,75 PCT,in schedule file,missing from details file,
+Missing from details,202305,NYPD,245 GLENMORE RENOVATION,in schedule file,missing from details file,
+Missing from details,202309,NYPD,245 GLENMORE RENOVATION,in schedule file,missing from details file,
+Missing from details,202401,NYPD,245 GLENMORE RENOVATION,in schedule file,missing from details file,
+Missing from details,202405,NYPD,245 GLENMORE RENOVATION,in schedule file,missing from details file,
+Missing from details,202409,NYPD,245 GLENMORE RENOVATION,in schedule file,missing from details file,
+Missing from details,202501,NYPD,245 GLENMORE RENOVATION,in schedule file,missing from details file,
+Missing from details,202505,NYPD,245 GLENMORE RENOVATION,in schedule file,missing from details file,
+Missing from details,202509,NYPD,245 GLENMORE RENOVATION,in schedule file,missing from details file,
+Missing from details,202601,NYPD,245 GLENMORE RENOVATION,in schedule file,missing from details file,
+Missing from details,202605,NYPD,245 GLENMORE RENOVATION,in schedule file,missing from details file,
+Missing from details,202609,NYPD,245 GLENMORE RENOVATION,in schedule file,missing from details file,
+Missing from details,202305,NYPD,PSA2,in schedule file,missing from details file,
+Missing from details,202309,NYPD,PSA2,in schedule file,missing from details file,
+Missing from details,202401,NYPD,67TH PCT.,in schedule file,missing from details file,
+Missing from details,202305,NYPD,77 PCT,in schedule file,missing from details file,
+Missing from details,202401,NYPD,77TH PCT.,in schedule file,missing from details file,
+Missing from details,202401,NYPD,Traffic Control Division,in schedule file,missing from details file,
+Missing from details,202305,NYPD,20 PCT,in schedule file,missing from details file,
+Missing from details,202401,NYPD,20th Pct.,in schedule file,missing from details file,
+Missing from details,202305,NYPD,25 PCT,in schedule file,missing from details file,
+Missing from details,202401,NYPD,25th Pct.,in schedule file,missing from details file,
+Missing from details,202305,NYPD,24 PCT,in schedule file,missing from details file,
+Missing from details,202309,NYPD,110TH FACADE,in schedule file,missing from details file,
+Missing from details,202401,NYPD,110TH FACADE,in schedule file,missing from details file,
+Missing from details,202405,NYPD,110TH FACADE,in schedule file,missing from details file,
+Missing from details,202409,NYPD,110TH FACADE,in schedule file,missing from details file,
+Missing from details,202501,NYPD,110TH FACADE,in schedule file,missing from details file,
+Missing from details,202505,NYPD,110TH FACADE,in schedule file,missing from details file,
+Missing from details,202509,NYPD,110TH FACADE,in schedule file,missing from details file,
+Missing from details,202601,NYPD,110TH FACADE,in schedule file,missing from details file,
+Missing from details,202605,NYPD,110TH FACADE,in schedule file,missing from details file,
+Missing from details,202609,NYPD,110TH FACADE,in schedule file,missing from details file,
+Missing from details,202309,NYPD,106th pct FACADE,in schedule file,missing from details file,
+Missing from details,202401,NYPD,106th pct FACADE,in schedule file,missing from details file,
+Missing from details,202405,NYPD,106th pct FACADE,in schedule file,missing from details file,
+Missing from details,202409,NYPD,106th pct FACADE,in schedule file,missing from details file,
+Missing from details,202501,NYPD,106th pct FACADE,in schedule file,missing from details file,
+Missing from details,202505,NYPD,106th pct FACADE,in schedule file,missing from details file,
+Missing from details,202305,NYPD,FACADE REPLACEMENT AND REPAIR 114TH PCT,in schedule file,missing from details file,
+Missing from details,202309,NYPD,FACADE REPLACEMENT AND REPAIR 114TH PCT,in schedule file,missing from details file,
+Missing from details,202401,NYPD,FACADE REPLACEMENT AND REPAIR 114TH PCT,in schedule file,missing from details file,
+Missing from details,202405,NYPD,FACADE REPLACEMENT AND REPAIR 114TH PCT,in schedule file,missing from details file,
+Missing from details,202409,NYPD,FACADE REPLACEMENT AND REPAIR 114TH PCT,in schedule file,missing from details file,
+Missing from details,202501,NYPD,FACADE REPLACEMENT AND REPAIR 114TH PCT,in schedule file,missing from details file,
+Missing from details,202505,NYPD,FACADE REPLACEMENT AND REPAIR 114TH PCT,in schedule file,missing from details file,
+Missing from details,202509,NYPD,FACADE REPLACEMENT AND REPAIR 114TH PCT,in schedule file,missing from details file,
+Missing from details,202601,NYPD,FACADE REPLACEMENT AND REPAIR 114TH PCT,in schedule file,missing from details file,
+Missing from details,202605,NYPD,FACADE REPLACEMENT AND REPAIR 114TH PCT,in schedule file,missing from details file,
+Missing from details,202609,NYPD,FACADE REPLACEMENT AND REPAIR 114TH PCT,in schedule file,missing from details file,
+Missing from details,202401,NYPD,30TH PRECINCT ACT TOWER,in schedule file,missing from details file,
+Missing from details,202401,NYPD,1 POLICE PLAZA OFFICE SPACE TRAILER,in schedule file,missing from details file,
+Missing from details,202401,NYPD,CAC BATHROOM RENOVATION,in schedule file,missing from details file,
+Missing from details,202401,NYPD,SRG4 BATHROOM RENOVATION,in schedule file,missing from details file,
+Missing from details,202305,NYPD,RENOVATION OF THE 77TH PCT,in schedule file,missing from details file,
+Missing from details,202309,NYPD,RENOVATION OF THE 77TH PCT,in schedule file,missing from details file,
+Missing from details,202401,NYPD,RENOVATION OF THE 77TH PCT,in schedule file,missing from details file,
+Missing from details,202305,NYPD,SRG4,in schedule file,missing from details file,
+Missing from details,202401,NYPD,1PP SUMP PUMP,in schedule file,missing from details file,
+Missing from details,202305,NYPD,REPLACEMENT OF PIPING AT FLOYD BENNETT FIELD EDWARD HALL,in schedule file,missing from details file,
+Missing from details,202309,NYPD,REPLACEMENT OF PIPING AT FLOYD BENNETT FIELD EDWARD HALL,in schedule file,missing from details file,
+Missing from details,202401,NYPD,REPLACEMENT OF PIPING AT FLOYD BENNETT FIELD EDWARD HALL,in schedule file,missing from details file,
+Missing from details,202405,NYPD,REPLACEMENT OF PIPING AT FLOYD BENNETT FIELD EDWARD HALL,in schedule file,missing from details file,
+Missing from details,202409,NYPD,REPLACEMENT OF PIPING AT FLOYD BENNETT FIELD EDWARD HALL,in schedule file,missing from details file,
+Missing from details,202501,NYPD,REPLACEMENT OF PIPING AT FLOYD BENNETT FIELD EDWARD HALL,in schedule file,missing from details file,
+Missing from details,202505,NYPD,REPLACEMENT OF PIPING AT FLOYD BENNETT FIELD EDWARD HALL,in schedule file,missing from details file,
+Missing from details,202509,NYPD,REPLACEMENT OF PIPING AT FLOYD BENNETT FIELD EDWARD HALL,in schedule file,missing from details file,
+Missing from details,202601,NYPD,REPLACEMENT OF PIPING AT FLOYD BENNETT FIELD EDWARD HALL,in schedule file,missing from details file,
+Missing from details,202605,NYPD,REPLACEMENT OF PIPING AT FLOYD BENNETT FIELD EDWARD HALL,in schedule file,missing from details file,
+Missing from details,202609,NYPD,REPLACEMENT OF PIPING AT FLOYD BENNETT FIELD EDWARD HALL,in schedule file,missing from details file,
+Missing from details,202401,NYPD,FT. TOTTEN TANKS REPLACEMENT,in schedule file,missing from details file,
+Missing from details,202405,NYPD,ONE POLICE PLAZA UPS,in schedule file,missing from details file,
+Missing from details,202401,NYPD,Bronx Tow Pound Trailers at the Fordham Landing,in schedule file,missing from details file,
+Missing from details,202401,NYPD,FIREARMS TACTICAL TRAINING CENTERS,in schedule file,missing from details file,
+Missing from details,202401,NYPD,One Police Plaza and Police Lab Roofs,in schedule file,missing from details file,
+Missing from details,202509,NYPD,Queens North Traffic Relocation,in schedule file,missing from details file,
+Missing from details,202601,NYPD,Queens North Traffic Relocation,in schedule file,missing from details file,
+Missing from details,202605,NYPD,Queens North Traffic Relocation,in schedule file,missing from details file,
+Missing from details,202609,NYPD,Queens North Traffic Relocation,in schedule file,missing from details file,
+Missing from details,202509,NYPD,St. Mary's Park Argus Security Cameras - CD 1,in schedule file,missing from details file,
+Missing from details,202601,NYPD,St. Mary's Park Argus Security Cameras - CD 1,in schedule file,missing from details file,
+Missing from details,202605,NYPD,Old 40th Precinct Renovation,in schedule file,missing from details file,
+Finish date already passed,202601,CUNY,BRXCC - HVAC Upgrades - CUNY,2025-12-31,still a forecast,1.0
+Finish date already passed,202605,CUNY,BRXCC - HVAC Upgrades - CUNY,2025-12-31,still a forecast,121.0
+Finish date already passed,202609,CUNY,BRXCC - HVAC Upgrades - CUNY,2025-12-31,still a forecast,244.0
+Finish date already passed,202601,CUNY,QNBCC-Ph II Fire Alarm,2025-10-29,still a forecast,64.0
+Finish date already passed,202609,CUNY,QNBCC-LL97 Fan System Upgrade,2026-08-04,still a forecast,28.0
+Finish date already passed,202601,CUNY,CCNY- Student Accessibility,2025-12-12,still a forecast,20.0
+Finish date already passed,202609,CUNY,DOHMH - Relocation Warehouse from 540 Kingsland Ave Brooklyn,2026-06-30,still a forecast,63.0
+Finish date already passed,202309,DCAS,DCLA - Lincoln Center Campus: Plaza/Public Spaces/Garages,2023-05-22,still a forecast,102.0
+Finish date already passed,202501,DCAS,DCLA - Lincoln Center Campus: Plaza/Public Spaces/Garages,2024-12-24,still a forecast,8.0
+Finish date already passed,202309,DCAS,NYPD - 71st Precinct,2023-07-10,still a forecast,53.0
+Finish date already passed,202309,DCAS,NYPL - The Library for the Performing Arts,2023-08-30,still a forecast,2.0
+Finish date already passed,202501,DCAS,NYPD - HARBOR UNIT CHARLIE,2024-12-30,still a forecast,2.0
+Finish date already passed,202505,DCAS,NYPD - 122ND PRECINCT,2025-03-27,still a forecast,35.0
+Finish date already passed,202505,DCAS,DHS - FORT WASHINGTON ARMORY - SHELTER (PROJECT RENEWAL),2025-02-28,still a forecast,62.0
+Finish date already passed,202409,DCAS,DHS - FANNIE BARNES (URBAN TRANSITIONAL HOUSING),2024-07-10,still a forecast,53.0
+Finish date already passed,202505,DCAS,QPL - McGOLDRICK COMMUNITY LIBRARY,2025-03-12,still a forecast,50.0
+Finish date already passed,202505,DCAS,QPL - OZONE PARK COMMUNITY LIBRARY,2025-04-10,still a forecast,21.0
+Finish date already passed,202505,DCAS,100 GOLD STREET  2 FLOOR - MOCs,2025-03-01,still a forecast,61.0
+Finish date already passed,202501,DCAS,25 14th St Fleet Services Shop Rehabilitation,2024-11-30,still a forecast,32.0
+Finish date already passed,202501,DCAS,"East New York Office, 2440 Fulton Street, Brooklyn",2024-12-30,still a forecast,2.0
+Finish date already passed,202501,DCAS,NYPD - RELOCATE OF WORLD TRADE CENTER COMMAND,2024-12-06,still a forecast,26.0
+Finish date already passed,202501,DCAS,Traffic Enforcement Division Relocation,2024-09-30,still a forecast,93.0
+Finish date already passed,202501,DCAS,DFTA - 460 Atlantic Ave,2024-12-01,still a forecast,31.0
+Finish date already passed,202505,DCAS,DFTA - 460 Atlantic Ave,2024-12-01,still a forecast,151.0
+Finish date already passed,202505,DCAS,NYPD - 69th Precinct,2025-02-24,still a forecast,66.0
+Finish date already passed,202501,DCAS,DOE Direct Install Lighting - Phase 2,2024-12-31,still a forecast,1.0
+Finish date already passed,202609,DCAS,215 E 161st 2nd Fl Court Room Conversion,2026-08-14,still a forecast,18.0
+Finish date already passed,202609,DCAS,151-20 Jamaica Ave 4th floor,2026-06-15,still a forecast,78.0
+Finish date already passed,202505,DCAS,100 GOLD ST -  BATHROOM RENOVATION,2025-03-31,still a forecast,31.0
+Finish date already passed,202509,DCAS,100 GOLD ST -  BATHROOM RENOVATION,2025-03-31,still a forecast,154.0
+Finish date already passed,202601,DCAS,100 GOLD ST -  BATHROOM RENOVATION,2025-03-31,still a forecast,276.0
+Finish date already passed,202605,DCAS,100 GOLD ST -  BATHROOM RENOVATION,2025-03-31,still a forecast,396.0
+Finish date already passed,202501,DCAS,CB#2 - 2 TELEPORT DR,2024-09-13,still a forecast,110.0
+Finish date already passed,202505,DCAS,CB#2 - 2 TELEPORT DR,2024-09-13,still a forecast,230.0
+Finish date already passed,202609,DCAS,280 BROADWAY - DCAS POLICE CCTV SYSTEM,2026-07-30,still a forecast,33.0
+Finish date already passed,202601,DDC,150th Street Spine: Phase II - DOT Van Wyck Expressway - Trunk Combined Sewer,2025-12-26,still a forecast,6.0
+Finish date already passed,202605,DDC,150th Street Spine: Phase II - DOT Van Wyck Expressway - Trunk Combined Sewer,2025-12-26,still a forecast,126.0
+Finish date already passed,202609,DDC,150th Street Spine: Phase II - DOT Van Wyck Expressway - Trunk Combined Sewer,2025-12-26,still a forecast,249.0
+Finish date already passed,202305,DDC,"INSTALL NEW CATCH BASINS & RECON, BROOKLYN & SI",2021-11-09,still a forecast,538.0
+Finish date already passed,202309,DDC,"INSTALL NEW CATCH BASINS & RECON, BROOKLYN & SI",2021-11-09,still a forecast,661.0
+Finish date already passed,202401,DDC,"INSTALL NEW CATCH BASINS & RECON, BROOKLYN & SI",2021-11-09,still a forecast,783.0
+Finish date already passed,202305,DDC,"RECONSTRUCTION OF EXISTING SEWERS, STATEN ISLAND",2022-06-21,still a forecast,314.0
+Finish date already passed,202309,DDC,"RECONSTRUCTION OF EXISTING SEWERS, STATEN ISLAND",2022-06-21,still a forecast,437.0
+Finish date already passed,202401,DDC,"RECONSTRUCTION OF EXISTING SEWERS, STATEN ISLAND",2022-06-21,still a forecast,559.0
+Finish date already passed,202409,DDC,Façade Stabilization,2024-08-30,still a forecast,2.0
+Finish date already passed,202401,DDC,CLARENDON OUTDOOR PLAZA,2023-10-31,still a forecast,62.0
+Finish date already passed,202401,DDC,SARATOGA LIBRARY BUILDING ENVELOPE REHABILITATION,2023-09-29,still a forecast,94.0
+Finish date already passed,202605,DDC,New Dorp Library HVAC system Removal and Replacement,2026-04-30,still a forecast,1.0
+Finish date already passed,202609,DDC,New Dorp Library HVAC system Removal and Replacement,2026-04-30,still a forecast,124.0
+Finish date already passed,202401,DDC,Brooklyn Museum Bldg. Elevators/Electrical Upgra,2023-12-30,still a forecast,2.0
+Finish date already passed,202401,DDC,St. Ann's Warehouse:Tobacco Warehouse renovation-E,2023-11-30,still a forecast,32.0
+Finish date already passed,202401,DDC,Broadway Interior Renovation,2023-10-31,still a forecast,62.0
+Finish date already passed,202605,DDC,Mapleton HVAC Upgrade,2026-04-07,still a forecast,24.0
+Finish date already passed,202609,DDC,Mapleton HVAC Upgrade,2026-04-07,still a forecast,147.0
+Finish date already passed,202605,DDC,City Hall Campus: Manhattan Municipal Building Energy Efficiency Project- Replacement and upgrade of primary steam control valves.,2026-03-31,still a forecast,31.0
+Finish date already passed,202609,DDC,City Hall Campus: Manhattan Municipal Building Energy Efficiency Project- Replacement and upgrade of primary steam control valves.,2026-03-31,still a forecast,154.0
+Finish date already passed,202401,DDC,"COMPLEX PED. RAMPS - TRANSIT AUTHORITY, BX & MN",2023-11-15,still a forecast,47.0
+Finish date already passed,202401,DDC,Far Rockaway New Facility,2023-10-02,still a forecast,91.0
+Finish date already passed,202505,DDC,SAFE ROUTES TO SCHOOLS BRONX,2025-03-04,still a forecast,58.0
+Finish date already passed,202501,DDC,"SANITARY & STORM SEWERS IN HALPIN AVE, STATEN IS.",2021-07-30,still a forecast,1251.0
+Finish date already passed,202401,DDC,"STORM SEWER EXTENSION AND WM WORK IN NORTH AVE, SI",2023-12-15,still a forecast,17.0
+Finish date already passed,202401,DDC,RECONSTRUCTION OF EMPIRE BLVD/BED-796,2023-09-30,still a forecast,93.0
+Finish date already passed,202609,DDC,Manhattan Civil CRT: 111 Centre ST.HVAC Upgrade,2026-05-31,still a forecast,93.0
+Finish date already passed,202609,DDC,Queens Civil Court: 8917 Sutphin Blvd. Lighting &,2026-05-31,still a forecast,93.0
+Finish date already passed,202605,DDC,Gravesend Façade & Foundation Upgrade,2026-04-27,still a forecast,4.0
+Finish date already passed,202609,DDC,Gravesend Façade & Foundation Upgrade,2026-04-27,still a forecast,127.0
+Finish date already passed,202605,DDC,GUNITING & REPAIR OF 25 AVE SEWER AT GRAVESEND BAY,2026-03-16,still a forecast,46.0
+Finish date already passed,202609,DDC,GUNITING & REPAIR OF 25 AVE SEWER AT GRAVESEND BAY,2026-03-16,still a forecast,169.0
+Finish date already passed,202605,DDC,Carroll Gardens HVAC Replacement,2026-04-30,still a forecast,1.0
+Finish date already passed,202609,DDC,Carroll Gardens HVAC Replacement,2026-04-30,still a forecast,124.0
+Finish date already passed,202505,DDC,Bedford HVAC Upgrade,2025-02-28,still a forecast,62.0
+Finish date already passed,202401,DDC,Installation of 48” Steel Trunk Water Main,2023-10-31,still a forecast,62.0
+Finish date already passed,202401,DDC,1150 Commonwealth Ave: Fire Alarm Upgrade,2023-12-29,still a forecast,3.0
+Finish date already passed,202605,DDC,BOROUGH HALL: 120-55 QUEENS BLVD FIRE ALARM UPGRAD,2026-03-31,still a forecast,31.0
+Finish date already passed,202609,DDC,BOROUGH HALL: 120-55 QUEENS BLVD FIRE ALARM UPGRAD,2026-03-31,still a forecast,154.0
+Finish date already passed,202409,DDC,signature theater ph 3,2024-06-30,still a forecast,63.0
+Finish date already passed,202401,DDC,"NEW STRM/SAN SWRS IN WILLOW AVE., SI",2023-12-29,still a forecast,3.0
+Finish date already passed,202505,DDC,"NYHOS: GREAT HALL, KITCHEN & RESTROOM RECON",2025-03-31,still a forecast,31.0
+Finish date already passed,202401,DDC,Pedestrian Ramp Rehabilitation - Brooklyn,2023-11-09,still a forecast,53.0
+Finish date already passed,202401,DDC,PELHAM PKWY - Phase 2,2023-12-22,still a forecast,10.0
+Finish date already passed,202401,DDC,West 59th St. MTS - Project 2,2023-09-30,still a forecast,93.0
+Finish date already passed,202401,DDC,MOMA PS1-BOILER REPLACEMENT,2023-12-06,still a forecast,26.0
+Finish date already passed,202505,DDC,"RECONSTRUCTION OF FRONT STREET, MANHATTAN",2025-04-18,still a forecast,13.0
+Finish date already passed,202409,DDC,Simple Upgrades Ped Ramps- Manhattan and Queens,2024-08-06,still a forecast,26.0
+Finish date already passed,202605,DDC,"REPAIRS & REHAB OF INTERCEPTING SEWERS, MN & BX",2026-03-16,still a forecast,46.0
+Finish date already passed,202609,DDC,"REPAIRS & REHAB OF INTERCEPTING SEWERS, MN & BX",2026-03-16,still a forecast,169.0
+Finish date already passed,202401,DDC,Prior Notice Sidewalks- Brooklyn,2023-09-16,still a forecast,107.0
+Finish date already passed,202401,DDC,"NSTALLATION OF TRUNK MAIN IN BAINBRIDGE AVE., ETC.",2023-12-22,still a forecast,10.0
+Finish date already passed,202401,DDC,"Sewer Lining Contract, Citywide",2023-12-01,still a forecast,31.0
+Finish date already passed,202505,DDC,Staten Island Museum - HVAC Upgrade,2025-03-10,still a forecast,52.0
+Finish date already passed,202609,DDC,FY23 Prior Notice Sidewalk - Brooklyn,2026-05-02,still a forecast,122.0
+Finish date already passed,202401,DDC,"SHC Center Music Hall, Dressing and ADA compliance",2023-09-29,still a forecast,94.0
+Finish date already passed,202401,DDC,Roundabout Theatre Company HVAC Upgrade,2023-12-31,still a forecast,1.0
+Finish date already passed,202605,DDC,Staten Island 1 & 3 Garage Construction & Rehab,2026-03-27,still a forecast,35.0
+Finish date already passed,202609,DDC,Staten Island 1 & 3 Garage Construction & Rehab,2026-03-27,still a forecast,158.0
+Finish date already passed,202605,DDC,Renovations at Corona Health Center,2026-04-14,still a forecast,17.0
+Finish date already passed,202609,DDC,Renovations at Corona Health Center,2026-04-14,still a forecast,140.0
+Finish date already passed,202409,DDC,Studio Museum in Harlem New Building,2024-06-30,still a forecast,63.0
+Finish date already passed,202401,DDC,Pedestrian Ramp Rehabilitation - Queens,2023-10-10,still a forecast,83.0
+Finish date already passed,202309,DDC,Consulting Services for Project Controls Support,2023-06-30,still a forecast,63.0
+Finish date already passed,202401,DDC,Consulting Services for Project Controls Support,2023-06-30,still a forecast,185.0
+Finish date already passed,202505,DDC,NYPD: REPLACEMENT OF FRONT DESKS/ BRONX PRECINCTS,2025-04-30,still a forecast,1.0
+Finish date already passed,202409,DDC,UNION TURNPIKE CENTER MEDIAN REPLACEMENT,2024-08-20,still a forecast,12.0
+Finish date already passed,202601,DDC,Citywide Emergency Reconstruction of Sewers,2025-11-26,still a forecast,36.0
+Finish date already passed,202605,DDC,Citywide Emergency Reconstruction of Sewers,2025-11-26,still a forecast,156.0
+Finish date already passed,202609,DDC,Citywide Emergency Reconstruction of Sewers,2025-11-26,still a forecast,279.0
+Finish date already passed,202405,DDC,Touro College Temporary Showers,2023-06-27,still a forecast,309.0
+Finish date already passed,202605,DDC,Mapleton Building Envelope Rehabilitation,2026-04-07,still a forecast,24.0
+Finish date already passed,202609,DDC,Mapleton Building Envelope Rehabilitation,2026-04-07,still a forecast,147.0
+Finish date already passed,202601,DEP,BT-2 - Bypass Tunnel Construction - CDA-BT2/Tunnel,2025-12-05,still a forecast,27.0
+Finish date already passed,202305,DEP,HVR-300 - Hillview Reservoir Security Fence Improvements,2023-04-18,still a forecast,13.0
+Finish date already passed,202405,DEP,Van Brunt PS Electrical Upgrade,2024-03-03,still a forecast,59.0
+Finish date already passed,202409,DEP,Van Brunt PS Electrical Upgrade,2024-03-03,still a forecast,182.0
+Finish date already passed,202501,DEP,Van Brunt PS Electrical Upgrade,2024-03-03,still a forecast,304.0
+Finish date already passed,202509,DEP,Van Brunt PS Electrical Upgrade,2025-07-30,still a forecast,33.0
+Finish date already passed,202609,DEP,Van Brunt PS Electrical Upgrade,2026-07-30,still a forecast,33.0
+Finish date already passed,202401,DEP,Upgrade of three (3) 4160 Volt Motor Control Centers at Red Hook Plant,2023-12-28,still a forecast,4.0
+Finish date already passed,202601,DEP,Low Pressure Steam Heating System Upgrade,2025-12-31,still a forecast,1.0
+Finish date already passed,202605,DEP,Low Pressure Steam Heating System Upgrade,2025-12-31,still a forecast,121.0
+Finish date already passed,202509,DEP,CAT.DEL UV Foundation Drains,2025-06-01,still a forecast,92.0
+Finish date already passed,202601,DEP,Kensico Lab reconstruction as EoH HQ Office,2025-12-19,still a forecast,13.0
+Finish date already passed,202605,DEP,Kensico Lab reconstruction as EoH HQ Office,2025-12-19,still a forecast,133.0
+Finish date already passed,202309,DEP,BEACH 67TH STREET MEDIAN GREEN INFRASTRUCTURE,2023-06-01,still a forecast,92.0
+Finish date already passed,202401,DEP,BEACH 67TH STREET MEDIAN GREEN INFRASTRUCTURE,2023-06-01,still a forecast,214.0
+Finish date already passed,202405,DEP,BEACH 67TH STREET MEDIAN GREEN INFRASTRUCTURE,2023-06-01,still a forecast,335.0
+Finish date already passed,202409,DEP,BEACH 67TH STREET MEDIAN GREEN INFRASTRUCTURE,2023-06-01,still a forecast,458.0
+Finish date already passed,202501,DEP,Installation of Green Infrastructure within Det. Keith Williams Park,2024-10-21,still a forecast,72.0
+Finish date already passed,202601,DEP,Installation of Green Infrastructure within Det. Keith Williams Park,2025-12-15,still a forecast,17.0
+Finish date already passed,202605,DEP,Installation of Green Infrastructure within Det. Keith Williams Park,2025-12-15,still a forecast,137.0
+Finish date already passed,202609,DEP,Installation of Green Infrastructure within Det. Keith Williams Park,2025-12-15,still a forecast,260.0
+Finish date already passed,202409,DEP,SEQ - MEDIAN GREEN INFRASTRUCTURE HILLSIDE AVENUE,2024-07-21,still a forecast,42.0
+Finish date already passed,202601,DEP,Green Infrastrucure retrofits at 31 DPR sites and 1 NYCHA site,2025-11-05,still a forecast,57.0
+Finish date already passed,202605,DEP,Green Infrastrucure retrofits at 31 DPR sites and 1 NYCHA site,2025-11-05,still a forecast,177.0
+Finish date already passed,202501,DEP,Green Infrastrucure retrofits at 19 DPR sites,2024-10-21,still a forecast,72.0
+Finish date already passed,202601,DEP,Green Infrastrucure retrofits at 19 DPR sites,2025-10-21,still a forecast,72.0
+Finish date already passed,202605,DEP,Green Infrastrucure retrofits at 19 DPR sites,2025-10-21,still a forecast,192.0
+Finish date already passed,202609,DEP,Green Infrastrucure retrofits at 19 DPR sites,2025-10-21,still a forecast,315.0
+Finish date already passed,202605,DEP,CONSTRUCTION OF FLUSHING CREEK WETLAND PROJECT,2026-04-15,still a forecast,16.0
+Finish date already passed,202609,DEP,CONSTRUCTION OF FLUSHING CREEK WETLAND PROJECT,2026-04-15,still a forecast,139.0
+Finish date already passed,202509,DEP,GI - CONS OF GI IN GRAVESEND BAY CSO TRIB AREA OH-15 PHASE 3,2025-06-20,still a forecast,73.0
+Finish date already passed,202601,DEP,GI - CONS OF GI IN GRAVESEND BAY CSO TRIB AREA OH-15 PHASE 3,2025-06-20,still a forecast,195.0
+Finish date already passed,202605,DEP,GI - CONS OF GI IN GRAVESEND BAY CSO TRIB AREA OH-15 PHASE 3,2025-06-20,still a forecast,315.0
+Finish date already passed,202605,DEP,"Lead Service line replacement Program Area B, Bronx",2026-02-12,still a forecast,78.0
+Finish date already passed,202609,DEP,Port Jervis WRRF Bio Solids Handling Reed Bed Project,2026-05-01,still a forecast,123.0
+Finish date already passed,202509,DEP,WFF-Intergovernmental Agreement,2025-06-30,still a forecast,63.0
+Finish date already passed,202605,DEP,Newtown Creek Gateway to Greenpoint,2026-02-01,still a forecast,89.0
+Finish date already passed,202609,DEP,Newtown Creek Gateway to Greenpoint,2026-02-01,still a forecast,212.0
+Finish date already passed,202509,DOHMH,East Harlem boilers replacement,2025-08-01,still a forecast,31.0
+Finish date already passed,202409,DOT,"BRC270D Brooklyn Bridge Rehabilitation of Approach Arches, Towers and Miscellaneous Rehabilitation",2024-06-01,still a forecast,92.0
+Finish date already passed,202409,DOT,HBM551 Reconst Park Ave Tunnel under E 33rd to 40th St,2024-07-19,still a forecast,44.0
+Finish date already passed,202409,DOT,HBX1086 Westchester Ave Bridge over Hutchinson River Parkway Rehabilitation1,2024-07-31,still a forecast,32.0
+Finish date already passed,202409,DOT,HBX644S Madison Avenue Bridge Rehabilitation,2024-06-11,still a forecast,82.0
+Finish date already passed,202405,DOT,SANDHBFDR ER for 18th to 25th Street,2024-04-14,still a forecast,17.0
+Finish date already passed,202409,DOT,SANDHBFDR ER for 18th to 25th Street,2024-04-14,still a forecast,140.0
+Finish date already passed,202505,DOT,SANDHBFDR ER for 18th to 25th Street,2025-04-15,still a forecast,16.0
+Finish date already passed,202409,DOT,Ferryboat Environmental Compliance Upgrades,2024-05-07,still a forecast,117.0
+Finish date already passed,202609,DOT,Ferryboat Environmental Compliance Upgrades,2026-07-01,still a forecast,62.0
+Finish date already passed,202501,DOT,SIF Diesel Exhaust Fluid (DEF) Storage & Distribution,2024-12-16,still a forecast,16.0
+Finish date already passed,202509,DOT,STG &  WHT Ferry Terminals Transfer Bridge Control Update,2025-07-09,still a forecast,54.0
+Finish date already passed,202405,DPR,"Brook Park Fence, Water Supply and Sidewalk Reconstruction",2024-04-04,still a forecast,27.0
+Finish date already passed,202409,DPR,"Brook Park Fence, Water Supply and Sidewalk Reconstruction",2024-04-04,still a forecast,150.0
+Finish date already passed,202605,DPR,Kissena Corridor Park Ballfield 5 Reconstruction,2026-03-16,still a forecast,46.0
+Finish date already passed,202405,DPR,"Idlewild Park Fencing, Sidewalks and Parking Lot Reconstruction",2024-04-15,still a forecast,16.0
+Finish date already passed,202405,DPR,Tony Dapolito Recreation Center Stabilization,2024-04-19,still a forecast,12.0
+Finish date already passed,202409,DPR,Tony Dapolito Recreation Center Stabilization,2024-04-19,still a forecast,135.0
+Finish date already passed,202501,DPR,Tony Dapolito Recreation Center Stabilization,2024-04-19,still a forecast,257.0
+Finish date already passed,202505,DPR,Tony Dapolito Recreation Center Stabilization,2024-04-19,still a forecast,377.0
+Finish date already passed,202509,DPR,Tony Dapolito Recreation Center Stabilization,2024-04-19,still a forecast,500.0
+Finish date already passed,202401,DPR,Brownsville Recreation Center Reconstruction,2023-09-04,still a forecast,119.0
+Finish date already passed,202405,DPR,Brownsville Recreation Center Reconstruction,2023-09-04,still a forecast,240.0
+Finish date already passed,202409,DPR,Brownsville Recreation Center Reconstruction,2023-09-04,still a forecast,363.0
+Finish date already passed,202501,DPR,Brownsville Recreation Center Reconstruction,2023-09-04,still a forecast,485.0
+Finish date already passed,202505,DPR,Brownsville Recreation Center Reconstruction,2023-09-04,still a forecast,605.0
+Finish date already passed,202509,DPR,Brownsville Recreation Center Reconstruction,2023-09-04,still a forecast,728.0
+Finish date already passed,202601,DPR,Brownsville Recreation Center Reconstruction,2023-09-04,still a forecast,850.0
+Finish date already passed,202605,DPR,Brownsville Recreation Center Reconstruction,2023-09-04,still a forecast,970.0
+Finish date already passed,202609,DPR,Brownsville Recreation Center Reconstruction,2023-09-04,still a forecast,1093.0
+Finish date already passed,202609,DPR,Merchant's House Exterior Masonry and Stoop Reconstruction,2026-07-26,still a forecast,37.0
+Finish date already passed,202601,DPR,Forest Park Greenhouse Palm House Reconstruction,2025-11-18,still a forecast,44.0
+Finish date already passed,202409,DPR,Edenwald Playground Basketball Courts and Mini Pool Reconstruction,2024-05-24,still a forecast,100.0
+Finish date already passed,202505,DPR,Washington's Walk Fort Four Playground Public Restroom Building Construction,2025-03-31,still a forecast,31.0
+Finish date already passed,202505,DPR,"Rainey Park Playground, Picnic Grove and Basketball Court Reconstruction",2025-04-30,still a forecast,1.0
+Finish date already passed,202605,DPR,Playground 62 Reconstruction,2026-03-31,still a forecast,31.0
+Finish date already passed,202405,DPR,Socrates Sculpture Park Administration Building Construction,2024-02-13,still a forecast,78.0
+Finish date already passed,202409,DPR,Socrates Sculpture Park Administration Building Construction,2024-02-13,still a forecast,201.0
+Finish date already passed,202609,DPR,Citywide Procurement of Street Trees from Region 1,2026-06-29,still a forecast,64.0
+Finish date already passed,202609,DPR,"Red Hook Recreation Area Track 1, Soccer Fields 3-5, and Ballfields 1-4 Reconstruction",2026-06-30,still a forecast,63.0
+Finish date already passed,202605,DPR,Highbridge Bathhouse Boiler Reconstruction and Air Conditioning Construction,2026-03-27,still a forecast,35.0
+Finish date already passed,202409,DPR,Citywide Building and Structure Reconstruction and Stabilization (CNYG-1617M),2024-06-11,still a forecast,82.0
+Finish date already passed,202501,DPR,Citywide Building and Structure Reconstruction and Stabilization (CNYG-1617M),2024-06-11,still a forecast,204.0
+Finish date already passed,202505,DPR,Citywide Building and Structure Reconstruction and Stabilization (CNYG-1617M),2024-06-11,still a forecast,324.0
+Finish date already passed,202509,DPR,Citywide Building and Structure Reconstruction and Stabilization (CNYG-1617M),2024-06-11,still a forecast,447.0
+Finish date already passed,202601,DPR,Citywide Building and Structure Reconstruction and Stabilization (CNYG-1617M),2024-06-11,still a forecast,569.0
+Finish date already passed,202605,DPR,Citywide Building and Structure Reconstruction and Stabilization (CNYG-1617M),2024-06-11,still a forecast,689.0
+Finish date already passed,202609,DPR,Citywide Building and Structure Reconstruction and Stabilization (CNYG-1617M),2024-06-11,still a forecast,812.0
+Finish date already passed,202501,DPR,Brooklyn Green Infrastructure Construction,2024-11-04,still a forecast,58.0
+Finish date already passed,202509,DPR,Owl Hollow Fields Public Restroom Building Construction,2025-06-07,still a forecast,86.0
+Finish date already passed,202505,DPR,Commodore Barry Park Ballfields Reconstruction and Track and Sports Lighting Construction,2025-02-21,still a forecast,69.0
+Finish date already passed,202601,DPR,Scarangella Park Playground Reconstruction,2025-11-03,still a forecast,59.0
+Finish date already passed,202605,DPR,Scarangella Park Playground Reconstruction,2025-11-03,still a forecast,179.0
+Finish date already passed,202405,DPR,Kelly Park Playground Reconstruction,2024-04-14,still a forecast,17.0
+Finish date already passed,202505,DPR,Red Hook Recreation Area Soccer Fields 1 and 6 Reconstruction,2025-02-06,still a forecast,84.0
+Finish date already passed,202509,DPR,Red Hook Recreation Area Soccer Fields 1 and 6 Reconstruction,2025-02-06,still a forecast,207.0
+Finish date already passed,202601,DPR,Red Hook Recreation Area Soccer Fields 1 and 6 Reconstruction,2025-02-06,still a forecast,329.0
+Finish date already passed,202605,DPR,Red Hook Recreation Area Soccer Fields 1 and 6 Reconstruction,2025-02-06,still a forecast,449.0
+Finish date already passed,202409,DPR,Owen Dolen Park Golden Age Center Doors and Windows Reconstruction,2024-07-15,still a forecast,48.0
+Finish date already passed,202505,DPR,Flushing Meadows Corona Park Aquatic Center Partial Reconstruction,2025-04-27,still a forecast,4.0
+Finish date already passed,202509,DPR,Flushing Meadows Corona Park Aquatic Center Partial Reconstruction,2025-04-27,still a forecast,127.0
+Finish date already passed,202601,DPR,Flushing Meadows Corona Park Aquatic Center Partial Reconstruction,2025-04-27,still a forecast,249.0
+Finish date already passed,202605,DPR,Flushing Meadows Corona Park Aquatic Center Partial Reconstruction,2025-04-27,still a forecast,369.0
+Finish date already passed,202409,DPR,Sheepshead Bay Piers Electrical & Structural Components Reconstruction (Hurricane Sandy),2024-06-18,still a forecast,75.0
+Finish date already passed,202601,DPR,Pinehurst Avenue Step Street Garden Reconstruction,2025-05-19,still a forecast,227.0
+Finish date already passed,202605,DPR,Pinehurst Avenue Step Street Garden Reconstruction,2025-05-19,still a forecast,347.0
+Finish date already passed,202609,DPR,Pinehurst Avenue Step Street Garden Reconstruction,2025-05-19,still a forecast,470.0
+Finish date already passed,202605,DPR,Bay Breeze Park Construction,2026-02-27,still a forecast,63.0
+Finish date already passed,202409,DPR,Shore Front Parkway Amenities Construction,2024-06-18,still a forecast,75.0
+Finish date already passed,202505,DPR,Quisqueya Playground Public Restroom Building Reconstruction,2025-03-31,still a forecast,31.0
+Finish date already passed,202509,DPR,Quisqueya Playground Public Restroom Building Reconstruction,2024-10-22,still a forecast,314.0
+Finish date already passed,202401,DPR,Bayside Playground Public Restroom Building Reconstruction,2023-12-29,still a forecast,3.0
+Finish date already passed,202509,DPR,Greenbelt Recreation Center and Queens Museum HVAC System Reconstruction,2025-07-14,still a forecast,49.0
+Finish date already passed,202601,DPR,Greenbelt Recreation Center and Queens Museum HVAC System Reconstruction,2025-07-14,still a forecast,171.0
+Finish date already passed,202605,DPR,Greenbelt Recreation Center and Queens Museum HVAC System Reconstruction,2025-07-14,still a forecast,291.0
+Finish date already passed,202609,DPR,Greenbelt Recreation Center and Queens Museum HVAC System Reconstruction,2025-07-14,still a forecast,414.0
+Finish date already passed,202405,DPR,Citywide Plumbing Utility Systems Reconstruction (CNYG-1418M),2024-03-14,still a forecast,48.0
+Finish date already passed,202409,DPR,Citywide Plumbing Utility Systems Reconstruction (CNYG-1418M),2024-03-14,still a forecast,171.0
+Finish date already passed,202605,DPR,Harlem River Park Public Restroom Building Construction,2026-01-13,still a forecast,108.0
+Finish date already passed,202505,DPR,Washington's Walk Strong Street Playground Reconstruction,2025-04-21,still a forecast,10.0
+Finish date already passed,202405,DPR,Greenbelt Recreation Center Reconstruction,2024-03-18,still a forecast,44.0
+Finish date already passed,202409,DPR,Astoria Pool Filtration System Reconstruction,2024-06-06,still a forecast,87.0
+Finish date already passed,202605,DPR,Citywide Sustainability and Energy-Efficiency Utility Systems Reconstruction (CNYG-319MA),2026-03-13,still a forecast,49.0
+Finish date already passed,202609,DPR,Citywide Sustainability and Energy-Efficiency Utility Systems Reconstruction (CNYG-319MA),2026-03-13,still a forecast,172.0
+Finish date already passed,202405,DPR,Captain Tilly Park Public Restroom Building Reconstruction,2024-03-11,still a forecast,51.0
+Finish date already passed,202609,DPR,Asser Levy Recreation Center HVAC System Reconstruction (Hurricane Sandy),2026-03-17,still a forecast,168.0
+Finish date already passed,202601,DPR,Woodlawn Playground Public Restroom Building Reconstruction,2025-12-16,still a forecast,16.0
+Finish date already passed,202605,DPR,Woodlawn Playground Public Restroom Building Reconstruction,2025-12-16,still a forecast,136.0
+Finish date already passed,202609,DPR,Woodlawn Playground Public Restroom Building Reconstruction,2025-12-16,still a forecast,259.0
+Finish date already passed,202505,DPR,Monsignor Kett Playground Public Restroom Building Construction,2025-03-17,still a forecast,45.0
+Finish date already passed,202405,DPR,MacNeil Park Entrances Reconstruction,2024-04-22,still a forecast,9.0
+Finish date already passed,202605,DPR,Ranaqua Maintenance and Operations Storehouse Ramp Reconstruction,2026-03-11,still a forecast,51.0
+Finish date already passed,202609,DPR,Ranaqua Maintenance and Operations Storehouse Ramp Reconstruction,2026-03-11,still a forecast,174.0
+Finish date already passed,202601,DPR,Jackie Robinson Recreation Center HVAC System Reconstruction,2025-10-06,still a forecast,87.0
+Finish date already passed,202605,DPR,Jackie Robinson Recreation Center HVAC System Reconstruction,2025-10-06,still a forecast,207.0
+Finish date already passed,202505,DPR,Riverside Park Path Pavement Reconstruction (MG-519M),2025-04-17,still a forecast,14.0
+Finish date already passed,202601,DPR,Citywide Buildings Reconstruction (CNYG-420M),2025-09-03,still a forecast,120.0
+Finish date already passed,202605,DPR,Citywide Buildings Reconstruction (CNYG-420M),2025-09-03,still a forecast,240.0
+Finish date already passed,202609,DPR,Citywide Buildings Reconstruction (CNYG-420M),2025-09-03,still a forecast,363.0
+Finish date already passed,202505,DPR,Laurelton Playground Reconstruction,2025-03-17,still a forecast,45.0
+Finish date already passed,202409,DPR,Shore Park and Parkway Vinland Playground Reconstruction,2024-08-13,still a forecast,19.0
+Finish date already passed,202605,DPR,West 186th Street Basketball Court Reconstruction,2026-04-13,still a forecast,18.0
+Finish date already passed,202501,DPR,Court Square Park Reconstruction,2024-10-13,still a forecast,80.0
+Finish date already passed,202505,DPR,Court Square Park Reconstruction,2024-10-13,still a forecast,200.0
+Finish date already passed,202601,DPR,Court Square Park Reconstruction,2024-10-13,still a forecast,445.0
+Finish date already passed,202605,DPR,Court Square Park Reconstruction,2024-10-13,still a forecast,565.0
+Finish date already passed,202505,DPR,Queensbridge Baby Park Reconstruction,2025-04-18,still a forecast,13.0
+Finish date already passed,202509,DPR,Queensbridge Baby Park Reconstruction,2025-04-18,still a forecast,136.0
+Finish date already passed,202601,DPR,Queensbridge Baby Park Reconstruction,2025-04-18,still a forecast,258.0
+Finish date already passed,202409,DPR,Greenbelt Recreation Center Synthetic Turf Field Reconstruction,2024-08-06,still a forecast,26.0
+Finish date already passed,202509,DPR,Crotona Park Indian Lake Shoreline Restoration,2025-08-31,still a forecast,1.0
+Finish date already passed,202601,DPR,Crotona Park Indian Lake Shoreline Restoration,2025-08-31,still a forecast,123.0
+Finish date already passed,202605,DPR,Crotona Park Indian Lake Shoreline Restoration,2025-08-31,still a forecast,243.0
+Finish date already passed,202609,DPR,Crotona Park Indian Lake Shoreline Restoration,2025-08-31,still a forecast,366.0
+Finish date already passed,202605,DPR,John Malone Community Center Mechanical Systems Reconstruction (Hurricane Sandy),2026-03-27,still a forecast,35.0
+Finish date already passed,202609,DPR,John Malone Community Center Mechanical Systems Reconstruction (Hurricane Sandy),2026-03-27,still a forecast,158.0
+Finish date already passed,202401,DPR,Canarsie Park Public Restroom Building Construction,2023-10-31,still a forecast,62.0
+Finish date already passed,202405,DPR,Kelly Park Public Restroom Building Reconstruction,2024-04-08,still a forecast,23.0
+Finish date already passed,202509,DPR,Queens RPZ Installation and Plumbing Systems Reconstruction,2025-06-16,still a forecast,77.0
+Finish date already passed,202609,DPR,Space Time Playground,2026-08-24,still a forecast,8.0
+Finish date already passed,202505,DPR,Woodside Memorial Plaza Reconstruction,2025-03-10,still a forecast,52.0
+Finish date already passed,202609,DPR,Josephine Caminiti Playground Reconstruction,2026-07-06,still a forecast,57.0
+Finish date already passed,202501,DPR,Jamaica Playground Multipurpose Play Area Reconstruction,2024-09-22,still a forecast,101.0
+Finish date already passed,202505,DPR,Jamaica Playground Multipurpose Play Area Reconstruction,2024-09-22,still a forecast,221.0
+Finish date already passed,202609,DPR,South Rochdale Playground Reconstruction,2026-06-15,still a forecast,78.0
+Finish date already passed,202505,DPR,Citywide HVAC R22 Reconstruction,2025-01-13,still a forecast,108.0
+Finish date already passed,202509,DPR,Citywide HVAC R22 Reconstruction,2025-01-13,still a forecast,231.0
+Finish date already passed,202601,DPR,Citywide HVAC R22 Reconstruction,2025-01-13,still a forecast,353.0
+Finish date already passed,202605,DPR,Citywide HVAC R22 Reconstruction,2025-01-13,still a forecast,473.0
+Finish date already passed,202609,DPR,Citywide HVAC R22 Reconstruction,2025-01-13,still a forecast,596.0
+Finish date already passed,202505,DPR,William McCray Playground Reconstruction,2025-04-08,still a forecast,23.0
+Finish date already passed,202509,DPR,William McCray Playground Reconstruction,2025-04-08,still a forecast,146.0
+Finish date already passed,202609,DPR,Benninger Playground Reconstruction,2026-06-01,still a forecast,92.0
+Finish date already passed,202605,DPR,Highland Park Dog Run Construction,2026-03-23,still a forecast,39.0
+Finish date already passed,202605,DPR,Blissville Veterans Memorial Flagpole Construction,2026-03-30,still a forecast,32.0
+Finish date already passed,202605,DPR,Park of the Americas Basketball Court Reconstruction,2026-04-13,still a forecast,18.0
+Finish date already passed,202605,DPR,McKinley Park Playground Reconstruction,2026-03-16,still a forecast,46.0
+Finish date already passed,202609,DPR,McKinley Park Playground Reconstruction,2026-03-16,still a forecast,169.0
+Finish date already passed,202501,DPR,Citywide Pavement Reconstruction (CNYG-3922M),2024-09-08,still a forecast,115.0
+Finish date already passed,202505,DPR,Citywide Pavement Reconstruction (CNYG-3922M),2024-09-08,still a forecast,235.0
+Finish date already passed,202601,DPR,Citywide Pavement Reconstruction (CNYG-3922M),2024-09-08,still a forecast,480.0
+Finish date already passed,202605,DPR,Citywide Pavement Reconstruction (CNYG-3922M),2024-09-08,still a forecast,600.0
+Finish date already passed,202609,DPR,Citywide Pavement Reconstruction (CNYG-3922M),2024-09-08,still a forecast,723.0
+Finish date already passed,202605,DPR,Dawson Playground Reconstruction,2026-04-06,still a forecast,25.0
+Finish date already passed,202501,DPR,Citywide Synthetic Turf Reconstruction,2024-09-08,still a forecast,115.0
+Finish date already passed,202505,DPR,Citywide Synthetic Turf Reconstruction,2024-09-08,still a forecast,235.0
+Finish date already passed,202601,DPR,Citywide Synthetic Turf Reconstruction,2024-09-08,still a forecast,480.0
+Finish date already passed,202605,DPR,Citywide Synthetic Turf Reconstruction,2024-09-08,still a forecast,600.0
+Finish date already passed,202609,DPR,Citywide Synthetic Turf Reconstruction,2024-09-08,still a forecast,723.0
+Finish date already passed,202605,DPR,Brooklyn Street Tree Planting FY23 - Community Boards 7 & 10,2026-03-30,still a forecast,32.0
+Finish date already passed,202605,DPR,Ferry Point Playground Reconstruction,2026-04-06,still a forecast,25.0
+Finish date already passed,202505,DPR,Father Macris Park and Irving Square Park Compact Prefabricated Public Restroom Buildings Construction,2025-01-11,still a forecast,110.0
+Finish date already passed,202605,DPR,Brooklyn and Staten Island Emerald Ash Borer (EAB) Related Tree Removal (CNYG-2319MR),2026-01-25,still a forecast,96.0
+Finish date already passed,202609,DPR,Brooklyn and Staten Island Emerald Ash Borer (EAB) Related Tree Removal (CNYG-2319MR),2026-01-25,still a forecast,219.0
+Finish date already passed,202605,DPR,Queens Emerald Ash Borer (EAB) Related Tree Removal (QG-819MR),2026-01-25,still a forecast,96.0
+Finish date already passed,202609,DPR,Queens Emerald Ash Borer (EAB) Related Tree Removal (QG-819MR),2026-01-25,still a forecast,219.0
+Finish date already passed,202609,DPR,J. Hood Wright Park Retaining Wall and Pedestrian Ramp Reconstruction,2026-08-17,still a forecast,15.0
+Finish date already passed,202401,DPR,"Riverside Park South Comfort Station, Concession Building, and Shade Structure Construction",2021-06-02,still a forecast,943.0
+Finish date already passed,202405,DPR,Bronx and Manhattan Retaining Wall Design Services,2024-02-04,still a forecast,87.0
+Finish date already passed,202409,DPR,Bronx and Manhattan Retaining Wall Design Services,2024-02-04,still a forecast,210.0
+Finish date already passed,202501,DPR,Bronx and Manhattan Retaining Wall Design Services,2024-02-04,still a forecast,332.0
+Finish date already passed,202505,DPR,Bronx and Manhattan Retaining Wall Design Services,2024-02-04,still a forecast,452.0
+Finish date already passed,202509,DPR,Bronx and Manhattan Retaining Wall Design Services,2024-02-04,still a forecast,575.0
+Finish date already passed,202601,DPR,Bronx and Manhattan Retaining Wall Design Services,2024-02-04,still a forecast,697.0
+Finish date already passed,202605,DPR,Bronx and Manhattan Retaining Wall Design Services,2024-02-04,still a forecast,817.0
+Finish date already passed,202609,DPR,Bronx and Manhattan Retaining Wall Design Services,2024-02-04,still a forecast,940.0
+Finish date already passed,202401,DPR,Michaelis-Bayswater Park Design Services,2021-12-26,still a forecast,736.0
+Finish date already passed,202405,DPR,Michaelis-Bayswater Park Design and Construction Management Services,2021-12-26,still a forecast,857.0
+Finish date already passed,202409,DPR,Michaelis-Bayswater Park Design and Construction Management Services,2021-12-26,still a forecast,980.0
+Finish date already passed,202501,DPR,Michaelis-Bayswater Park Design and Construction Management Services,2021-12-26,still a forecast,1102.0
+Finish date already passed,202505,DPR,Michaelis-Bayswater Park Design and Construction Management Services,2021-12-26,still a forecast,1222.0
+Finish date already passed,202509,DPR,Michaelis-Bayswater Park Design and Construction Management Services,2021-12-26,still a forecast,1345.0
+Finish date already passed,202601,DPR,Michaelis-Bayswater Park Design and Construction Management Services,2021-12-26,still a forecast,1467.0
+Finish date already passed,202605,DPR,Michaelis-Bayswater Park Design and Construction Management Services,2021-12-26,still a forecast,1587.0
+Finish date already passed,202609,DPR,Michaelis-Bayswater Park Design and Construction Management Services,2021-12-26,still a forecast,1710.0
+Finish date already passed,202401,DPR,Freshkills South Park Design Services,2021-07-29,still a forecast,886.0
+Finish date already passed,202405,DPR,Freshkills South Park Design Services,2021-07-29,still a forecast,1007.0
+Finish date already passed,202409,DPR,Freshkills South Park Design and Construction Management Services,2021-07-29,still a forecast,1130.0
+Finish date already passed,202501,DPR,Freshkills South Park Design and Construction Management Services,2021-07-29,still a forecast,1252.0
+Finish date already passed,202505,DPR,Freshkills South Park Design and Construction Management Services,2021-07-29,still a forecast,1372.0
+Finish date already passed,202509,DPR,Freshkills South Park Design and Construction Management Services,2021-07-29,still a forecast,1495.0
+Finish date already passed,202601,DPR,Freshkills South Park Design and Construction Management Services,2021-07-29,still a forecast,1617.0
+Finish date already passed,202605,DPR,Freshkills South Park Design and Construction Management Services,2021-07-29,still a forecast,1737.0
+Finish date already passed,202609,DPR,Freshkills South Park Design and Construction Management Services,2021-07-29,still a forecast,1860.0
+Finish date already passed,202401,DPR,Highbridge Park Design Services,2021-02-16,still a forecast,1049.0
+Finish date already passed,202405,DPR,Highbridge Park Design Services,2021-02-16,still a forecast,1170.0
+Finish date already passed,202409,DPR,Highbridge Park Design Services,2021-02-16,still a forecast,1293.0
+Finish date already passed,202501,DPR,Highbridge Park Design Services,2021-02-16,still a forecast,1415.0
+Finish date already passed,202505,DPR,Highbridge Park Design Services,2021-02-16,still a forecast,1535.0
+Finish date already passed,202509,DPR,Highbridge Park Design Services,2021-02-16,still a forecast,1658.0
+Finish date already passed,202601,DPR,Highbridge Park Design Services,2021-02-16,still a forecast,1780.0
+Finish date already passed,202605,DPR,Highbridge Park Design Services,2021-02-16,still a forecast,1900.0
+Finish date already passed,202609,DPR,Highbridge Park Design Services,2021-02-16,still a forecast,2023.0
+Finish date already passed,202401,DPR,Audubon Playground and Public Restroom Building Design Services,2020-09-17,still a forecast,1201.0
+Finish date already passed,202405,DPR,Audubon Playground and Public Restroom Building Design Services,2020-09-17,still a forecast,1322.0
+Finish date already passed,202409,DPR,Audubon Playground and Public Restroom Building Design Services,2020-09-17,still a forecast,1445.0
+Finish date already passed,202501,DPR,Audubon Playground and Public Restroom Building Design Services,2020-09-17,still a forecast,1567.0
+Finish date already passed,202505,DPR,Audubon Playground and Public Restroom Building Design Services,2020-09-17,still a forecast,1687.0
+Finish date already passed,202509,DPR,Audubon Playground and Public Restroom Building Design Services,2020-09-17,still a forecast,1810.0
+Finish date already passed,202601,DPR,Audubon Playground and Public Restroom Building Design Services,2020-09-17,still a forecast,1932.0
+Finish date already passed,202605,DPR,Audubon Playground and Public Restroom Building Design Services,2020-09-17,still a forecast,2052.0
+Finish date already passed,202609,DPR,Audubon Playground and Public Restroom Building Design Services,2020-09-17,still a forecast,2175.0
+Finish date already passed,202401,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),2015-10-16,still a forecast,2999.0
+Finish date already passed,202405,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),2015-10-16,still a forecast,3120.0
+Finish date already passed,202409,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),2015-10-16,still a forecast,3243.0
+Finish date already passed,202501,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),2015-10-16,still a forecast,3365.0
+Finish date already passed,202505,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),2015-10-16,still a forecast,3485.0
+Finish date already passed,202509,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),2015-10-16,still a forecast,3608.0
+Finish date already passed,202601,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),2015-10-16,still a forecast,3730.0
+Finish date already passed,202605,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),2015-10-16,still a forecast,3850.0
+Finish date already passed,202609,DPR,Citywide Beaches and Boardwalks Design Services (Hurricane Sandy),2015-10-16,still a forecast,3973.0
+Finish date already passed,202401,DPR,Frank White Memorial Garden Greenhouse Construction,2019-05-09,still a forecast,1698.0
+Finish date already passed,202405,DPR,Frank White Memorial Garden Greenhouse Construction,2019-05-09,still a forecast,1819.0
+Finish date already passed,202409,DPR,Frank White Memorial Garden Greenhouse Construction,2019-05-09,still a forecast,1942.0
+Finish date already passed,202501,DPR,Frank White Memorial Garden Greenhouse Construction,2019-05-09,still a forecast,2064.0
+Finish date already passed,202505,DPR,Frank White Memorial Garden Greenhouse Construction,2019-05-09,still a forecast,2184.0
+Finish date already passed,202509,DPR,Frank White Memorial Garden Greenhouse Construction,2019-05-09,still a forecast,2307.0
+Finish date already passed,202601,DPR,Frank White Memorial Garden Greenhouse Construction,2019-05-09,still a forecast,2429.0
+Finish date already passed,202605,DPR,Frank White Memorial Garden Greenhouse Construction,2019-05-09,still a forecast,2549.0
+Finish date already passed,202609,DPR,Frank White Memorial Garden Greenhouse Construction,2019-05-09,still a forecast,2672.0
+Finish date already passed,202509,DPR,Prospect Park Tennis House Reconstruction,2025-08-10,still a forecast,22.0
+Finish date already passed,202601,DPR,Prospect Park Tennis House Reconstruction,2025-08-10,still a forecast,144.0
+Finish date already passed,202605,DPR,Prospect Park Tennis House Reconstruction,2025-08-10,still a forecast,264.0
+Finish date already passed,202609,DPR,Prospect Park Tennis House Reconstruction,2025-08-10,still a forecast,387.0
+Finish date already passed,202605,DPR,Lakeshore Restoration at Hammerhead Peninsula and Summer House,2026-02-22,still a forecast,68.0
+Finish date already passed,202609,DPR,Lakeshore Restoration at Hammerhead Peninsula and Summer House,2026-02-22,still a forecast,191.0
+Finish date already passed,202501,DPR,Prospect Park Riding Ring Construction,2024-12-24,still a forecast,8.0
+Finish date already passed,202505,DPR,Prospect Park Riding Ring Construction,2024-12-24,still a forecast,128.0
+Finish date already passed,202509,DPR,Prospect Park Riding Ring Construction,2024-12-24,still a forecast,251.0
+Finish date already passed,202601,DPR,Prospect Park Riding Ring Construction,2024-12-24,still a forecast,373.0
+Finish date already passed,202605,DPR,Prospect Park Riding Ring Construction,2024-12-24,still a forecast,493.0
+Finish date already passed,202609,DPR,Prospect Park Riding Ring Construction,2024-12-24,still a forecast,616.0
+Finish date already passed,202609,DPR,Prospect Park Litchfield Villa Access Ramp Construction,2026-07-06,still a forecast,57.0
+Finish date already passed,202405,DPR,Grand Army Plaza Arch Restoration,2024-04-08,still a forecast,23.0
+Finish date already passed,202409,DPR,Grand Army Plaza Arch Restoration,2024-04-08,still a forecast,146.0
+Finish date already passed,202505,DPR,Grand Army Plaza Arch Restoration,2025-03-10,still a forecast,52.0
+Finish date already passed,202401,DPR,Prospect Park Picnic House Mechanical System Reconstruction,2023-03-28,still a forecast,279.0
+Finish date already passed,202401,DPR,Prospect Park Harmony Playground Shade Structure and Adult Fitness Equipment Construction,2022-12-13,still a forecast,384.0
+Finish date already passed,202405,DPR,Prospect Park Harmony Playground Shade Structure and Adult Fitness Equipment Construction,2022-12-13,still a forecast,505.0
+Finish date already passed,202409,DPR,Prospect Park Harmony Playground Shade Structure and Adult Fitness Equipment Construction,2022-12-13,still a forecast,628.0
+Finish date already passed,202501,DPR,Prospect Park Harmony Playground Shade Structure and Adult Fitness Equipment Construction,2022-12-13,still a forecast,750.0
+Finish date already passed,202401,DPR,Prospect Park Multisite Recreational Amenities Construction,2020-08-17,still a forecast,1232.0
+Finish date already passed,202405,DPR,Prospect Park Multisite Recreational Amenities Construction,2020-08-17,still a forecast,1353.0
+Finish date already passed,202409,DPR,Prospect Park Multisite Recreational Amenities Construction,2020-08-17,still a forecast,1476.0
+Finish date already passed,202501,DPR,Prospect Park Multisite Recreational Amenities Construction,2020-08-17,still a forecast,1598.0
+Finish date already passed,202505,DPR,Prospect Park Multisite Recreational Amenities Construction,2020-08-17,still a forecast,1718.0
+Finish date already passed,202509,DPR,Prospect Park Multisite Recreational Amenities Construction,2020-08-17,still a forecast,1841.0
+Finish date already passed,202601,DPR,Prospect Park Multisite Recreational Amenities Construction,2020-08-17,still a forecast,1963.0
+Finish date already passed,202605,DPR,Prospect Park Multisite Recreational Amenities Construction,2020-08-17,still a forecast,2083.0
+Finish date already passed,202609,DPR,Prospect Park Multisite Recreational Amenities Construction,2020-08-17,still a forecast,2206.0
+Finish date already passed,202401,DPR,Spring Creek Salt Marsh and Coastal Upland Restoration,2020-03-16,still a forecast,1386.0
+Finish date already passed,202405,DPR,Spring Creek Salt Marsh and Coastal Upland Restoration,2020-03-16,still a forecast,1507.0
+Finish date already passed,202409,DPR,Spring Creek Salt Marsh and Coastal Upland Restoration,2020-03-16,still a forecast,1630.0
+Finish date already passed,202501,DPR,Spring Creek Salt Marsh and Coastal Upland Restoration,2020-03-16,still a forecast,1752.0
+Finish date already passed,202505,DPR,Spring Creek Salt Marsh and Coastal Upland Restoration,2020-03-16,still a forecast,1872.0
+Finish date already passed,202509,DPR,Spring Creek Salt Marsh and Coastal Upland Restoration,2020-03-16,still a forecast,1995.0
+Finish date already passed,202601,DPR,Spring Creek Salt Marsh and Coastal Upland Restoration,2020-03-16,still a forecast,2117.0
+Finish date already passed,202605,DPR,Spring Creek Salt Marsh and Coastal Upland Restoration,2020-03-16,still a forecast,2237.0
+Finish date already passed,202609,DPR,Spring Creek Salt Marsh and Coastal Upland Restoration,2020-03-16,still a forecast,2360.0
+Finish date already passed,202401,DPR,Central Park Wollman Rink Paths and Infrastructure Reconstruction (Work Order 6),2019-08-26,still a forecast,1589.0
+Finish date already passed,202405,DPR,Central Park Wollman Rink Paths and Infrastructure Reconstruction (Work Order 6),2019-08-26,still a forecast,1710.0
+Finish date already passed,202409,DPR,Central Park Wollman Rink Paths and Infrastructure Reconstruction (Work Order 6),2019-08-26,still a forecast,1833.0
+Finish date already passed,202501,DPR,Central Park Wollman Rink Paths and Infrastructure Reconstruction (Work Order 6),2019-08-26,still a forecast,1955.0
+Finish date already passed,202505,DPR,Central Park Wollman Rink Paths and Infrastructure Reconstruction (Work Order 6),2019-08-26,still a forecast,2075.0
+Finish date already passed,202509,DPR,Central Park Wollman Rink Paths and Infrastructure Reconstruction (Work Order 6),2019-08-26,still a forecast,2198.0
+Finish date already passed,202601,DPR,Central Park Wollman Rink Paths and Infrastructure Reconstruction (Work Order 6),2019-08-26,still a forecast,2320.0
+Finish date already passed,202605,DPR,Central Park Wollman Rink Paths and Infrastructure Reconstruction (Work Order 6),2019-08-26,still a forecast,2440.0
+Finish date already passed,202609,DPR,Central Park Wollman Rink Paths and Infrastructure Reconstruction (Work Order 6),2019-08-26,still a forecast,2563.0
+Finish date already passed,202401,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),2019-05-27,still a forecast,1680.0
+Finish date already passed,202405,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),2019-05-27,still a forecast,1801.0
+Finish date already passed,202409,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),2019-05-27,still a forecast,1924.0
+Finish date already passed,202501,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),2019-05-27,still a forecast,2046.0
+Finish date already passed,202505,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),2019-05-27,still a forecast,2166.0
+Finish date already passed,202509,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),2019-05-27,still a forecast,2289.0
+Finish date already passed,202601,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),2019-05-27,still a forecast,2411.0
+Finish date already passed,202605,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),2019-05-27,still a forecast,2531.0
+Finish date already passed,202609,DPR,Central Park East 84th-90th Streets Perimeter Reconstruction (Work Order 8),2019-05-27,still a forecast,2654.0
+Finish date already passed,202401,DPR,Asphalt Green Boiler Reconstruction,2015-08-26,still a forecast,3050.0
+Finish date already passed,202405,DPR,Asphalt Green Boiler Reconstruction,2015-08-26,still a forecast,3171.0
+Finish date already passed,202409,DPR,Asphalt Green Boiler Reconstruction,2015-08-26,still a forecast,3294.0
+Finish date already passed,202501,DPR,Asphalt Green Boiler Reconstruction,2015-08-26,still a forecast,3416.0
+Finish date already passed,202505,DPR,Asphalt Green Boiler Reconstruction,2015-08-26,still a forecast,3536.0
+Finish date already passed,202509,DPR,Asphalt Green Boiler Reconstruction,2015-08-26,still a forecast,3659.0
+Finish date already passed,202601,DPR,Asphalt Green Boiler Reconstruction,2015-08-26,still a forecast,3781.0
+Finish date already passed,202605,DPR,Asphalt Green Boiler Reconstruction,2015-08-26,still a forecast,3901.0
+Finish date already passed,202609,DPR,Asphalt Green Boiler Reconstruction,2015-08-26,still a forecast,4024.0
+Finish date already passed,202401,DPR,"Randall's and Wards Island Wind, Solar and Tidal Project (terminated)",2014-12-31,still a forecast,3288.0
+Finish date already passed,202609,DPR,Prospect Park Vale of Cashmere Upper Portion Reconstruction,2026-05-26,still a forecast,98.0
+Finish date already passed,202405,DPR,Fairview Park Multi-Purpose Field and Public Restroom Building Design Services (Hurricane Sandy),2020-04-23,still a forecast,1469.0
+Finish date already passed,202409,DPR,Fairview Park Multi-Purpose Field and Public Restroom Building Design Services (Hurricane Sandy),2020-04-23,still a forecast,1592.0
+Finish date already passed,202501,DPR,Fairview Park Multi-Purpose Field and Public Restroom Building Design Services (Hurricane Sandy),2020-04-23,still a forecast,1714.0
+Finish date already passed,202505,DPR,Fairview Park Multi-Purpose Field and Public Restroom Building Design Services (Hurricane Sandy),2020-04-23,still a forecast,1834.0
+Finish date already passed,202509,DPR,Fairview Park Multi-Purpose Field and Public Restroom Building Design Services (Hurricane Sandy),2020-04-23,still a forecast,1957.0
+Finish date already passed,202601,DPR,Fairview Park Multi-Purpose Field and Public Restroom Building Design Services (Hurricane Sandy),2020-04-23,still a forecast,2079.0
+Finish date already passed,202605,DPR,Fairview Park Multi-Purpose Field and Public Restroom Building Design Services (Hurricane Sandy),2020-04-23,still a forecast,2199.0
+Finish date already passed,202609,DPR,Fairview Park Multi-Purpose Field and Public Restroom Building Design Services (Hurricane Sandy),2020-04-23,still a forecast,2322.0
+Finish date already passed,202601,DPR,Nameoke Avenue Park and Public Restroom Building Design Services,2022-01-26,still a forecast,1436.0
+Finish date already passed,202605,DPR,Nameoke Avenue Park and Public Restroom Building Design Services,2022-01-26,still a forecast,1556.0
+Finish date already passed,202609,DPR,Nameoke Avenue Park and Public Restroom Building Design Services,2022-01-26,still a forecast,1679.0
+Finish date already passed,202601,DSNY,MANHATTAN 4/4A/7 GARAGE GLASS FACADE REHABILITATION,2025-10-31,still a forecast,62.0
+Finish date already passed,202309,DSNY,Queens 7 Water Main and Slab Rehabilitation,2023-08-30,still a forecast,2.0
+Finish date already passed,202401,DSNY,Queens 7 Water Main and Slab Rehabilitation,2023-08-30,still a forecast,124.0
+Finish date already passed,202605,DSNY,Manhattan 4/4A/7 Garage Sprinkler System Upgrades,2026-02-28,still a forecast,62.0
+Finish date already passed,202601,EDC,9/11 Memorial Electrical upgrades and landscaping,2025-12-31,still a forecast,1.0
+Finish date already passed,202309,EDC,Downtown Brooklyn Cultural District (DBCD) South Site Development,2023-07-01,still a forecast,62.0
+Finish date already passed,202305,EDC,H+H Bellevue Hospital,2023-04-28,still a forecast,3.0
+Finish date already passed,202501,EDC,H+H Coler Hospital,2024-12-31,still a forecast,1.0
+Finish date already passed,202505,EDC,H+H Coler Hospital,2024-12-31,still a forecast,121.0
+Finish date already passed,202509,EDC,H+H Coler Hospital,2024-12-31,still a forecast,244.0
+Finish date already passed,202601,EDC,H+H Coler Hospital,2024-12-31,still a forecast,366.0
+Finish date already passed,202605,EDC,H+H Coler Hospital,2024-12-31,still a forecast,486.0
+Finish date already passed,202609,EDC,H+H Coler Hospital,2024-12-31,still a forecast,609.0
+Finish date already passed,202601,EDC,High Line Improvement Fund Projects,2025-12-31,still a forecast,1.0
+Finish date already passed,202309,EDC,Pier 42 Park,2023-08-31,still a forecast,1.0
+Finish date already passed,202601,EDC,Hunts Point Meat Market Capital Improvements,2025-05-30,still a forecast,216.0
+Finish date already passed,202409,FDNY,New Sewer Main and Pumping Station - Outside Plant Garage,2024-05-31,still a forecast,93.0
+Finish date already passed,202501,FDNY,New Sewer Main and Pumping Station - Outside Plant Garage,2024-05-31,still a forecast,215.0
+Finish date already passed,202405,FDNY,Roof and Waterproofing Project - EC46,2024-03-30,still a forecast,32.0
+Finish date already passed,202409,FDNY,Fort Totten EVOC Course Renovation,2024-08-01,still a forecast,31.0
+Finish date already passed,202605,FDNY,Fort Totten EVOC Course Renovation,2026-03-01,still a forecast,61.0
+Finish date already passed,202405,FDNY,Generator  - EC165,2024-03-30,still a forecast,32.0
+Finish date already passed,202309,FDNY,Window Replacement - EC316,2023-08-01,still a forecast,31.0
+Finish date already passed,202305,NYPD,73RD PRECINCT COMMUNITY ROOM,2022-12-15,still a forecast,137.0
+Finish date already passed,202309,NYPD,73RD PRECINCT COMMUNITY ROOM,2022-12-15,still a forecast,260.0
+Finish date already passed,202601,NYPD,"HVAC REPLACEMENT FOR 20TH, 24TH AND 25TH PCTS",2025-12-15,still a forecast,17.0
+Finish date already passed,202309,NYPD,FT. TOTTEN TANKS REPLACEMENT,2023-05-26,still a forecast,98.0
+Finish date already passed,202405,NYPD,1 POLICE PLAZA SECURITY BARRIERS & BOOTHS,2024-01-01,still a forecast,121.0
+Finish date already passed,202309,NYPD,One Police Plaza and Police Lab Roofs,2022-08-30,still a forecast,367.0
+Budgets differ,202305,CUNY,HVAC Improvements HVAC Improvements,705000,2847000,2142000
+Budgets differ,202305,DCAS,120-55 Queens BLVD - Queens Borough Hall - HVAC Upgrade,1835000,2020000,185000
+Budgets differ,202305,DHS,PAMOJA BOILER,7093000,7940000,847000
+Budgets differ,202305,DPR,St. Nicholas Park 136th Street Staircase Reconstruction,3000000,3694000,694000
+Budgets differ,202305,DSNY,DSNY ROADMAP ENERGY EFF,43748000,44148000,400000
+Budgets differ,202305,DSNY,DSNY ROADMAP ENERGY EFF,24464000,24864000,400000
+Budgets differ,202309,DDC,FY24 Standard Pedestrian Ramp Installations at Priority Unramped Locations Citywide,4498000,5398000,900000
+Budgets differ,202309,DPR,CICCARONE PARK- NEW ADDITIONS INCLUDING BASKETBALL COURTS,6500000,8450000,1950000
+Budgets differ,202309,DPR,Herbert Von King Park dog run renovations,848000,1102000,254000
+Budgets differ,202309,DPR,Irving Square Park Dog Run,1200000,1560000,360000
+Budgets differ,202309,DPR,Dyker Beach Park Bleachers,2000000,2060000,60000
+Budgets differ,202309,DPR,Canarsie Park Ball Field Renovation,6000000,6180000,180000
+Budgets differ,202309,DPR,Carter Woodson Children s Park Reconstruction,5540000,6820000,1280000
+Budgets differ,202309,DPR,St. Marks Playground Reconstruction,2830000,3544000,714000
+Budgets differ,202309,DPR,MATTHEWS PALMER PLAYGROUND Public Restroom Renovation,2000000,2600000,600000
+Budgets differ,202309,DPR,STUYVESANT SQUARE PARK EAST PARK HOUSE RENOVATION,3000000,3900000,900000
+Budgets differ,202309,DPR,MORRIS JUMEL MANSION--COLUMNS RESTORATION,2312000,3006000,694000
+Budgets differ,202309,DPR,HUDSON RIVER PARK TRUST SECURITY CAMERAS,100000,130000,30000
+Budgets differ,202309,DPR,LEWIS LATIMER HOUSE MUSEUM INTERNET--INTERNET INSTALLATION,50000,66000,16000
+Budgets differ,202309,DPR,TELEPHONE PLGD RENOVATION,3325000,4325000,1000000
+Budgets differ,202309,DPR,BROOKVILLE PARK REC CENTER--RECREATION CENTER WITH POOL,10000000,12000000,2000000
+Budgets differ,202309,DPR,Hallets Point Playground Reconstruction,3550000,4616000,1066000
+Budgets differ,202309,DPR,"CLOVE LAKES PARK-RENOVATION OF EXISTING BASEBALL FIELDS, ART",5000000,6364000,1364000
+Budgets differ,202309,DPR,Conference House LENAPE PARK SPRAY SHOWER,750000,862000,112000
+Budgets differ,202309,DPR,Design services: rehabilitations of waterfriont structures,2785506,2785000,-506
+Budgets differ,202309,DPR,Citywide Pavement Reconstruction (CNYG-1622M),532000,692000,160000
+Budgets differ,202309,DPR,Citywide Pavement Reconstruction (CNYG-3922M),450000,586000,136000
+Budgets differ,202309,DPR,Tony Dapolito Recreation Center Emergency Reconstruction,20125000,25454000,5329000
+Budgets differ,202309,DPR,Citywide Athletic Court Reconstruction,5000000,6500000,1500000
+Budgets differ,202309,DPR,"Queens Street Tree Planting FY24 - Community Board 6, 9 & 10",302000,348000,46000
+Budgets differ,202309,DPR,Brooklyn Street Tree Planting FY24 - Community Board 5 & 16,394000,512000,118000
+Budgets differ,202309,DSNY,Manhattan 3 Garage Rehabilitation,901336,961000,59664
+Spent more than budget,202305,DCAS,346 BROADWAY- EXTERIOR,4249993,4428509,178516
+Spent more than budget,202305,DDC,EMERGENCY RECONSTRUCTION OF WATER MAIN,7567813,7568478,665
+Spent more than budget,202305,DDC,SHCC - Bldg E-Emergency Floor Joist Replacement,145032,145432,400
+Spent more than budget,202305,DDC,"JCAL - Jamaica Center for Arts & Learning, Boiler",794117,794355,238
+Spent more than budget,202305,DDC,ELM - EL MUSEO - HECHSHER THEATRE BUILDING SYSTEMS IMPROV.,1363253,1363597,344
+Spent more than budget,202305,DDC,DISTRIBUTION WATER MAIN EXTENSIONS/ REPLMNT (NEW BUILDINGS),3795265,3795871,606
+Spent more than budget,202305,DDC,DIST. WATER MAIN EXTENSIONS/ REPLACEMENT; NEW BLDGS,2913395,2913773,378
+Spent more than budget,202305,DDC,CEMENT PIPE SEWERS - QUEENS,2175730,2175798,68
+Spent more than budget,202305,DDC,RECONSTRUCTION OF VIT VLAY PIPE SEWERS - BROOKLYN,1685189,1686110,921
+Spent more than budget,202305,DDC,RECON OF EXISTING DETERIORATED VIT CLAY PIPE SEWERS,8257280,8257561,281
+Spent more than budget,202305,DDC,RECONSTRUCTION OF VIT CLAY PIPE SEWERS - BRONX,1513100,1513183,83
+Spent more than budget,202305,DDC,NEW STRM & SAN SWR IN VALHALLA DR B/T SIEGFRIED & LOHENGRIN,1523765,1524152,387
+Spent more than budget,202305,DEP,26th Ward - Emergency Generators,44401644,44974611,572967
+Spent more than budget,202305,DEP,BOWERY BAY WPCP UPGRADE PHASE III,286536201,287488201,952000
+Spent more than budget,202305,DEP,CAT/DEL UV LIGHT TREATMENT FACILITIES,1574552444,1575664804,1112360
+Spent more than budget,202305,DEP,STABILIZATION OF THE HUNTS POINT WPCP,526141322,526740578,599256
+Spent more than budget,202305,DEP,CENTRAL RESIDUALS BUILDING NEWTOWN CREEK WPCP UPGRADING,450013253,452244891,2231638
+Spent more than budget,202305,DEP,UPGRADING THE NEWTOWN CREEK WPCP,2294242171,2299647748,5405577
+Spent more than budget,202305,DEP,GRIT AND SCUM BUILDING MODIFICATIONS,50715880,50956445,240565
+Spent more than budget,202305,DEP,DEP: Reconstruction of Boiler System at Port Richmond (TOC),30458455,30982455,524000
+Spent more than budget,202305,DEP,CONSTRUCTION OF DOCKING FACILITIES,1423493,2251493,828000
+Spent more than budget,202305,DOT,WILLIAMSBURG BR (#8) 2-24003-9,339084022,339271082,187060
+Spent more than budget,202305,DOT,Protective Coating of Various Bridges in Queens,9342233,9518971,176738
+Spent more than budget,202305,DOT,INSPECTION SERVICES AT ASPHALT AND CONCRETE PLANTS,381677,1520677,1139000
+Spent more than budget,202305,DOT,ANNADALE ROAD BR/S I R T  SOUTH SHORE 2-249330,9541212,9580212,39000
+Spent more than budget,202305,DOT,GRAND CONCOURSE / E 161 ST 2-24225-9,49902937,49934937,32000
+Spent more than budget,202305,DPR,Red Hook - Community Farm Upgrades (B126-220M),583000,588208,5208
+Spent more than budget,202305,DPR,Lt. Federico Navaez Tot Lot- RC B397-117M,1544341,1544379,38
+Spent more than budget,202305,DPR,"BOROUGH HALL PARK-R/C PAVING,  B113-114M",10624138,10624556,418
+Spent more than budget,202305,DPR,Hamilton-Metz Field Synthetic Turf Field Recon. B193-118M,1886738,1886955,217
+Spent more than budget,202305,DPR,"BrooklynTree-Damaged Sidewalk R/C CB 7,10-13,15,18",1569764,1570145,381
+Spent more than budget,202305,DPR,BrooklynTree-Damaged Sidewalk R/C,1693661,1693771,110
+Spent more than budget,202305,DPR,Manhattan-Street trees  CB3  - MG-1019M,89651,89913,262
+Spent more than budget,202305,DPR,Black Spectrum Theatre -Interior renovations q448-219m,556371,563363,6992
+Spent more than budget,202305,DPR,"QueensTree-Damaged Sidewalk R/C CB 8,11-14",2224998,2225142,144
+Spent more than budget,202305,DPR,White Plgr-Hillside Slide Construction R012-119m,1361876,1370179,8303
+Spent more than budget,202305,DPR,PlaNYC - Sidewalks Damaged by Trees (BX/MN) CNYG-3608MR,618031,618363,332
+Spent more than budget,202305,DPR,FY18-Citywide NRG Reforestation,1097392,1097889,497
+Spent more than budget,202305,DPR,Citywide Buildings Reconstruction (CNYG-420M),371000,384883,13883
+Spent more than budget,202305,DSNY,Queens 1 Garage Boilers Rehabilitation,925379,973286,47907
+Spent more than budget,202305,EDC,H+H Coler Hospital,888629,888892,263
+Spent more than budget,202305,FDNY,Randall's Island Water Tank Replacement,7290589,7294865,4276
+Spent more than budget,202309,DDC,"RECON OF SANITARY SEWER, COLLIER AV(B 25 ST - BRIAR PL)",959376,959827,451
+Spent more than budget,202309,DOT,ANNADALE ROAD BR/S I R T  SOUTH SHORE 2-249330,9541212,9580212,39000
+Spent more than budget,202309,DOT,GRAND CONCOURSE / E 161 ST 2-24225-9,49902937,49934937,32000
+Spent more than budget,202401,DDC,"STORM SEWER IN WEED AVE FROM ISERNIA AVE TO EBBITTS ST, ETC",911930,912348,418
+Spent more than budget,202401,DDC,EMERGENCY RECONSTRUCTION OF WATER MAIN,9507764,9508008,244
+Spent more than budget,202401,DDC,EMERGENCY RECONSTRUCTION OF WATER MAINS,11171695,11172143,448
+Spent more than budget,202401,DDC,"WATER MAIN REPLACEMENT IN STILLWELL AVENUE, BX",2097281,2097718,437
+Spent more than budget,202401,DDC,REPLACEMENT OF VALVES AND REGULATORS,2393345,2393736,391
+Spent more than budget,202401,DDC,"STM SEWER IN LASALLE AV , BX",10935966,10935984,18
+Spent more than budget,202401,DDC,SANITARY AND STORM SEWERS IN ARBUTUS AVE,22502746,22503281,535
+Spent more than budget,202401,DDC,RECONSTRUCTION OF CATCH BASINS AND PEDESTRIAN RAMPS,3054436,3054442,6
+Spent more than budget,202401,DDC,"COMB SEWERS IN CRESCENT ST, BK",1453058,1453411,353
+Spent more than budget,202401,DDC,COMBINED SEWERS IN JEWEL ST -  NASSAU AV AND NORMAN AV,1290729,1291218,489
+Spent more than budget,202401,DDC,"RECON OF SANITARY SEWER, COLLIER AV(B 25 ST - BRIAR PL)",959376,959827,451
+Spent more than budget,202401,DDC,"CON OF SANITARY SEWER, BROADWAY(102 AV - BAYVIEW AV)",1880102,1880103,1
+Spent more than budget,202401,DDC,"RELINING OF SEWERS #3, QN",394713,394882,169
+Spent more than budget,202401,DDC,"SEWER REPLACEMENT, QNS",2827073,2827348,275
+Spent more than budget,202401,DDC,STORM SEWERS IN SHAFT 19B IN GRAND AV - PAGE PL TO 54 ST,26073,26170,97
+Spent more than budget,202401,DDC,SANITARY SEWER IN VERNON AV - IONIA AV AND PRINCEWOOD AV,5663740,5663849,109
+Spent more than budget,202401,DDC,SANITARY SEWER IN DALTON AV - MORLEY AV AND BISHOP ST,1854496,1854769,273
+Spent more than budget,202401,DDC,SANITARY SEWER IN FOREST HILL - WILLOWBROOK RD & UXBRIDGE ST,1627512,1627712,200
+Spent more than budget,202401,DDC,STORM SEWERS IN LIGHTHOUSE AV,1975190,1975226,36
+Spent more than budget,202401,DDC,STORM SEWERS (BMP) IN LENEVAR AV,502139,502556,417
+Spent more than budget,202401,DDC,STORM SEWERS IN WHITEHALL ST - GUYON AV AND ISABELLA AV,2040443,2040829,386
+Spent more than budget,202401,DDC,STM SEWERS (BMP) IN LENEVAR AV - RAMONA AV AND RAMAPO AV,1624214,1624485,271
+Spent more than budget,202401,DDC,STORM SEWER IN VERNON AV - IONIA AV AND PRINCEWOOD AV,2632999,2633309,310
+Spent more than budget,202401,DDC,COMBINED SEWER IN BOTANICAL SQ-E 201ST ST  TO WEBSTER AVENUE,227095,227409,314
+Spent more than budget,202401,DEP,FAD 08-12 - Stormwater Management-WOH,2971978,2972434,456
+Spent more than budget,202401,DPR,Inwood Hill Nature Center Post-Sandy Reconstruction,2230578,2237259,6681
+Spent more than budget,202401,DPR,Whitey Ford Field Reconstruction,3334001,3334197,196
+Spent more than budget,202401,DSNY,"DSNY Unit Heater & Garage Doors, Citywide",58000,58329,329
+Spent more than budget,202405,DDC,"STORM SEWER IN WEED AVE FROM ISERNIA AVE TO EBBITTS ST, ETC",911930,912348,418
+Spent more than budget,202405,DDC,"GI - Cons of ROW Bioswales & Stormwater GS in JAM-003, 3A",11312986,11313320,334
+Spent more than budget,202405,DDC,GI-Construct ROW Bioswales Stormwater Greenstreets in TI-011,7760598,7761421,823
+Spent more than budget,202405,DDC,EMERGENCY RECONSTRUCTION OF WATER MAIN,9507764,9508008,244
+Spent more than budget,202405,DDC,EMERGENCY RECONSTRUCTION OF WATER MAINS,9515790,9515915,125
+Spent more than budget,202405,DDC,EMERGENCY RECONSTRUCTION OF WATER MAINS,11171695,11172143,448
+Spent more than budget,202405,DDC,"WATER MAIN REPLACEMENT IN STILLWELL AVENUE, BX",2097281,2097718,437
+Spent more than budget,202405,DDC,Sidewalk restoration around fire hydrants & catch basins,2833668,2833960,292
+Spent more than budget,202405,DDC,"Replacing 8"" WMs in 234th-237th Sts (WFF)",6375660,6376225,565
+Spent more than budget,202405,DDC,"Area Contract for Water Main Replacement, Queens & Bronx",10743994,10744274,280
+Spent more than budget,202405,DDC,SHAFT 19B IN GRAND AV - PAGE PL TO 54 ST,8966762,8967126,364
+Spent more than budget,202405,DDC,REPLACEMENT OF EDDY HYDRANT IN FORMER JWS AREA,2796678,2797299,621
+Spent more than budget,202405,DDC,REPLACEMENT OF VALVES AND REGULATORS,2393345,2393736,391
+Spent more than budget,202405,DDC,"STM SEWER IN LASALLE AV , BX",10935966,10935984,18
+Spent more than budget,202405,DDC,SANITARY AND STORM SEWERS IN ARBUTUS AVE,22502746,22503281,535
+Spent more than budget,202405,DDC,SAN AND STM SEWERS IN LENEVAR AV - RAMONA AV AND RAMAPO AV,18551010,18552964,1954
+Spent more than budget,202405,DDC,COMBINED SEWERS IN MILES AV - BUTTRICK AV AND HUNTINGTON AV,4237460,4238052,592
+Spent more than budget,202405,DDC,RECONSTRUCTION OF CATCH BASINS AND PEDESTRIAN RAMPS,3054436,3054442,6
+Spent more than budget,202405,DDC,"COMB SEWERS IN CRESCENT ST, BK",1453058,1453411,353
+Spent more than budget,202405,DDC,COMBINED SEWERS IN JEWEL ST -  NASSAU AV AND NORMAN AV,1290729,1291218,489
+Spent more than budget,202405,DDC,STRM SWRS-GATEWAY ESTATES - PHASE D (HD-161D/SEK002354),4787183,4787408,225
+Spent more than budget,202405,DDC,"EMERGENCY LINING CONTRACT, CITYWIDE",1407424,1407549,125
+Spent more than budget,202405,DDC,"EMERGENCY LINING CONTRACT, CITYWIDE",1995696,1996976,1280
+Spent more than budget,202405,DDC,"EMERGENCY LINING CONTRACT, CITYWIDE",2174493,2175851,1358
+Spent more than budget,202405,DDC,"EMERGENCY LINING CONTRACT, CITYWIDE",6219862,6220049,187
+Spent more than budget,202405,DDC,LINING CONTRACT - CITYWIDE FY14,1473131,1473920,789
+Spent more than budget,202405,DDC,"LINING CONTRACT, CITYWIDE",2618177,2618774,597
+Spent more than budget,202405,DDC,COMBINED SEWERS IN BROADWAY - CORTLAND ST AND RECTOR ST,4865007,4865588,581
+Spent more than budget,202405,DDC,"RECON OF SANITARY SEWER, COLLIER AV(B 25 ST - BRIAR PL)",959376,959827,451
+Spent more than budget,202405,DDC,"CON OF SANITARY SEWER, BROADWAY(102 AV - BAYVIEW AV)",1880102,1880103,1
+Spent more than budget,202405,DDC,"RELINING OF SEWERS #3, QN",394713,394882,169
+Spent more than budget,202405,DDC,"SEWER REPLACEMENT, QNS",2827073,2827348,275
+Spent more than budget,202405,DDC,SANITARY SEWER IN MEADOWMERE & WARNERVILLE AREA,115928,142928,27000
+Spent more than budget,202405,DDC,113  Ave. btwn. 155th St. & 157 St.,2411514,2411715,201
+Spent more than budget,202405,DDC,GUNITING CONTRACT: 102 RD,1374614,1374628,14
+Spent more than budget,202405,DDC,STORM SEWERS IN SHAFT 19B IN GRAND AV - PAGE PL TO 54 ST,26073,26170,97
+Spent more than budget,202405,DDC,"STRM,  SAN SEWERS AND W/M IN VARIOUS LOCATIONS",2580765,2581237,472
+Spent more than budget,202405,DDC,"Storm Sewers, Hartland Ave b/t Union Tpke and 86 Ave, Qns",3208343,3209296,953
+Spent more than budget,202405,DDC,SANITARY SEWER IN VERNON AV - IONIA AV AND PRINCEWOOD AV,5663740,5663849,109
+Spent more than budget,202405,DDC,SANITARY SEWER IN DALTON AV - MORLEY AV AND BISHOP ST,1854496,1854769,273
+Spent more than budget,202405,DDC,SANITARY SEWER IN FOREST HILL - WILLOWBROOK RD & UXBRIDGE ST,1627512,1627712,200
+Spent more than budget,202405,DDC,"SAN SWR IN TWOMBLEY, HOPKINS, CEBRA, AVENUE",3363499,3364785,1286
+Spent more than budget,202405,DDC,"SANITARY SEWER IN INGRAM AV, VICTORY BLV, SEWARD PL",2474699,2475282,583
+Spent more than budget,202405,DDC,STORM SEWER EXT IN AMSTERDAM AVE,3110783,3111104,321
+Spent more than budget,202405,DDC,STORM SEWERS IN LIGHTHOUSE AV,1975190,1975226,36
+Spent more than budget,202405,DDC,STORM SEWERS (BMP) IN LENEVAR AV,502139,502556,417
+Spent more than budget,202405,DDC,STORM SEWERS IN WHITEHALL ST - GUYON AV AND ISABELLA AV,2040443,2040829,386
+Spent more than budget,202405,DDC,STM SEWERS (BMP) IN LENEVAR AV - RAMONA AV AND RAMAPO AV,1624214,1624485,271
+Spent more than budget,202405,DDC,STORM SEWER IN VERNON AV - IONIA AV AND PRINCEWOOD AV,2632999,2633309,310
+Spent more than budget,202405,DDC,STRM SWR & WM IN ONEIDA AVE B/T TIOGA ST & LITTLE CLOVE RD,2249742,2250794,1052
+Spent more than budget,202405,DDC,NEW STRM SWR & REPLACE WM IN MASON ST,8628756,8629941,1185
+Spent more than budget,202405,DDC,Strm sewer in Katan Ave bet Richmond Ave & Annadale Rd.,6662398,6662553,155
+Spent more than budget,202405,DDC,COMBINED SEWER IN BOTANICAL SQ-E 201ST ST  TO WEBSTER AVENUE,227095,227409,314
+Spent more than budget,202405,DDC,SAN SWRS IN CITY ISLAND AV - SUTHERLAND ST TO BELDON ST,6775240,6775295,55
+Spent more than budget,202405,DDC,STM SWRS IN CITY ISLAND AV - SUTHERLAND ST TO BELDON ST,1399440,1399784,344
+Spent more than budget,202405,DEP,26th Ward - Emergency Generators,43862644,44974611,1111967
+Spent more than budget,202405,DEP,BOWERY BAY WPCP UPGRADE PHASE III,287061201,287488201,427000
+Spent more than budget,202405,DEP,TALLMAN ISLAND WET WEATHER MAXIMIZATION,26424243,26424724,481
+Spent more than budget,202405,DEP,FAD 08-12 - Stormwater Management-WOH,2971978,2972434,456
+Spent more than budget,202405,DPR,Inwood Hill Nature Center Post-Sandy Reconstruction,2230578,2255443,24865
+Spent more than budget,202405,DPR,Citywide Buildings Reconstruction (CNYG-420M),363000,363850,850
+Spent more than budget,202405,DPR,Citywide Pavement Reconstruction (CNYG-1820M),102000,103474,1474
+Spent more than budget,202405,DPR,Manhattan Park Tree Planting FY22,1043000,1086375,43375
+Spent more than budget,202405,DPR,Manhattan Lower East Side Street Tree Planting and Community Greening FY22,300000,338642,38642
+Spent more than budget,202405,DPR,Whitey Ford Field Reconstruction,3334001,3334197,196
+Spent more than budget,202405,DSNY,BROOKLYN Greenpoint Community Composting,512969,529345,16376
+Spent more than budget,202405,DSNY,"DSNY Unit Heater & Garage Doors, Citywide",58000,58329,329
+Spent more than budget,202409,DDC,GENERATOR REPLACEMENT AT VARIOUS PRECINCTS,4925981,4926481,500
+Spent more than budget,202409,DEP,26th Ward - Emergency Generators,43862644,44974611,1111967
+Spent more than budget,202409,DEP,BOWERY BAY WPCP UPGRADE PHASE III,287061201,287488201,427000
+Spent more than budget,202409,DEP,EDTO VALVE,527147,538877,11730
+Spent more than budget,202501,DCAS,NYPD - 20th Precinct,1573163,1574000,837
+Spent more than budget,202501,DDC,DOUGLASTON STREET,2964688,2965185,497
+Spent more than budget,202501,DDC,GENERATOR REPLACEMENT AT VARIOUS PRECINCTS,4925981,4926481,500
+Spent more than budget,202501,DDC,SAN & STM SEWERS IN BLOONINGDALE AV-AMBOY RD & RICHMOND PKWY,18342782,18342944,162
+Spent more than budget,202501,DDC,STORM SEWERS IN LITTLE NECK PKWY - 61 AV & GCP SERVICE RD,4213595,4213660,65
+Spent more than budget,202501,DDC,STORM SEWERS IN 38TH DRIVE AREA,300051,300181,130
+Spent more than budget,202501,DDC,STORM SEWER IN UNION TPKE,2506131,2506352,221
+Spent more than budget,202501,DDC,"Reconstruction of Existing Sewers, South Queens",19761798,19762224,426
+Spent more than budget,202501,DDC,SANITARY SEWERS IN HODA PL - ANNADALE RD AND BENNETT AV,1278545,1278919,374
+Spent more than budget,202501,DDC,SAN SEWERS IN DRUMGOOLE RD WEST - HUGUENOT AV & HEENAN AV,6992517,6992947,430
+Spent more than budget,202501,DDC,SANITARY SEWER IN RICHMOND AV - ROCKLAND AV & SAXON AV,586234,586373,139
+Spent more than budget,202501,DDC,"STORM & SAN SEWER IN BADEN PL, LINCOLN AVE, ELM TREE AV",322156,322949,793
+Spent more than budget,202501,DDC,STORM SEWER IN ROSEDALE AV- HOLCOMB AV & ANACONDA ST,858356,858637,281
+Spent more than budget,202501,DDC,STORM SEWERS IN HODA PL - ANNADALE RD AND BENNETT AV,998938,999326,388
+Spent more than budget,202501,DDC,STORM SEWERS IN LEMON CREEK WATERSHED AREA (BMP),2831694,2832067,373
+Spent more than budget,202501,DEP,26th Ward - Emergency Generators,43862644,44974611,1111967
+Spent more than budget,202501,DEP,BOWERY BAY WPCP UPGRADE PHASE III,287061201,287488201,427000
+Spent more than budget,202501,DEP,EDTO VALVE,527147,538877,11730
+Spent more than budget,202501,DPR,Levy Playground Reconstruction,2568293,2568568,275
+Spent more than budget,202501,DPR,Austin J. McDonald Park Playground and Multi-Use Area Reconstruction (R034-115M),5640062,5640774,712
+Spent more than budget,202501,DPR,DeMatti Park Reconstruction,5872907,5873391,484
+Spent more than budget,202501,DSNY,Manhattan 8 Smokestacks Demolition 4039 9th Ave/W 215th St,8811149,8821984,10835
+Spent more than budget,202501,EDC,BAT - Site - Pier 1 Bulkhead Rehabilitation,4444665,4444941,276
+Spent more than budget,202501,EDC,Brooklyn Wholesale Meat Markets Platform Demolition,447600,447867,267
+Spent more than budget,202501,EDC,Flatbush - Nostrand Avenue Streetscapes,3843896,3844182,286
+Spent more than budget,202501,EDC,Pier 35 Bulkhead Improvements Along the East River Bikeway,42000,42211,211
+Spent more than budget,202501,EDC,Pier 35  and 36 Rehabilitation,15310297,15310663,366
+Spent more than budget,202501,EDC,Pier 42 - Rehab,5358617,5359094,477
+Spent more than budget,202501,EDC,Randall's Island Pier Improvements--NYPD,7686306,7686345,39
+Spent more than budget,202501,EDC,Pier 11 Pile Replacement,2867688,2867747,59
+Spent more than budget,202505,CUNY,Gym LED Light Replacement @ BMCC,88635,88742,107
+Spent more than budget,202505,DCAS,NYPD - 20th Precinct,1573163,1574000,837
+Spent more than budget,202505,DDC,DOUGLASTON STREET,2964688,2965185,497
+Spent more than budget,202505,DDC,GENERATOR REPLACEMENT AT VARIOUS PRECINCTS,4925981,4926481,500
+Spent more than budget,202505,DDC,SAN & STM SEWERS IN BLOONINGDALE AV-AMBOY RD & RICHMOND PKWY,18342782,18342944,162
+Spent more than budget,202505,DDC,COMBINED SEWERS IN 69 ST - 54 AV AND GRAND AV,3333452,3334190,738
+Spent more than budget,202505,DDC,SANITARY SEWERS IN 259 ST - 148 AV AND CRAFT AV,1280785,1280964,179
+Spent more than budget,202505,DDC,"STORM SEWERS IN 156 AV-85 ST & 86 ST, 158 AV-78 ST & 79 ST",1039234,1040003,769
+Spent more than budget,202505,DDC,STORM SEWERS IN LITTLE NECK PKWY - 61 AV & GCP SERVICE RD,4213595,4213660,65
+Spent more than budget,202505,DDC,STORM SEWERS IN 38TH DRIVE AREA,300051,300181,130
+Spent more than budget,202505,DDC,STORM SEWER IN UNION TPKE,2506131,2506352,221
+Spent more than budget,202505,DDC,"Reconstruction of Existing Sewers, South Queens",19761798,19762224,426
+Spent more than budget,202505,DDC,SANITARY SEWERS IN HODA PL - ANNADALE RD AND BENNETT AV,1278545,1278919,374
+Spent more than budget,202505,DDC,SAN SEWERS IN DRUMGOOLE RD WEST - HUGUENOT AV & HEENAN AV,6992517,6992947,430
+Spent more than budget,202505,DDC,SAN SEWERS IN GANSEVOORT BLVD-WESTWOOD AV & S. GANNON AV,1944253,1944299,46
+Spent more than budget,202505,DDC,SANITARY SEWER IN RICHMOND AV - ROCKLAND AV & SAXON AV,586234,586373,139
+Spent more than budget,202505,DDC,SANITARY SEWERS IN ROSSVILLE AV - MASON BLVD & GRAFE ST,6022409,6022979,570
+Spent more than budget,202505,DDC,"STORM & SAN SEWER IN BADEN PL, LINCOLN AVE, ELM TREE AV",322156,322949,793
+Spent more than budget,202505,DDC,STORM SEWER IN ROSEDALE AV- HOLCOMB AV & ANACONDA ST,858356,858637,281
+Spent more than budget,202505,DDC,STORM SEWERS IN HODA PL - ANNADALE RD AND BENNETT AV,998938,999326,388
+Spent more than budget,202505,DDC,STORM SEWERS IN LEMON CREEK WATERSHED AREA (BMP),2831694,2832067,373
+Spent more than budget,202505,DDC,Laurelton Roof Replacement,2456048,2467408,11360
+Spent more than budget,202505,DEP,26th Ward - Emergency Generators,43862644,44974611,1111967
+Spent more than budget,202505,DEP,BOWERY BAY WPCP UPGRADE PHASE III,287061201,287488201,427000
+Spent more than budget,202505,DEP,EDTO VALVE,527147,579914,52767
+Spent more than budget,202505,DPR,Oakland Lake Pathways Reconstruction,536500,573364,36864
+Spent more than budget,202505,DPR,Brooklyn Street Tree Planting FY21 - Community Boards 2-3,529788,530048,260
+Spent more than budget,202505,DPR,"Brooklyn Street Tree Planting FY21 - Community Boards 1, 4",535279,535680,401
+Spent more than budget,202505,DPR,Queens Street Tree Planting FY21 - Community Boards 4-6,499068,499325,257
+Spent more than budget,202505,DPR,Astoria Park Charybdis Playground Public Restroom Building Reconstruction,1589336,1589694,358
+Spent more than budget,202505,DPR,Bloomingdale Playground Play Area Reconstruction,4725471,4725715,244
+Spent more than budget,202505,DPR,Levy Playground Reconstruction,2568293,2568568,275
+Spent more than budget,202505,DPR,Austin J. McDonald Park Playground and Multi-Use Area Reconstruction (R034-115M),5640062,5640774,712
+Spent more than budget,202505,DPR,DeMatti Park Reconstruction,5872907,5873391,484
+Spent more than budget,202505,DPR,Citywide General Site Work (CNYG-508M),2043473,2043716,243
+Spent more than budget,202505,DSNY,Hurricane Sandy GRNPT Warehouse R/R & Haz Mitigation,95402,95521,119
+Spent more than budget,202505,DSNY,QUEENS CRS FIFTH FLOOR SLAB SECTIONS REPLACEMENT,22332274,22508993,176719
+Spent more than budget,202505,DSNY,Manhattan 8 Smokestacks Demolition 4039 9th Ave/W 215th St,8811149,8961645,150496
+Spent more than budget,202505,DSNY,BROOKLYN 7/10  SALT SHED REPLACEMENT,201742,202212,470
+Spent more than budget,202505,DSNY,Queens CRS Installation of Catwalk at Dynamometer,526813,526923,110
+Spent more than budget,202505,EDC,BAT - Site - Pier 1 Bulkhead Rehabilitation,4444665,4444941,276
+Spent more than budget,202505,EDC,Brooklyn Wholesale Meat Markets Platform Demolition,447600,447867,267
+Spent more than budget,202505,EDC,Coney Island Carousel,2033905,2034376,471
+Spent more than budget,202505,EDC,EDC - Outfitting of 110 William St.,1563264,1563647,383
+Spent more than budget,202505,EDC,Flatbush - Nostrand Avenue Streetscapes,3843896,3844182,286
+Spent more than budget,202505,EDC,Pier 88 & 90 Offshore End Rehabilitation,3961000,3961015,15
+Spent more than budget,202505,EDC,Manhattan Cruise Terminal Dredging,5649647,5650000,353
+Spent more than budget,202505,EDC,Pier 35 Bulkhead Improvements Along the East River Bikeway,42000,42211,211
+Spent more than budget,202505,EDC,Pier 35  and 36 Rehabilitation,15310297,15310663,366
+Spent more than budget,202505,EDC,Pier 42 - Rehab,5358617,5359094,477
+Spent more than budget,202505,EDC,Randall's Island Pier Improvements--NYPD,7686306,7686345,39
+Spent more than budget,202505,EDC,South Brooklyn Marine Terminal 39th Street Pier Rehab,685409,685550,141
+Spent more than budget,202505,EDC,Staten Island Pier 1,1512000,1512347,347
+Spent more than budget,202505,EDC,St. George Ferry Terminal - Security,21010048,21010172,124
+Spent more than budget,202505,EDC,Pier 11 Pile Replacement,2867688,2867747,59
+Spent more than budget,202505,HHC,WOODHULL: Modernize Elevators,2025991,2026033,42
+Spent more than budget,202509,DEP,26th Ward - Emergency Generators,43862644,44974611,1111967
+Spent more than budget,202509,DEP,BOWERY BAY WPCP UPGRADE PHASE III,287061201,287488201,427000
+Spent more than budget,202509,DEP,EDTO VALVE,526914,579914,53000
+Spent more than budget,202509,DPR,Citywide Synthetic Turf Field Reconstruction (CNYG-1220M),626982,627223,241
+Spent more than budget,202509,DPR,Citywide Synthetic Turf Field Reconstruction (CNYG-1220M),442296,442523,227
+Spent more than budget,202509,DPR,Citywide Synthetic Turf Field Reconstruction (CNYG-1220M),384486,384650,164
+Spent more than budget,202509,DPR,Randall's Island Hell Gate Pathway Construction,1708759,1708804,45
+Spent more than budget,202509,DPR,Dry Dock Playground Reconstruction,2059988,2060104,116
+Spent more than budget,202509,DPR,Co-Op City Field Bleacher and Pathway Reconstruction,648232,648526,294
+Spent more than budget,202509,DPR,"Rockaway Beach Park Reconstruction, Beach 28th-32nd Streets",10121410,10121797,387
+Spent more than budget,202509,DPR,Bronx River Park (West Farms Rapids) Reconstruction,2420513,2420722,209
+Spent more than budget,202601,DCAS,NYPD One Police Plaza Comprehensive Upgrade,15783665,15783898,233
+Spent more than budget,202601,DDC,CONSTRUCTION REQUIREMENT CONTRACT-RETAINING WALLS (CITYWIDE),3480122,3480385,263
+Spent more than budget,202601,DDC,SAN SEWER IN NETHERLAND AV - GRANDVIEW AV AND LOKMAN AV,394832,395227,395
+Spent more than budget,202601,DEP,26th Ward - Emergency Generators,43862644,44974611,1111967
+Spent more than budget,202601,DEP,BOWERY BAY WPCP UPGRADE PHASE III,287061201,287488201,427000
+Spent more than budget,202601,DEP,EDTO VALVE,526914,579914,53000
+Spent more than budget,202601,DOT,Citywide Milling - Manhattan,16450022,16450178,156
+Spent more than budget,202601,DPR,Marine Park Oval Path Reconstruction,6725637,6725976,339
+Spent more than budget,202601,DPR,Citywide Synthetic Turf Field Reconstruction (CNYG-1220M),626982,627223,241
+Spent more than budget,202601,DPR,Citywide Synthetic Turf Field Reconstruction (CNYG-1220M),442296,442523,227
+Spent more than budget,202601,DPR,Citywide Synthetic Turf Field Reconstruction (CNYG-1220M),384486,384650,164
+Spent more than budget,202601,DPR,Citywide Pavement Reconstruction (CNYG-1622M),196000,196178,178
+Spent more than budget,202601,DPR,Paerdegat Athletic Center Air Conditioning Reconstruction,400784,401179,395
+Spent more than budget,202601,DPR,Nelson Avenue Waterfront Park Reconstruction (Hurricane Sandy),68000,68464,464
+Spent more than budget,202601,DPR,Nelson Avenue Waterfront Park Reconstruction (Hurricane Sandy),1705195,1705472,277
+Spent more than budget,202601,DPR,Queens Zoo & Prospect Park Zoo Roofing System Replacement,69000,69300,300
+Spent more than budget,202601,DPR,Randall's Island Hell Gate Pathway Construction,1708759,1708804,45
+Spent more than budget,202601,DPR,Dry Dock Playground Reconstruction,2059988,2060104,116
+Spent more than budget,202601,DPR,Co-Op City Field Bleacher and Pathway Reconstruction,648232,648526,294
+Spent more than budget,202601,DPR,"Rockaway Beach Park Reconstruction, Beach 28th-32nd Streets",10121410,10121797,387
+Spent more than budget,202601,DPR,Bronx River Park (West Farms Rapids) Reconstruction,2420513,2420722,209
+Spent more than budget,202601,DPR,Queens Street Tree Planting FY21 - Community Boards 12-13,2891566,2891724,158
+Spent more than budget,202601,DPR,"Bronx, Manhattan and Queens Reforestation FY18",1238550,1239041,491
+Spent more than budget,202601,DPR,Brooklyn General Site Work (BG-715MA),254905,255083,178
+Spent more than budget,202601,DPR,"Brooklyn Street Tree Planting FY18 - Community Boards 5,14,18",3124105,3124267,162
+Spent more than budget,202601,DPR,Bronx Street Tree Planting FY19 - Community Boards 9-12,1118000,1118275,275
+Spent more than budget,202601,DPR,Bowne Playground Reconstruction,5244087,5244175,88
+Spent more than budget,202601,DPR,Manhattan Street Tree Planting FY17,2743447,2743577,130
+Spent more than budget,202601,DPR,"Queens Street Tree Planting FY17 - Community Boards 6,9,10",2264857,2265314,457
+Spent more than budget,202601,DPR,Grassmere Playground Reconstruction,3968691,3969571,880
+Spent more than budget,202601,DPR,"Queens Street Tree Planting FY16 - Community Boards 7,8,11,12",1897366,1897441,75
+Spent more than budget,202601,DPR,"Queens Street Tree Planting FY16 - Community Boards 9,10,13,14",1511014,1511209,195
+Spent more than budget,202601,EDC,Pier 90 Manhattan Cruise Terminal HVAC Improvements,1941347,1941565,218
+Spent more than budget,202601,EDC,Brooklyn Academy of Music (BAM),22131594,22132061,467
+Spent more than budget,202605,DCAS,NYPD One Police Plaza Comprehensive Upgrade,15783665,15783898,233
+Spent more than budget,202605,DDC,CONSTRUCTION REQUIREMENT CONTRACT-RETAINING WALLS (CITYWIDE),3480122,3480385,263
+Spent more than budget,202605,DDC,RECONSTRUCTION OF FULTON STREET,7524662,7524665,3
+Spent more than budget,202605,DDC,HALSEY STREET,3708644,3709121,477
+Spent more than budget,202605,DDC,RECONSTRUCTION OF WASHINGTON STREET - EMERGENCY,3119724,3120154,430
+Spent more than budget,202605,DDC,MARCY AUDITORIUM REHABILITATION,640982,641350,368
+Spent more than budget,202605,DDC,SAN SEWER IN NETHERLAND AV - GRANDVIEW AV AND LOKMAN AV,394832,395227,395
+Spent more than budget,202605,DDC,Gravesend Façade & Foundation Upgrade,2710661,2730864,20203
+Spent more than budget,202605,DEP,26th Ward - Emergency Generators,43862644,44974611,1111967
+Spent more than budget,202605,DEP,BOWERY BAY WPCP UPGRADE PHASE III,287061201,287488201,427000
+Spent more than budget,202605,DEP,EDTO VALVE,526914,579914,53000
+Spent more than budget,202605,DEP,BWSO Facilities Improvement Program Citywide,9031000,9445279,414279
+Spent more than budget,202605,DOE,,450109,510263,60154
+Spent more than budget,202605,DOT,Citywide Milling - Manhattan,16450022,16450178,156
+Spent more than budget,202605,DPR,Marine Park Oval Path Reconstruction,6725637,6725976,339
+Spent more than budget,202605,DPR,Citywide Synthetic Turf Field Reconstruction (CNYG-1220M),626982,627223,241
+Spent more than budget,202605,DPR,Citywide Synthetic Turf Field Reconstruction (CNYG-1220M),442296,442523,227
+Spent more than budget,202605,DPR,Citywide Synthetic Turf Field Reconstruction (CNYG-1220M),384486,384650,164
+Spent more than budget,202605,DPR,Citywide Pavement Reconstruction (CNYG-1622M),196000,196178,178
+Spent more than budget,202605,DPR,Paerdegat Athletic Center Air Conditioning Reconstruction,400784,401179,395
+Spent more than budget,202605,DPR,Nelson Avenue Waterfront Park Reconstruction (Hurricane Sandy),68000,68464,464
+Spent more than budget,202605,DPR,Nelson Avenue Waterfront Park Reconstruction (Hurricane Sandy),1705195,1705472,277
+Spent more than budget,202605,DPR,Battery SeaGlass Carousel Construction,12702916,14763798,2060882
+Spent more than budget,202605,DPR,Queens Zoo & Prospect Park Zoo Roofing System Replacement,69000,69300,300
+Spent more than budget,202605,DPR,Randall's Island Hell Gate Pathway Construction,1708759,1708804,45
+Spent more than budget,202605,DPR,Dry Dock Playground Reconstruction,2059988,2060104,116
+Spent more than budget,202605,DPR,Co-Op City Field Bleacher and Pathway Reconstruction,648232,648526,294
+Spent more than budget,202605,DPR,"Rockaway Beach Park Reconstruction, Beach 28th-32nd Streets",10121410,10121797,387
+Spent more than budget,202605,DPR,Bronx River Park (West Farms Rapids) Reconstruction,2420513,2420722,209
+Spent more than budget,202605,DPR,Queens Street Tree Planting FY21 - Community Boards 12-13,2891566,2891724,158
+Spent more than budget,202605,DPR,"Bronx, Manhattan and Queens Reforestation FY18",1238550,1239041,491
+Spent more than budget,202605,DPR,Brooklyn General Site Work (BG-715MA),254905,255083,178
+Spent more than budget,202605,DPR,"Brooklyn Street Tree Planting FY18 - Community Boards 5,14,18",3124105,3124267,162
+Spent more than budget,202605,DPR,Bronx Street Tree Planting FY19 - Community Boards 9-12,1118000,1118275,275
+Spent more than budget,202605,DPR,Bowne Playground Reconstruction,5244087,5244175,88
+Spent more than budget,202605,DPR,Manhattan Street Tree Planting FY17,2743447,2743577,130
+Spent more than budget,202605,DPR,"Queens Street Tree Planting FY17 - Community Boards 6,9,10",2264857,2265314,457
+Spent more than budget,202605,DPR,Grassmere Playground Reconstruction,3968691,3969571,880
+Spent more than budget,202605,DPR,"Queens Street Tree Planting FY16 - Community Boards 7,8,11,12",1897366,1897441,75
+Spent more than budget,202605,DPR,"Queens Street Tree Planting FY16 - Community Boards 9,10,13,14",1511014,1511209,195
+Spent more than budget,202605,DPR,Echo Park Playground and Basketball Courts Reconstruction,4507545,4507614,69
+Spent more than budget,202605,DPR,"Queens PlaNYC Street Tree Planting FY18 - Community Boards 7,8,11",3168000,3168158,158
+Spent more than budget,202605,DPR,Brooklyn and Queens Greenstreet Construction FY12,3129363,3129396,33
+Spent more than budget,202605,DSNY,Queens Flushing Ave Enforcement Garage Roof Replacement,3938318,3954072,15754
+Spent more than budget,202605,EDC,Rehab of Pier 36,626106,626251,145
+Spent more than budget,202605,EDC,Pier 90 Manhattan Cruise Terminal HVAC Improvements,1941347,1941565,218
+Spent more than budget,202605,EDC,Brooklyn Academy of Music (BAM),22131594,22132061,467
+Spent more than budget,202609,DDC,GI - GREEN INFRASTRUCTURE IN NEWTOWN CREEK AREA,4575035,4575067,32
+Spent more than budget,202609,DDC,"HARLEM RIVER BRIDGE SHOPS:A&S, ELECT,PLUMB,HVAC",14950854,14950874,20
+Spent more than budget,202609,DEP,26th Ward - Emergency Generators,43781611,44974611,1193000
+Spent more than budget,202609,DEP,BOWERY BAY WPCP UPGRADE PHASE III,287061201,287488201,427000
+Spent more than budget,202609,DEP,EDTO VALVE,526914,579914,53000

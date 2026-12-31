@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why NYC construction runs late</title>
+<style>
+:root{color-scheme:light;--page:#f6f6f4;--card:#fff;--ink:#191919;--soft:#5f5f5f;--line:#e3e3df;--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--track:#eeeeea}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--page:#111;--card:#191919;--ink:#efefef;--soft:#a3a3a3;--line:#303030;--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--track:#262626}}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1040px;margin:0 auto;padding:36px 20px 60px}h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:21px;margin:0 0 4px}p{margin:0 0 14px;max-width:68ch}.soft{color:var(--soft)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0}.stats b{display:block;font-size:34px;line-height:1.1;letter-spacing:-.02em}
+.stats div,section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}.stats span{font-size:14px;color:var(--soft)}
+section{margin:0 0 18px;padding:24px}.bar-controls{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 18px}
+label{font-size:13px;color:var(--soft);display:grid;gap:4px}select,input{font:inherit;font-size:15px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:7px;padding:7px 10px;min-width:180px}
+:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+.row{display:grid;grid-template-columns:210px 1fr 150px;gap:12px;align-items:center;padding:5px 0;font-size:15px}.row:hover{background:var(--track)}
+.track{height:16px}.fill{height:100%;border-radius:0 4px 4px 0;min-width:2px}.val{font-variant-numeric:tabular-nums}.val small{color:var(--soft)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:0 0 12px}.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.two section{margin:0 0 18px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th{text-align:left;color:var(--soft);font-weight:500;white-space:nowrap}th,td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}td small{color:var(--soft);display:block;max-width:52ch}
+.cal .row{grid-template-columns:120px 1fr 110px}ul{margin:0;padding-left:20px}li{margin:0 0 8px;max-width:70ch}a{color:inherit}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr;gap:0}.row{grid-template-columns:1fr auto;gap:2px 10px}.row .track{grid-column:1/-1;grid-row:2}.cal .row{grid-template-columns:1fr auto}select,input{min-width:0;width:100%}label{flex:1 1 140px}}
+</style></head><body><main>
+<h1>Why NYC construction runs late</h1>
+<p class="soft">City-funded projects tracked through 11 public reports, May 2023 to September 2026: how often they slip, what the city says caused it, and which ones are most likely to slip next.</p>
+<div class="stats" id="stats"></div>
+<section><h2>What kinds of projects slip most?</h2><p class="soft" id="gnote"></p>
+<div class="bar-controls"><label>Break down by<select id="gby"><option value="type">Project type</option><option value="agency">Agency in charge</option><option value="borough">Borough</option><option value="phase">Current phase</option></select></label>
+<label>Show<select id="gm"><option value="late">Running late</option><option value="over">Budget growth</option></select></label></div><div id="groups"></div></section>
+<section><h2>Why are they late?</h2><p class="soft" id="wnote"></p><div class="bar-controls"><label>Project type<select id="wt"></select></label></div><div class="legend" id="wleg"></div><div id="why"></div></section>
+<div class="two"><section><h2>How many times does a finish date move?</h2><p class="soft">Times each project's date was pushed back.</p><div id="times" class="cal"></div></section>
+<section><h2>Can the predictions be trusted?</h2><p class="soft" id="mnote"></p><div id="cal" class="cal"></div></section></div>
+<section><h2>Which projects are most at risk now?</h2><p class="soft" id="rnote"></p>
+<div class="bar-controls"><label>Risk<select id="rk"><option value="late">Finishing late</option><option value="budget">Budget growth</option></select></label><label>Project type<select id="rt"></select></label><label>Search<input id="rs" type="search" placeholder="Project or agency"></label></div>
+<div class="scroll"><table><thead id="rh"></thead><tbody id="rb"></tbody></table></div></section>
+<section><h2>What to keep in mind</h2><ul>
+<li><b>Late means later than the first forecast in these reports,</b> which begin in May 2023. Many projects had already slipped before then.</li>
+<li><b>Budget growth is not always an overrun.</b> The first budget on file is sometimes only for design, so a large jump can mean the rest of the money was added.</li>
+<li><b>Reasons come from the agencies themselves,</b> chosen from a fixed list. About a third of delays have none.</li>
+<li><b>Types are grouped by this project</b> from the city's budget categories. Groups under 20 projects are hidden.</li>
+<li>Source: NYC Open Data, <a href="https://data.cityofnewyork.us/d/95tx-snak">schedule</a>, <a href="https://data.cityofnewyork.us/d/qj5n-h5qp">budget</a> and <a href="https://data.cityofnewyork.us/d/fb86-vt7u">project details</a> from the Capital Projects Dashboard.</li></ul></section>
+</main><script>
+const D=/*DATA*/null;
+const $=i=>document.getElementById(i),pct=x=>x>0&&x<.005?'<1%':Math.round(x*100)+'%',num=x=>Math.round(x).toLocaleString('en-US'),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const money=x=>x>=1e9?'$'+(x/1e9).toFixed(1)+'B':x>=1e6?'$'+(x/1e6).toFixed(1)+'M':'$'+num(x/1e3)+'K',med=a=>{a=[...a].sort((x,y)=>x-y);const m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2};
+const row=(n,w,c,v,t)=>`<div class="row" title="${esc(t||'')}"><span>${esc(n)}</span><div class="track"><div class="fill" style="width:${Math.max(w*100,.3)}%;background:${c}"></div></div><span class="val">${v}</span></div>`;
+const H=D.headline,G={'City decisions':'var(--s1)','Waiting on others':'var(--s2)','Surprises on site':'var(--s3)','Suppliers and contractors':'var(--s4)'};
+const AG={DPR:'Parks (DPR)',DDC:'Design & Construction (DDC)',DEP:'Water & sewers (DEP)',NYPD:'Police (NYPD)',DOT:'Transportation (DOT)',DCAS:'City buildings (DCAS)',EDC:'Economic Dev. (EDC)',FDNY:'Fire (FDNY)',DSNY:'Sanitation (DSNY)',DHS:'Homeless Services (DHS)'};
+$('stats').innerHTML=[[pct(H.late),`of ${num(H.projects)} projects now finish 90+ days later than first forecast`],[pct(H.year_late),'are more than a year later'],[pct(H.over),`of ${num(H.lines)} budgets grew by more than 10%`],[pct(H.explained),`of ${num(H.delays)} delays came with a reason`]].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+function groups(){const m=$('gm').value,by=$('gby').value,l=m=='late',r=D.groups[by].filter(g=>g[m]!=null&&g.name!='Other').sort((a,b)=>b[m]-a[m]);
+$('gnote').textContent=l?'Share of projects now finishing 90+ days later than first forecast.':'Share of budgets that grew more than 10% from the first amount on file.';
+$('groups').innerHTML=r.map(g=>row(by=='agency'?AG[g.name]||g.name:g.name,g[m],'var(--s1)',`${pct(g[m])} <small>of ${num(l?g.projects:g.lines)}</small>`,l?`Typical change: ${num(g.typical_days)} days`:'')).join('')}
+const types=[...new Set(D.late_risk.map(r=>r[2]).concat(D.budget_risk.map(r=>r[2])).filter(Boolean))].sort(),opts='<option value="">All types</option>'+types.map(t=>`<option>${esc(t)}</option>`).join('');$('wt').innerHTML=$('rt').innerHTML=opts;
+function why(){const t=$('wt').value,d=D.delays.filter(x=>!t||x[0]==t),c={},g={};d.forEach(x=>{(c[x[1]]??={g:x[2],d:[]}).d.push(x[3]);g[x[2]]=(g[x[2]]||0)+1});
+const r=Object.entries(c).sort((a,b)=>b[1].d.length-a[1].d.length),mx=r[0]?.[1].d.length||1;
+$('wnote').textContent=`${num(d.length)} delays with a stated reason since January 2024. The day count is how far a typical delay of that kind moved the finish date.`;
+$('wleg').innerHTML=Object.keys(G).map(k=>`<span><i style="background:${G[k]}"></i>${k} <b>${pct((g[k]||0)/(d.length||1))}</b></span>`).join('');
+$('why').innerHTML=r.map(([n,x])=>row(n,x.d.length/mx,G[x.g],`${pct(x.d.length/d.length)} <small>· ${num(med(x.d))} days</small>`,`${num(x.d.length)} delays`)).join('')}
+const T=D.times_late,tot=Object.values(T).reduce((a,b)=>a+b),tm=Math.max(...Object.values(T));
+$('times').innerHTML=Object.entries(T).map(([k,v])=>row(k==0?'Never':k==1?'Once':k==6?'6 or more':k+' times',v/tm,'var(--s1)',`${pct(v/tot)} <small>${num(v)}</small>`)).join('');
+const M=D.model.late;$('mnote').textContent=`Tested on ${num(M.tested)} past predictions, a year before the outcome was known. Each bar shows how often projects in that risk group really slipped.`;
+$('cal').innerHTML=M.calibration.map(b=>row('Said '+pct(b.said),b.happened,'var(--s1)',`${pct(b.happened)} <small>did</small>`,`${num(b.projects)} predictions`)).join('');
+function risk(){const l=$('rk').value=='late',t=$('rt').value,s=$('rs').value.toLowerCase(),m=D.model[l?'late':'budget'],all=(l?D.late_risk:D.budget_risk).filter(r=>(!t||r[2]==t)&&(!s||(r[0]+' '+r[1]+' '+(AG[r[1]]||'')).toLowerCase().includes(s)));
+$('rnote').textContent=l?'Estimated chance the finish date moves back 90+ days by September 2027.':`Estimated chance the budget grows more than 10% by September 2027. This is harder to predict: of the riskiest tenth in testing, ${pct(m.top_tenth_model)} grew, against ${pct(m.usual_rate)} overall.`;
+$('rh').innerHTML='<tr><th>Chance</th><th>Project</th><th>Agency</th><th>Phase</th>'+(l?'<th>Finish date now</th><th>Last reason given</th>':'<th>Budget now</th>')+'</tr>';
+$('rb').innerHTML=all.slice(0,25).map(r=>`<tr><td class="n"><b>${pct(r[l?6:5])}</b></td><td>${esc(r[0])}<small>${esc(r[l?7:6]!=r[0]?r[l?7:6]:'')}</small></td><td>${esc(r[1])}</td><td>${esc(r[3])}</td>`+(l?`<td class="n">${esc((r[4]||'').slice(0,7))}</td><td>${esc(r[5])}</td>`:`<td class="n">${money(r[4])}</td>`)+'</tr>').join('')||'<tr><td colspan="6">No projects match. Try a shorter search.</td></tr>'}
+$('gby').onchange=$('gm').onchange=groups;$('wt').onchange=why;$('rk').onchange=$('rt').onchange=$('rs').oninput=risk;groups();why();risk();
+</script></body></html>
